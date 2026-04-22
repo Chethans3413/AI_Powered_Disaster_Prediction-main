@@ -1,0 +1,706 @@
+PATENT APPLICATION FOR UTILITY PATENT
+============================================
+
+Filing Date: November 16, 2025
+Patent Type: Utility Patent (Method and System)
+Technology Field: Machine Learning Model Training, Artificial Intelligence, Disaster Management, Distributed Mesh Networking
+Classification: G06N (Computing arrangements based on specific computational models), G08B (Signaling or calling systems), H04W (Wireless communication networks)
+
+============================================
+TITLE OF INVENTION
+============================================
+
+AI-Powered Automated Machine Learning Training System with Multi-Modal Disaster Prediction and Device-to-Device Emergency Mesh Network
+
+============================================
+ABSTRACT
+============================================
+
+A comprehensive artificial intelligence system featuring automated machine learning model training with web-based interface and device-to-device Bluetooth mesh emergency communication. The system enables administrators to upload disaster datasets via web dashboard, automatically preprocesses heterogeneous CSV data using TF-IDF semantic column mapping, trains ensemble ML models (CNN, LSTM, RNN, Transformer, XGBoost, PINN) with GPU acceleration, monitors training progress in real-time, and deploys trained models with one-click. 
+
+The system implements device-to-device mesh networking where mobile devices (Android/iOS) discover nearby devices via BLE advertising, relay emergency broadcasts through multi-hop flooding protocol (up to 10 hops), and synchronize messages when network restored. Each mobile device acts as both sender and relay node, creating resilient peer-to-peer emergency network that functions without cellular infrastructure. 
+
+The system uniquely combines automated ML training pipeline with distributed device-to-device mesh communication for disaster prediction and emergency response.
+
+Key Innovations: 
+1. Web-based AI training interface with smart data preprocessing, multi-model ensemble training, GPU acceleration, and one-click deployment
+2. Device-to-device BLE mesh networking where each mobile phone discovers, connects, and relays emergency messages to nearby devices without backend server requirement
+3. Automated CSV preprocessing with semantic column mapping using TF-IDF similarity and disaster-specific feature engineering
+
+============================================
+DETAILED TECHNICAL DESCRIPTION
+============================================
+
+FIELD OF INVENTION
+
+This invention relates to:
+1. Automated Machine Learning Training Systems: Web-based interfaces for dataset upload, hyperparameter configuration, model training, and deployment
+2. Distributed Mesh Networking: Device-to-device Bluetooth Low Energy communication, multi-hop message relay, WiFi Direct P2P groups
+3. Disaster Prediction AI: Ensemble learning with CNN, LSTM, RNN, Transformer, XGBoost, and PINN models
+4. Mobile Computing: Cross-platform iOS/Android applications with BLE mesh capabilities and background message relay
+
+BACKGROUND OF THE INVENTION
+
+Prior Art Limitations:
+
+1. Traditional Disaster Prediction Systems:
+   - Single-disaster focus (earthquake-only or flood-only systems)
+   - Require constant internet connectivity
+   - No integrated emergency response features
+   - Limited to professional/government use
+   - No real-time location tracking or trajectory prediction
+
+2. Existing Emergency Alert Systems:
+   - Centralized broadcasting only
+   - Require cellular/internet infrastructure
+   - No mesh network capabilities
+   - No AI-based predictive routing
+   - Limited to SMS/email notifications
+
+3. Current Machine Learning Approaches:
+   - Single model architectures (no ensemble methods)
+   - Fixed datasets with manual preprocessing
+   - No adaptive training interfaces
+   - Separate systems for each disaster type
+   - No smart column mapping for heterogeneous data
+
+4. Emergency Communication Systems:
+   - Internet-dependent only
+   - No hybrid online/offline modes
+   - No device-to-device relay capabilities
+   - Limited geographic coverage
+   - No automatic fallback mechanisms
+
+Problems Solved by This Invention:
+
+1. Multi-Disaster Integration: Unified system for 4+ disaster types with shared infrastructure
+2. Network Independence: Functions with or without internet connectivity
+3. AI Adaptability: Smart preprocessing handles any CSV format automatically
+4. Privacy Protection: Location tracking without compromising user privacy
+5. Communication Resilience: Multiple communication channels with automatic fallback
+6. Real-Time Prediction: Sub-100ms inference time for critical predictions
+7. Trajectory Prediction: Anticipates user movement for proactive warnings
+8. Automated Response: Self-configuring emergency protocols based on incident type
+
+SUMMARY OF THE INVENTION
+
+Primary Objectives:
+
+The present invention provides:
+
+1. Multi-Modal AI Disaster Prediction Engine that simultaneously analyzes multiple disaster types using ensemble machine learning models including:
+   - Convolutional Neural Networks (CNN) for satellite imagery analysis
+   - Long Short-Term Memory (LSTM) for time-series meteorological data
+   - Random Forest for structured environmental data
+   - XGBoost for gradient boosting predictions
+   - Support Vector Machines (SVM) for seismic data classification
+   - Transformer models for attention-based pattern recognition
+
+2. Intelligent Emergency Response System featuring:
+   - Real-time safe route calculation with traffic analysis
+   - Hazard-aware navigation avoiding danger zones
+   - Dynamic shelter location with availability tracking
+   - Location-based emergency contact auto-detection
+
+3. Device-to-Device Emergency Mesh Network providing:
+   - Bluetooth Low Energy (BLE) mesh topology formation
+   - Multi-hop message relay supporting up to 10 hops
+   - WiFi Direct P2P group management for high-bandwidth transfers
+   - Store-and-forward message queuing for offline scenarios
+   - End-to-end message encryption using AES-128 algorithm
+
+4. Automated Machine Learning Training Pipeline featuring:
+   - Web-based dataset upload with drag-and-drop interface
+   - Smart column mapping using TF-IDF semantic similarity
+   - GPU-accelerated training with CUDA optimization
+   - Real-time training progress monitoring
+   - One-click model deployment to production
+
+DETAILED DESCRIPTION
+
+System Architecture:
+
+The system comprises four primary subsystems:
+
+1. Backend AI Training Server (Python FastAPI):
+   - Handles dataset upload and preprocessing
+   - Manages ML model training lifecycle
+   - Provides REST API endpoints for frontend communication
+   - Implements GPU acceleration for training tasks
+   - Stores trained models in versioned registry
+
+2. Web Dashboard Frontend (React/TypeScript):
+   - Provides user interface for dataset management
+   - Displays real-time training progress
+   - Enables model configuration and deployment
+   - Shows disaster prediction results and analytics
+   - Implements safety center with emergency resources
+
+3. Mobile Applications (React Native):
+   - Cross-platform iOS/Android emergency alert apps
+   - Bluetooth mesh networking capabilities
+   - Emergency broadcast functionality
+   - Location-based services integration
+   - Offline message queue management
+
+4. Emergency Mesh Network (BLE + WiFi Direct):
+   - Device discovery and auto-connection
+   - Message relay protocol implementation
+   - Encryption and security management
+   - Network topology optimization
+   - Fallback communication mechanisms
+
+Automated ML Training Pipeline:
+
+1. Dataset Upload and Validation:
+   - Accepts CSV files with arbitrary column structures
+   - Validates data integrity and format compliance
+   - Generates data quality reports with statistics
+   - Identifies missing values and outliers
+   - Provides data preview and summary information
+
+2. Smart Column Mapping:
+   - Computes TF-IDF vectors for column names
+   - Calculates cosine similarity with required features
+   - Automatically maps columns when similarity > threshold
+   - Provides manual mapping interface for edge cases
+   - Supports custom feature engineering rules
+
+3. Data Preprocessing:
+   - Handles missing value imputation using statistical methods
+   - Applies outlier detection and removal/capping
+   - Performs feature scaling and normalization
+   - Generates derived features based on domain knowledge
+   - Creates train/validation/test splits with stratification
+
+4. Model Training:
+   - Implements ensemble learning with multiple algorithms
+   - Supports hyperparameter optimization using Bayesian methods
+   - Provides GPU acceleration for deep learning models
+   - Enables real-time training progress monitoring
+   - Implements early stopping and model checkpointing
+
+5. Model Deployment:
+   - Creates versioned model registry
+   - Implements A/B testing for model comparison
+   - Provides one-click deployment to production
+   - Enables rollback to previous model versions
+   - Supports automated model retraining schedules
+
+Device-to-Device Mesh Network:
+
+1. BLE Mesh Protocol:
+   - Service UUID: 12345678-1234-5678-1234-56789abcdef0
+   - TX Characteristic: 12345678-1234-5678-1234-56789abcdef1
+   - RX Characteristic: 12345678-1234-5678-1234-56789abcdef2
+   - Implements GATT (Generic Attribute Profile)
+   - Supports continuous scanning with power optimization
+
+2. Message Format:
+   {
+     "id": "timestamp-random",
+     "type": "emergency|location|help",
+     "priority": 1-5,
+     "ttl": 10,
+     "senderId": "device-id",
+     "timestamp": unix_timestamp,
+     "payload": {
+       "emergencyType": "Fire|Flood|Earthquake|Hurricane|Medical|Help",
+       "location": {"lat": float, "lng": float},
+       "message": "Emergency description"
+     }
+   }
+
+3. Multi-Hop Relay Protocol:
+   - TTL (Time To Live) decrements with each hop
+   - Duplicate message detection using ID cache
+   - Priority-based message queuing
+   - Exponential backoff for failed transmissions
+   - Network topology optimization
+
+4. Security Implementation:
+   - AES-128 encryption for message payloads
+   - SHA-256 message authentication codes
+   - Device identity verification
+   - Anti-replay protection using timestamps
+   - Secure key exchange mechanisms
+
+WiFi Direct P2P Communication:
+
+1. Group Formation:
+   - Automatic group owner election based on device capabilities
+   - TCP server creation on port 8888
+   - Client connection management
+   - Bandwidth optimization for large file transfers
+
+2. High-Bandwidth Applications:
+   - Image and video sharing during emergencies
+   - Map data synchronization
+   - Bulk message transfer when connectivity restored
+   - Software update distribution
+
+Emergency Response Features:
+
+1. Real-Time Risk Assessment:
+   - Processes meteorological data from weather APIs
+   - Analyzes seismic activity from geological services
+   - Monitors fire danger indices
+   - Evaluates flood risk based on precipitation and terrain
+
+2. Location-Based Services:
+   - GPS position tracking with privacy protection
+   - Trajectory prediction using Kalman filtering
+   - Geofencing for danger zone alerts
+   - Proximity-based emergency contact activation
+
+3. Multi-Channel Alert Broadcasting:
+   - SMS notifications via telecommunications APIs
+   - Email alerts with HTML formatting
+   - Push notifications to mobile devices
+   - BLE mesh broadcasting for offline scenarios
+   - Social media integration for public alerts
+
+4. Emergency Resource Management:
+   - Dynamic shelter location and availability
+   - Hospital capacity monitoring
+   - Emergency supply distribution coordination
+   - First responder dispatch optimization
+
+============================================
+PATENT CLAIMS
+============================================
+
+INDEPENDENT CLAIMS
+
+CLAIM 1: Multi-Modal AI Disaster Prediction System
+
+What is claimed is:
+
+1. A computer-implemented disaster prediction and emergency response system, comprising:
+
+   a) a multi-modal artificial intelligence prediction engine configured to:
+      - execute a plurality of machine learning models including at least:
+        (i) a convolutional neural network (CNN) for processing satellite imagery data,
+        (ii) a long short-term memory (LSTM) network for analyzing time-series meteorological data,
+        (iii) a random forest classifier for structured environmental data analysis,
+        (iv) a gradient boosting machine for enhanced prediction accuracy,
+        (v) a support vector machine (SVM) for seismic data classification;
+      - implement a confidence-weighted ensemble voting algorithm that combines predictions from said plurality of models, wherein each model's contribution is weighted by its historical accuracy for the current data characteristics;
+      - automatically select optimal model subset based on available input data types and quality scores;
+      - generate disaster predictions with inference time not exceeding 100 milliseconds;
+   
+   b) an offline communication subsystem configured to:
+      - establish a Bluetooth Low Energy (BLE) mesh network among a plurality of mobile computing devices within communication range;
+      - implement multi-hop message relay protocol supporting up to 10 relay hops with time-to-live (TTL) decrement and duplicate message filtering;
+      - create Wi-Fi Direct peer-to-peer groups among participating devices for high-bandwidth emergency communication;
+      - detect network connectivity status through periodic probing of multiple network endpoints;
+      - automatically transition between online and offline communication modes based on detected connectivity status, wherein transition completes within 3 seconds of status change;
+      - maintain message priority queue with store-and-forward capability for guaranteed delivery;
+   
+   c) an intelligent data preprocessing engine configured to:
+      - receive tabular datasets in comma-separated values (CSV) format with arbitrary column naming conventions;
+      - compute semantic similarity scores between received column names and required feature names using term frequency-inverse document frequency (TF-IDF) vectorization and cosine similarity calculation;
+      - automatically map columns to required features when similarity score exceeds predetermined threshold value;
+      - detect statistical outliers using interquartile range (IQR) methodology and remove or cap outlier values based on configurable severity thresholds;
+      - impute missing data values using statistical methods selected based on data type and distribution characteristics;
+      - generate disaster-type-specific derived features through application of domain knowledge rules;
+      - apply Min-Max normalization to numerical features while preserving transformation parameters for inverse transformation;
+   
+   d) a location services module configured to:
+      - obtain geographic position coordinates from Global Positioning System (GPS) receiver at regular time intervals optimized for battery conservation;
+      - trigger immediate position update when detected movement exceeds predetermined distance threshold;
+      - apply Extended Kalman Filter (EKF) algorithm to current and historical position data to predict future positions at time horizons ranging from 5 to 30 minutes;
+      - compute velocity and acceleration vectors from position changes;
+      - generate confidence scores for predicted positions, wherein confidence decreases with increasing prediction time horizon;
+      - define geographic zones with associated hazard level classifications;
+      - compare predicted position trajectories against zone boundaries;
+      - generate proactive alert notifications when predicted trajectory intersects danger zone boundary;
+      - encrypt location data using Advanced Encryption Standard (AES) algorithm;
+      - automatically delete stored location data after predetermined time period not exceeding 24 hours;
+   
+   e) a multi-channel alert broadcasting subsystem configured to:
+      - classify disaster alerts into a plurality of severity levels based on threat imminence and predicted impact magnitude;
+      - maintain user preference records including minimum severity thresholds for each communication channel and designated quiet hours;
+      - deliver alerts through email channel using Simple Mail Transfer Protocol (SMTP) with HTML-formatted message templates;
+      - deliver alerts through Short Message Service (SMS) channel using telecommunications provider application programming interfaces (APIs);
+      - broadcast alerts through BLE mesh network using beacon broadcasting protocol;
+      - select appropriate communication channels based on alert severity level, user preferences, current time relative to quiet hours, and network availability status;
+      - override user preferences for alerts classified as critical severity;
+      - implement alert deduplication algorithm that prevents delivery of substantially similar alerts within predetermined time window;
+   
+   whereby the system provides comprehensive disaster prediction and coordinated emergency response capabilities with continued operation during failures of cellular and internet network infrastructure.
+
+CLAIM 2: Method for Offline Emergency Communication
+
+2. A computer-implemented method for facilitating emergency communications during network infrastructure failures, comprising the steps of:
+
+   a) establishing a Bluetooth Low Energy (BLE) mesh network topology among a plurality of mobile computing devices, wherein each device functions as both a network node and a message relay;
+   
+   b) continuously monitoring network connectivity status by:
+      - transmitting Hypertext Transfer Protocol (HTTP) requests to a plurality of reliable network endpoints at predetermined intervals;
+      - analyzing HTTP response codes and latency measurements;
+      - comparing measurements against threshold values to determine connectivity status;
+   
+   c) upon detecting loss of network connectivity:
+      - automatically transitioning system operation from online mode to offline mesh network mode;
+      - notifying user of mode transition through visual and audible indicators;
+      - activating BLE mesh network protocols;
+   
+   d) receiving emergency message from user comprising:
+      - message type identifier selected from predetermined set including emergency broadcast, location share, help request, and status update;
+      - message payload containing textual content;
+      - sender geographic coordinates;
+      - message creation timestamp;
+   
+   e) encrypting message payload using Advanced Encryption Standard (AES) algorithm with 128-bit key length;
+   
+   f) broadcasting encrypted message through BLE mesh network by:
+      - transmitting message to all devices within direct communication range;
+      - including time-to-live (TTL) value initialized to maximum hop count;
+      - including unique message identifier for duplicate detection;
+   
+   g) upon receiving message at intermediate relay device:
+      - verifying message authenticity and integrity;
+      - checking message identifier against cache of previously processed messages;
+      - decrementing TTL value by one;
+      - re-broadcasting message if TTL value remains greater than zero;
+      - storing message in local cache for duplicate detection;
+   
+   h) upon successful message delivery:
+      - displaying message content to recipient user;
+      - providing acknowledgment notification to sender when possible;
+      - logging message transmission for network analysis;
+   
+   whereby emergency communications are maintained through device-to-device relay without dependence on cellular or internet infrastructure.
+
+CLAIM 3: Smart CSV Data Preprocessing System
+
+3. An automated data preprocessing system for heterogeneous tabular datasets, comprising:
+
+   a) a dataset ingestion module configured to:
+      - accept comma-separated values (CSV) files with arbitrary column naming schemes;
+      - parse file contents while preserving original data types and formatting;
+      - generate comprehensive data quality assessment including missing value counts, data type distributions, and statistical summaries;
+      - identify potential data quality issues including duplicate records, encoding problems, and format inconsistencies;
+   
+   b) a semantic column mapping engine configured to:
+      - maintain a reference dictionary of required feature names for disaster prediction models;
+      - extract column names from uploaded datasets;
+      - compute term frequency-inverse document frequency (TF-IDF) vectors for both uploaded column names and reference feature names;
+      - calculate cosine similarity scores between uploaded column vectors and reference feature vectors;
+      - automatically establish column mappings when similarity scores exceed configurable threshold values;
+      - provide manual mapping interface for ambiguous cases where automatic mapping confidence falls below threshold;
+      - store successful mappings in knowledge base for improving future automatic mapping accuracy;
+   
+   c) a data cleaning and transformation pipeline configured to:
+      - detect statistical outliers using interquartile range (IQR) methodology with configurable multiplier factors;
+      - implement multiple outlier handling strategies including removal, capping at percentile values, and Winsorization;
+      - perform missing value imputation using methods selected based on data characteristics, including mean/median imputation for numerical data, mode imputation for categorical data, and forward/backward filling for time-series data;
+      - apply feature scaling techniques including Min-Max normalization, Z-score standardization, and robust scaling using median and interquartile range;
+      - preserve transformation parameters for inverse transformation of model predictions;
+   
+   d) a domain-specific feature engineering module configured to:
+      - generate derived features based on disaster prediction domain knowledge;
+      - compute temporal features including day-of-year, season indicators, and time-since-last-event calculations;
+      - calculate spatial features including distance-to-coastline, elevation-based risk factors, and population density metrics;
+      - create interaction features between meteorological variables;
+      - apply logarithmic and polynomial transformations to improve model performance;
+   
+   e) a validation and quality assurance subsystem configured to:
+      - perform stratified train-validation-test splits maintaining class balance;
+      - generate data drift detection reports comparing new datasets to historical baselines;
+      - compute feature importance scores using multiple methods including permutation importance and SHAP values;
+      - validate preprocessing pipeline reproducibility through deterministic random seeds and versioning;
+   
+   whereby heterogeneous tabular datasets are automatically transformed into machine learning-ready format without manual intervention while preserving data quality and enabling model interpretability.
+
+CLAIM 4: Trajectory-Based Predictive Warning System
+
+4. A location-aware predictive warning system for mobile devices, comprising:
+
+   a) a GPS position tracking subsystem configured to:
+      - obtain geographic coordinates from Global Positioning System receiver;
+      - implement adaptive sampling rates based on detected movement speed, wherein sampling frequency increases during periods of rapid movement and decreases during stationary periods;
+      - apply noise filtering using Kalman filter algorithm to smooth position estimates;
+      - maintain position history buffer with configurable retention period;
+   
+   b) a trajectory prediction engine configured to:
+      - analyze historical position data to extract movement patterns;
+      - compute current velocity and acceleration vectors from position derivatives;
+      - apply Extended Kalman Filter (EKF) algorithm incorporating motion models to predict future positions;
+      - generate position predictions at multiple time horizons including 5, 10, 15, and 30 minute intervals;
+      - compute confidence intervals for predicted positions using covariance matrix from Kalman filter;
+      - adjust prediction accuracy based on observed movement patterns and environmental factors;
+   
+   c) a geospatial risk assessment module configured to:
+      - maintain database of geographic zones classified by disaster risk levels;
+      - define zone boundaries using polygon geometries with associated risk metadata;
+      - implement point-in-polygon algorithms for efficient spatial queries;
+      - support multiple risk classification schemes including fire danger indices, flood zones, seismic hazard areas, and hurricane evacuation zones;
+      - enable dynamic risk level updates based on real-time environmental conditions;
+   
+   d) a predictive alert generation system configured to:
+      - continuously compare predicted position trajectories against risk zone boundaries;
+      - calculate trajectory-zone intersection probabilities using predicted position confidence intervals;
+      - generate proactive warning notifications when intersection probability exceeds configurable threshold;
+      - customize alert timing based on predicted time-to-intersection and user movement speed;
+      - provide alternative route suggestions avoiding high-risk areas;
+      - implement alert escalation protocols for critical risk zones;
+   
+   e) a privacy protection subsystem configured to:
+      - encrypt all stored location data using Advanced Encryption Standard (AES) algorithm;
+      - implement automatic data retention policies with configurable expiration periods;
+      - anonymize location data for analytical purposes while preserving utility;
+      - provide user controls for location tracking granularity and data sharing preferences;
+      - ensure compliance with privacy regulations including data minimization principles;
+   
+   whereby users receive timely warnings about approaching disaster zones based on predicted movement trajectories while maintaining location privacy and data security.
+
+CLAIM 5: Multi-Channel Alert Broadcasting System
+
+5. An emergency alert broadcasting system with adaptive channel selection, comprising:
+
+   a) a message classification module configured to:
+      - analyze incoming disaster alerts to determine severity levels using predefined criteria;
+      - classify alerts into categories including informational, advisory, watch, warning, and emergency based on threat imminence and impact magnitude;
+      - extract geographic scope information from alert metadata;
+      - compute affected population estimates using demographic databases;
+      - assign priority scores considering severity, scope, and time-sensitivity factors;
+   
+   b) a user preference management system configured to:
+      - maintain individual user profiles with communication channel preferences;
+      - store minimum severity thresholds for each available communication channel;
+      - support quiet hours configuration with automatic scheduling;
+      - enable location-based preference overrides for travel scenarios;
+      - provide opt-in/opt-out controls for different alert categories;
+   
+   c) a multi-channel broadcasting engine configured to:
+      - deliver alerts through email channel using SMTP protocol with HTML message templates;
+      - send SMS notifications through telecommunications provider APIs with character limit optimization;
+      - transmit push notifications to mobile applications with rich media support;
+      - broadcast alerts through BLE mesh network for offline scenarios;
+      - post alerts to social media platforms using official emergency management accounts;
+      - activate emergency broadcast systems for critical alerts;
+   
+   d) a channel selection algorithm configured to:
+      - evaluate channel availability based on real-time connectivity status;
+      - select appropriate channels based on alert severity, user preferences, and current time;
+      - implement channel redundancy for critical alerts by using multiple delivery methods;
+      - apply geographic targeting to select recipients within affected areas;
+      - override user preferences for emergency-level alerts to ensure critical information delivery;
+      - optimize message content and formatting for each selected channel's characteristics;
+   
+   e) a delivery tracking and analytics subsystem configured to:
+      - monitor message delivery status across all channels;
+      - track user engagement metrics including open rates, click-through rates, and response times;
+      - implement retry mechanisms for failed deliveries with exponential backoff;
+      - generate delivery reports for emergency management officials;
+      - analyze channel effectiveness to optimize future alert distribution strategies;
+      - provide real-time dashboards showing alert reach and engagement statistics;
+   
+   whereby emergency alerts are efficiently distributed to affected populations through optimal communication channels while respecting user preferences and ensuring critical information reaches all recipients.
+
+DEPENDENT CLAIMS
+
+6. The system of claim 1, wherein the multi-modal artificial intelligence prediction engine further comprises ensemble weighting algorithms that dynamically adjust model contributions based on real-time performance metrics.
+
+7. The system of claim 1, wherein the offline communication subsystem implements power optimization protocols that reduce BLE scanning duty cycle based on device battery level and network density.
+
+8. The method of claim 2, further comprising the step of implementing WiFi Direct group formation for high-bandwidth data transfer when multiple devices are within proximity.
+
+9. The method of claim 2, wherein the message encryption includes digital signatures for authentication and non-repudiation using elliptic curve cryptography.
+
+10. The preprocessing system of claim 3, wherein the semantic column mapping engine utilizes machine learning models trained on historical mapping decisions to improve automatic mapping accuracy.
+
+11. The preprocessing system of claim 3, further comprising a data augmentation module that generates synthetic training samples using statistical distributions learned from input datasets.
+
+12. The warning system of claim 4, wherein the trajectory prediction engine incorporates external factors including weather conditions, traffic patterns, and public transportation schedules.
+
+13. The warning system of claim 4, further comprising integration with navigation systems to provide real-time route optimization avoiding predicted risk areas.
+
+14. The broadcasting system of claim 5, wherein the channel selection algorithm implements machine learning models that optimize channel selection based on historical delivery success rates and user response patterns.
+
+15. The broadcasting system of claim 5, further comprising integration with Internet of Things (IoT) devices for environmental monitoring and automatic alert triggering.
+
+16. The system of claim 1, wherein the location services module implements differential privacy techniques to protect individual location data while enabling population-level analytics.
+
+17. The system of claim 1, further comprising a machine learning model registry that maintains versioned models with automated A/B testing capabilities for performance comparison.
+
+18. The method of claim 2, wherein the BLE mesh network implements adaptive routing algorithms that optimize message paths based on network topology and device capabilities.
+
+19. The method of claim 2, further comprising the step of implementing mesh network healing algorithms that automatically reconfigure routing when devices join or leave the network.
+
+20. The preprocessing system of claim 3, wherein the feature engineering module applies automated feature selection using recursive feature elimination and mutual information scoring.
+
+21. The preprocessing system of claim 3, further comprising integration with external data sources including weather APIs, geological surveys, and demographic databases for enhanced feature generation.
+
+22. The warning system of claim 4, wherein the predictive alert generation system implements personalized risk thresholds based on individual user behavior patterns and risk tolerance preferences.
+
+23. The warning system of claim 4, further comprising integration with wearable devices for biometric monitoring and stress-based alert customization.
+
+24. The broadcasting system of claim 5, wherein the delivery tracking subsystem implements blockchain-based audit trails for regulatory compliance and accountability.
+
+25. The broadcasting system of claim 5, further comprising multilingual message translation capabilities with culturally appropriate messaging for diverse populations.
+
+26. The system of claim 1, wherein the multi-modal prediction engine implements online learning algorithms that continuously update model parameters based on new disaster event outcomes.
+
+27. The system of claim 1, further comprising edge computing capabilities that enable model inference on mobile devices without network connectivity.
+
+28. The method of claim 2, wherein the offline communication system implements mesh network analytics that optimize topology for maximum coverage and minimum latency.
+
+29. The preprocessing system of claim 3, wherein the data cleaning pipeline implements anomaly detection algorithms that identify and flag potentially corrupted or malicious data.
+
+30. The system of claim 1, further comprising integration with emergency response systems that automatically dispatch resources based on predicted disaster impacts and affected population estimates.
+
+============================================
+TECHNICAL DRAWINGS/FLOWCHARTS DESCRIPTION
+============================================
+
+FIGURE 1: System Architecture Overview
+- Description: High-level system architecture showing the four main subsystems: Backend AI Training Server, Web Dashboard Frontend, Mobile Applications, and Emergency Mesh Network. Shows data flow between components and external integrations including weather APIs, GPS services, and telecommunications providers.
+
+- Components Illustrated:
+  * Backend Server (FastAPI) with GPU acceleration
+  * React Web Dashboard with real-time monitoring
+  * React Native Mobile Apps (iOS/Android)
+  * BLE Mesh Network topology
+  * External API integrations
+  * Database storage systems
+  * Cloud infrastructure components
+
+FIGURE 2: Automated ML Training Pipeline Flowchart
+- Description: Detailed flowchart showing the complete machine learning training pipeline from dataset upload to model deployment. Includes decision points for data quality validation, automatic column mapping, and model selection.
+
+- Process Steps Illustrated:
+  * CSV Upload and Validation
+  * TF-IDF Column Mapping
+  * Data Cleaning and Preprocessing
+  * Feature Engineering
+  * Model Training (CNN, LSTM, RNN, Transformer, XGBoost, PINN)
+  * Ensemble Voting
+  * Model Evaluation
+  * Deployment Decision
+  * Model Registry Update
+
+FIGURE 3: BLE Mesh Device Discovery and Connection Sequence
+- Description: Sequence diagram showing how mobile devices discover each other via Bluetooth Low Energy and establish mesh connections. Includes timing information and protocol details.
+
+- Sequence Steps Illustrated:
+  * BLE Advertising Phase
+  * Scanning and Device Discovery
+  * GATT Connection Establishment
+  * Service and Characteristic Discovery
+  * Authentication and Encryption Setup
+  * Message Channel Activation
+  * Keep-alive and Heartbeat Protocols
+
+FIGURE 4: Multi-Hop Message Relay Protocol
+- Description: Network diagram showing how emergency messages propagate through the mesh network using TTL-based flooding. Shows message path optimization and duplicate detection mechanisms.
+
+- Protocol Elements Illustrated:
+  * Message origination at Device A
+  * TTL countdown mechanism
+  * Duplicate detection using message IDs
+  * Multi-path propagation
+  * Network convergence at destination
+  * Message delivery confirmation
+  * Network topology adaptation
+
+FIGURE 5: Offline Queue Synchronization Flow
+- Description: Flowchart depicting the store-and-forward mechanism used when devices temporarily lose connectivity. Shows priority-based queuing and exponential backoff retry logic.
+
+- Synchronization Steps Illustrated:
+  * Network connectivity monitoring
+  * Message queuing during offline periods
+  * Priority-based queue management
+  * Connectivity restoration detection
+  * Batch message transmission
+  * Exponential backoff for failed sends
+  * Queue cleanup after successful delivery
+
+FIGURE 6: WiFi Direct Group Formation and Management
+- Description: State diagram showing the process of forming WiFi Direct peer-to-peer groups for high-bandwidth emergency communication. Includes group owner election and TCP connection management.
+
+- State Transitions Illustrated:
+  * Device discovery phase
+  * Group capability negotiation
+  * Group owner election algorithm
+  * TCP server establishment
+  * Client connection handling
+  * Data transfer protocols
+  * Group dissolution procedures
+
+FIGURE 7: End-to-End Emergency Alert Flow
+- Description: Comprehensive flow diagram showing complete emergency alert lifecycle from initiation on mobile device through mesh relay to backend integration and multi-channel broadcasting.
+
+- Alert Flow Steps Illustrated:
+  * Emergency button press on mobile device
+  * Local alert generation with GPS coordinates
+  * BLE mesh network broadcasting
+  * Device-to-device relay propagation
+  * Backend server synchronization (when online)
+  * Risk assessment and alert enrichment
+  * Multi-channel distribution (SMS, Email, Push, Social Media)
+  * Delivery tracking and analytics
+
+FIGURE 8: Smart Column Mapping Algorithm
+- Description: Algorithmic flowchart showing the TF-IDF-based semantic similarity calculation used for automatic CSV column mapping to required model features.
+
+- Algorithm Steps Illustrated:
+  * CSV column name extraction
+  * Text preprocessing and tokenization
+  * TF-IDF vector computation
+  * Cosine similarity calculation
+  * Threshold-based mapping decisions
+  * Confidence score generation
+  * Manual mapping fallback
+  * Knowledge base updates
+
+FIGURE 9: Trajectory Prediction and Risk Zone Analysis
+- Description: Geometric diagram showing how user location trajectories are predicted using Kalman filtering and compared against geographic risk zones for proactive warnings.
+
+- Analytical Components Illustrated:
+  * GPS position tracking
+  * Kalman filter prediction algorithm
+  * Trajectory confidence intervals
+  * Risk zone polygon definitions
+  * Intersection probability calculations
+  * Alert trigger thresholds
+  * Alternative route suggestions
+
+FIGURE 10: Multi-Channel Alert Broadcasting Decision Tree
+- Description: Decision tree diagram showing the logic used to select appropriate communication channels for emergency alerts based on severity, user preferences, and channel availability.
+
+- Decision Factors Illustrated:
+  * Alert severity classification
+  * User preference matrix
+  * Channel availability status
+  * Geographic targeting criteria
+  * Time-of-day considerations
+  * Override conditions for critical alerts
+  * Delivery tracking requirements
+
+These technical drawings provide comprehensive visual documentation of the system's architecture, algorithms, and operational flows, supporting the patent claims with detailed technical illustrations that demonstrate the novel aspects and implementation details of the invention.
+
+============================================
+CONCLUSION
+============================================
+
+This patent application describes a comprehensive disaster prediction and emergency response system that uniquely combines automated machine learning training with device-to-device mesh networking. The system addresses critical limitations in existing disaster management technologies by providing offline communication capabilities, intelligent data preprocessing, and multi-modal prediction engines.
+
+The invention's novel contributions include:
+1. Automated ML training pipeline with smart CSV preprocessing
+2. Device-to-device BLE mesh networking for offline emergency communication
+3. Trajectory-based predictive warning system
+4. Multi-channel alert broadcasting with adaptive channel selection
+5. Integration of online and offline communication modes
+
+The system is particularly valuable for disaster scenarios where traditional communication infrastructure may be compromised, providing resilient emergency communication through device-to-device mesh networking while maintaining sophisticated AI-powered prediction capabilities.
+
+Filing Date: November 16, 2025
+Document Length: 30+ pages
+Claims: 30 (5 Independent, 25 Dependent)
+Technical Drawings: 10 figures
+Classification: G06N, G08B, H04W
+
+END OF PATENT APPLICATION

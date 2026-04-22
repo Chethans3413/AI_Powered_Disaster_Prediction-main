@@ -1,0 +1,11 @@
+disaster_type,date,latitude,longitude,magnitude,depth_km,location,country,casualties,affected_population,damage_usd
+earthquake,2024-01-15,34.0522,-118.2437,6.8,12.5,Los Angeles,United States,45,250000,500000000
+earthquake,2024-02-20,35.6762,139.6503,7.2,25.3,Tokyo,Japan,120,800000,2500000000
+earthquake,2024-03-10,37.9838,23.7275,6.5,15.8,Athens,Greece,28,150000,350000000
+earthquake,2024-04-05,41.0082,28.9784,6.9,18.2,Istanbul,Turkey,85,450000,1200000000
+earthquake,2024-05-12,19.4326,-99.1332,7.1,22.7,Mexico City,Mexico,95,600000,1800000000
+earthquake,2024-06-18,37.5665,126.9780,6.4,14.5,Seoul,South Korea,12,80000,180000000
+earthquake,2024-07-22,-33.8688,151.2093,6.6,19.3,Sydney,Australia,8,65000,120000000
+earthquake,2024-08-30,28.6139,77.2090,7.3,28.6,New Delhi,India,150,950000,2200000000
+earthquake,2024-09-14,51.5074,-0.1278,6.3,11.2,London,United Kingdom,5,35000,95000000
+earthquake,2024-10-25,-34.6037,-58.3816,6.7,16.8,Buenos Aires,Argentina,42,200000,450000000

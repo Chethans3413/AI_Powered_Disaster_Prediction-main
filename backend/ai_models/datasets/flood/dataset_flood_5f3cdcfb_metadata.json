@@ -1,0 +1,13 @@
+{
+  "dataset_id": "dataset_flood_5f3cdcfb",
+  "filename": "dataset_flood_5f3cdcfb_flood_from_nasa_disaster_dataset.csv",
+  "original_filename": "nasa_disaster_dataset.csv",
+  "disaster_type": "flood",
+  "description": "Auto-split from nasa_disaster_dataset.csv",
+  "size_bytes": 1158516,
+  "records_count": 17347,
+  "uploaded_by": "admin",
+  "uploaded_at": "2025-11-13T11:24:10.531575",
+  "file_path": "C:\\Users\\thrin\\Desktop\\Major Project\\DISASTER 2.0\\backend\\ai_models\\datasets\\flood\\dataset_flood_5f3cdcfb_flood_from_nasa_disaster_dataset.csv",
+  "source": "multi_disaster_split"
+}

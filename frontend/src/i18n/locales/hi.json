@@ -1,0 +1,73 @@
+{
+  "app": {
+    "title": "एआई आपदा पूर्वानुमान प्रणाली",
+    "subtitle": "रियल-टाइम आपदा निगरानी और आपातकालीन प्रतिक्रिया"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "safetyDashboard": "सुरक्षा डैशबोर्ड",
+    "map": "पूर्वानुमान मानचित्र",
+    "emergency": "आपातकालीन सेवाएं",
+    "safety": "सुरक्षा",
+    "analytics": "विश्लेषण",
+    "settings": "सेटिंग्स"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "subtitle": "अपनी आपदा पूर्वानुमान प्रणाली प्राथमिकताओं को अनुकूलित करें",
+    "save": "परिवर्तन सहेजें",
+    "reset": "डिफ़ॉल्ट पर रीसेट करें",
+    "unsavedChanges": "आपके पास असहेजे परिवर्तन हैं। अपनी सेटिंग्स सहेजना न भूलें।",
+    "saveSuccess": "सेटिंग्स सफलतापूर्वक सहेजी गईं!",
+    "notifications": "सूचनाएं",
+    "mapDisplay": "मानचित्र और प्रदर्शन",
+    "predictions": "पूर्वानुमान",
+    "privacy": "गोपनीयता",
+    "appearance": "दिखावट"
+  },
+  "notifications": {
+    "alertSettings": "अलर्ट सेटिंग्स",
+    "enableNotifications": "सूचनाएं सक्षम करें",
+    "enableNotificationsDesc": "आपदा अलर्ट और अपडेट प्राप्त करें",
+    "emailAlerts": "ईमेल अलर्ट",
+    "emailAlertsDesc": "ईमेल के माध्यम से अलर्ट प्राप्त करें",
+    "pushNotifications": "पुश सूचनाएं",
+    "pushNotificationsDesc": "ब्राउज़र पुश सूचनाएं",
+    "smsAlerts": "एसएमएस अलर्ट",
+    "smsAlertsDesc": "महत्वपूर्ण घटनाओं के लिए टेक्स्ट संदेश अलर्ट"
+  },
+  "theme": {
+    "theme": "थीम",
+    "light": "हल्का",
+    "dark": "अंधेरा",
+    "auto": "सिस्टम डिफ़ॉल्ट",
+    "language": "भाषा",
+    "themeLanguage": "थीम और भाषा"
+  },
+  "emergency": {
+    "title": "आपातकालीन सेवाएं",
+    "shelters": "आपातकालीन आश्रय",
+    "contacts": "आपातकालीन संपर्क",
+    "safeRouting": "सुरक्षित मार्ग"
+  },
+  "prediction": {
+    "flood": "बाढ़",
+    "hurricane": "तूफान",
+    "earthquake": "भूकंप",
+    "fire": "आग",
+    "allDisasters": "सभी आपदाएं"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "warning": "चेतावनी",
+    "info": "जानकारी",
+    "close": "बंद करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "save": "सहेजें"
+  }
+}

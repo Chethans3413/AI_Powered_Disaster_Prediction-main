@@ -1,0 +1,11 @@
+disaster_type,date,latitude,longitude,wind_speed_kmh,pressure_mb,category,trajectory,location,country,casualties,affected_population,damage_usd
+hurricane,2024-01-12,25.7617,-80.1918,185,920,4,NW,Miami,United States,125,850000,2500000000
+hurricane,2024-02-20,18.4655,-66.1057,205,905,5,N,San Juan,Puerto Rico,95,420000,1800000000
+hurricane,2024-03-15,29.7604,-95.3698,165,935,3,NE,Houston,United States,68,650000,1500000000
+hurricane,2024-04-22,21.3099,-157.8581,195,915,4,W,Honolulu,United States,42,280000,950000000
+hurricane,2024-05-18,13.6929,100.7501,175,928,4,NW,Bangkok,Thailand,88,780000,1200000000
+hurricane,2024-06-25,14.5995,120.9842,210,898,5,W,Manila,Philippines,150,1200000,2800000000
+hurricane,2024-07-30,22.3964,114.1095,168,938,3,N,Hong Kong,China,52,520000,1100000000
+hurricane,2024-08-14,26.2285,127.6811,198,912,5,NE,Okinawa,Japan,105,680000,2200000000
+hurricane,2024-09-20,25.0343,-77.3963,182,922,4,NW,Nassau,Bahamas,35,180000,650000000
+hurricane,2024-10-28,10.6918,-61.2225,172,932,3,W,Port of Spain,Trinidad and Tobago,28,120000,420000000

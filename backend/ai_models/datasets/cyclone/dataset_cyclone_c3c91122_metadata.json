@@ -1,0 +1,13 @@
+{
+  "dataset_id": "dataset_cyclone_c3c91122",
+  "filename": "dataset_cyclone_c3c91122_cyclone_from_nasa_disaster_dataset.csv",
+  "original_filename": "nasa_disaster_dataset.csv",
+  "disaster_type": "cyclone",
+  "description": "Auto-split from nasa_disaster_dataset.csv",
+  "size_bytes": 855430,
+  "records_count": 12323,
+  "uploaded_by": "admin",
+  "uploaded_at": "2025-11-13T11:24:10.574964",
+  "file_path": "C:\\Users\\thrin\\Desktop\\Major Project\\DISASTER 2.0\\backend\\ai_models\\datasets\\cyclone\\dataset_cyclone_c3c91122_cyclone_from_nasa_disaster_dataset.csv",
+  "source": "multi_disaster_split"
+}

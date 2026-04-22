@@ -1,0 +1,88 @@
+{
+  "jobs": [
+    {
+      "job_id": "job_61ba498ff2d7",
+      "disaster_type": "earthquake",
+      "model_type": "cnn",
+      "status": "completed",
+      "progress": 100.0,
+      "started_at": "2025-11-12T13:30:08.652356",
+      "started_by": "admin",
+      "estimated_completion": "2025-11-12T15:30:08.652356",
+      "current_epoch": 100,
+      "total_epochs": 100,
+      "configuration": {
+        "dataset_path": "",
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "validation_split": 0.2,
+        "use_augmentation": true,
+        "hyperparameters": {}
+      },
+      "metrics": {
+        "loss": 0.005514534443591401,
+        "accuracy": 99.9,
+        "val_loss": 6.905285358428955,
+        "val_accuracy": 25.0
+      },
+      "model_id": "model_earthquake_1c61d282",
+      "completed_at": "2025-11-12T13:30:51.595146"
+    },
+    {
+      "job_id": "job_c7e852ecafd8",
+      "disaster_type": "flood",
+      "model_type": "cnn",
+      "status": "completed",
+      "progress": 100.0,
+      "started_at": "2025-11-13T11:25:28.626640",
+      "started_by": "admin",
+      "estimated_completion": "2025-11-13T13:25:28.626640",
+      "current_epoch": 100,
+      "total_epochs": 100,
+      "configuration": {
+        "dataset_path": "",
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "validation_split": 0.2,
+        "use_augmentation": true,
+        "hyperparameters": {}
+      },
+      "metrics": {
+        "loss": 1.3865346387028694,
+        "accuracy": 25.5,
+        "val_loss": 1.3852475370679582,
+        "val_accuracy": 24.5
+      },
+      "model_id": "model_flood_1c74c9d7",
+      "completed_at": "2025-11-13T11:27:29.430219"
+    },
+    {
+      "job_id": "job_8612777626da",
+      "disaster_type": "cyclone",
+      "model_type": "cnn",
+      "status": "completed",
+      "progress": 100.0,
+      "started_at": "2025-11-15T15:05:00.128667",
+      "started_by": "admin",
+      "estimated_completion": "2025-11-15T17:05:00.128667",
+      "current_epoch": 100,
+      "total_epochs": 100,
+      "configuration": {
+        "dataset_path": "",
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "validation_split": 0.2,
+        "use_augmentation": true,
+        "hyperparameters": {}
+      },
+      "metrics": {
+        "loss": 0.0075348446816860815,
+        "accuracy": 99.8,
+        "val_loss": 6.69726596559797,
+        "val_accuracy": 30.0
+      },
+      "model_id": "model_cyclone_744299fc",
+      "completed_at": "2025-11-15T15:09:25.016087"
+    }
+  ]
+}

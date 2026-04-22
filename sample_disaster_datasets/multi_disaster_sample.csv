@@ -1,0 +1,11 @@
+disaster_type,date,latitude,longitude,severity,location,country,casualties,affected_population,damage_usd,magnitude,depth_km,water_level_m,rainfall_mm,temperature_c,wind_speed_kmh
+earthquake,2024-01-15,34.0522,-118.2437,high,Los Angeles,United States,45,250000,500000000,6.8,12.5,,,,,
+flood,2024-02-08,23.8103,90.4125,critical,Dhaka,Bangladesh,85,1200000,850000000,,,8.5,350,,,
+fire,2024-03-20,34.0522,-118.2437,high,Los Angeles,United States,28,85000,850000000,,,,,42,65
+hurricane,2024-04-12,25.7617,-80.1918,critical,Miami,United States,125,850000,2500000000,,,,,,185
+earthquake,2024-05-18,35.6762,139.6503,critical,Tokyo,Japan,120,800000,2500000000,7.2,25.3,,,,,
+flood,2024-06-22,13.7563,100.5018,high,Bangkok,Thailand,42,650000,420000000,,,6.2,280,,,
+fire,2024-07-14,-33.8688,151.2093,critical,Sydney,Australia,42,120000,1200000000,,,,,45,72
+hurricane,2024-08-20,18.4655,-66.1057,critical,San Juan,Puerto Rico,95,420000,1800000000,,,,,,205
+earthquake,2024-09-10,37.9838,23.7275,moderate,Athens,Greece,28,150000,350000000,6.5,15.8,,,,,
+flood,2024-10-28,6.9271,79.8612,critical,Colombo,Sri Lanka,180,1450000,620000000,,,9.8,520,,,

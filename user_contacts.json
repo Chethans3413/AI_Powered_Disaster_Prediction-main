@@ -1,0 +1,14 @@
+{
+  "CHETHANS088@gmail.com": {
+    "user_id": "CHETHANS088@gmail.com",
+    "name": "Chethan S",
+    "email": "CHETHANS088@gmail.com",
+    "phone": "+919980832260",
+    "enable_email": true,
+    "enable_sms": true,
+    "severity_threshold": "moderate",
+    "created_at": "2026-04-21T09:35:07.220660",
+    "updated_at": "2026-04-21T09:35:07.220678",
+    "last_notified": null
+  }
+}

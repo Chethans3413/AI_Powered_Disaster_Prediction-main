@@ -1,0 +1,2406 @@
+Unnamed: 0,id,country,geolocation,level,adm1,location,disastertype,continent
+77,1099,Chile,Chanaral,2,Atacama,Chanaral,earthquake,South America
+78,1099,Chile,Diego De Almagro,3,Atacama,Diego de Almagro,earthquake,South America
+82,1115,Chile,Camina,3,Tarapaca,Camina,earthquake,South America
+83,1115,Chile,Iquique,3,Tarapaca,Alto Hospicio,earthquake,South America
+84,1115,Chile,Pica,3,Tarapaca,Pica,earthquake,South America
+85,1115,Chile,Pozo Almonte,3,Tarapaca,Pozo Almonte,earthquake,South America
+86,1120,Chile,Maria Elena,3,Antofagasta,Maria Elena,earthquake,South America
+92,2013,Ecuador,La Merced,3,Pichincha,La Merced,earthquake,South America
+93,2013,Ecuador,San Antonio,3,Pichincha,San Antonio,earthquake,South America
+94,2015,Ecuador,Bahia De Caraquez,3,Manabi,Bahia de Caraquez,earthquake,South America
+95,2015,Ecuador,Charapoto,3,Manabi,Charapoto,earthquake,South America
+112,2374,Greece,Agios Efstratios,3,Aegean,Agios Efstratios,earthquake,Europe
+113,2374,Greece,Lemnos,3,Aegean,Limnos,earthquake,Europe
+116,2391,Greece,Grevena,3,Epirus And Western Macedonia,Grevena-Kozani,earthquake,Europe
+117,2391,Greece,Kozani,3,Epirus And Western Macedonia,Kozani,earthquake,Europe
+118,2396,Greece,Elefsina,3,Attica,Elefsina,earthquake,Europe
+119,2396,Greece,Peristeri,3,Attica,Peristeri,earthquake,Europe
+120,2396,Greece,Petroupoli,3,Attica,Petroupoli,earthquake,Europe
+121,2397,Greece,Ioannina,3,Epirus And Western Macedonia,Michalitsi,earthquake,Europe
+122,2397,Greece,Preveza,3,Epirus And Western Macedonia,Mitikas,earthquake,Europe
+138,2552,Haiti,Kenscoff,3,Ouest,Kenscoff,earthquake,North America
+285,4421,Myanmar,Mogok,3,Mandalay,Mogok,earthquake,Asia
+286,4421,Myanmar,Singu,3,Mandalay,Singu,earthquake,Asia
+287,4421,Myanmar,Thabeikkyin,3,Mandalay,Thabeikkyin,earthquake,Asia
+290,4448,Nepal,Dhankuta,3,East,Dhankuta,earthquake,Asia
+291,4448,Nepal,Ilam,3,East,Ilam,earthquake,Asia
+292,4448,Nepal,Morang,3,East,Morang,earthquake,Asia
+293,4448,Nepal,Panchthar,3,East,Panchthar,earthquake,Asia
+294,4448,Nepal,Terhathum,3,East,Terathum,earthquake,Asia
+446,4470,Nepal,Bhaktapur,3,Central,Bhaktapur,earthquake,Asia
+447,4470,Nepal,Bhojpur,3,East,Bhojpur,earthquake,Asia
+448,4470,Nepal,Dhankuta,3,East,Dhankuta,earthquake,Asia
+449,4470,Nepal,Dolakha,3,Central,Dolakha,earthquake,Asia
+450,4470,Nepal,Ilam,3,East,Ilam,earthquake,Asia
+451,4470,Nepal,Jhapa,3,East,Jhapa,earthquake,Asia
+452,4470,Nepal,Kathmandu,3,Central,Kathmandu,earthquake,Asia
+453,4470,Nepal,Khotang,3,East,Khotang,earthquake,Asia
+454,4470,Nepal,Lalitpur,3,Central,Lalitpur,earthquake,Asia
+455,4470,Nepal,Panchthar,3,East,Panchthar,earthquake,Asia
+456,4470,Nepal,Ramechhap,3,Central,Ramechhap,earthquake,Asia
+457,4470,Nepal,Sankhuwasabha,3,East,Sankhuwasabha,earthquake,Asia
+458,4470,Nepal,Sindhupalchok,3,Central,Sindhupalchok,earthquake,Asia
+459,4470,Nepal,Solukhumbu,3,East,Solukhambu,earthquake,Asia
+460,4470,Nepal,Sunsari,3,East,Sunsari,earthquake,Asia
+461,4470,Nepal,Taplejung,3,East,Taplejung,earthquake,Asia
+462,4470,Nepal,Terhathum,3,East,Terhathum,earthquake,Asia
+463,4470,Nepal,Udayapur,3,East,Udayapur,earthquake,Asia
+496,4478,Nepal,Dhading,3,Central,Dhading,earthquake,Asia
+497,4478,Nepal,Dolakha,3,Central,Dolakha,earthquake,Asia
+498,4478,Nepal,Kathmandu,3,Central,Kathmandu,earthquake,Asia
+499,4478,Nepal,Kavrepalanchok,3,Central,Kavre,earthquake,Asia
+500,4478,Nepal,Lalitpur,3,Central,Lalitpur,earthquake,Asia
+501,4478,Nepal,Nuwakot,3,Central,Nuwakot,earthquake,Asia
+502,4478,Nepal,Ramechhap,3,Central,Ramechhap,earthquake,Asia
+503,4478,Nepal,Rasuwa,3,Central,Rasuwa,earthquake,Asia
+504,4478,Nepal,Sindhupalchok,3,Central,Sindhupalchowk,earthquake,Asia
+505,4479,Nepal,Sindhupalchok,3,Central,Sindhupalchowk,earthquake,Asia
+513,4715,Pakistan,Mithi,3,Sind,Mithi,earthquake,Asia
+524,4729,Pakistan,Battagram,3,N.W.F.P.,Batagram,earthquake,Asia
+525,4729,Pakistan,Kohistan,3,N.W.F.P.,Kohistan,earthquake,Asia
+526,4729,Pakistan,Mansehra,3,N.W.F.P.,Mansehra,earthquake,Asia
+547,4736,Pakistan,Abbottabad,3,N.W.F.P.,Abbottabad Tehsil,earthquake,Asia
+548,4736,Pakistan,Battagram,3,N.W.F.P.,Allai,earthquake,Asia
+549,4736,Pakistan,Kohistan,3,N.W.F.P.,Kohistan district,earthquake,Asia
+562,4769,Pakistan,Awaran,3,Baluchistan,Awaran,earthquake,Asia
+563,4769,Pakistan,Gwadar,3,Baluchistan,Gwadar,earthquake,Asia
+564,4769,Pakistan,Kech,3,Baluchistan,Kech,earthquake,Asia
+565,4769,Pakistan,Khuzdar,3,Baluchistan,Khuzdar,earthquake,Asia
+566,4769,Pakistan,Panjgur,3,Baluchistan,Panjgur,earthquake,Asia
+590,1099,Chile,Copiapo,3,Atacama,Copiapo,earthquake,South America
+591,1115,Chile,Colchane,3,Tarapaca,Colchane,earthquake,South America
+592,2396,Greece,Athens,3,Attica,Haidari,earthquake,Europe
+594,3439,Italy,Assisi,3,Umbria,Assisi,earthquake,Europe
+595,3439,Italy,Gubbio,3,Umbria,Gubbio,earthquake,Europe
+596,3441,Italy,Adrano,3,Sicily,Mt Etna,earthquake,Europe
+597,3441,Italy,Catania,3,Sicily,Catania,earthquake,Europe
+600,3468,Italy,Catania,3,Sicily,Catania,earthquake,Europe
+601,3468,Italy,Giarre,3,Sicily,Giarre,earthquake,Europe
+602,3468,Italy,Santa Venerina,3,Sicily,Santa Venerina,earthquake,Europe
+603,3468,Italy,Zafferana Etnea,3,Sicily,Zafferana Etnea,earthquake,Europe
+604,3479,Italy,Fossa,3,Abruzzo,Fossa,earthquake,Europe
+605,3479,Italy,Massa D' Albe,3,Abruzzo,Massa d'Albe,earthquake,Europe
+606,3479,Italy,Poggio Picenze,3,Abruzzo,Poggio Picenze,earthquake,Europe
+607,3479,Italy,Villa Sant' Angelo,3,Abruzzo,Villa San't Angelo,earthquake,Europe
+610,3485,Italy,Finale Emilia,3,Emilia-Romagna,Finale Emilia,earthquake,Europe
+611,3485,Italy,Mirandola,3,Emilia-Romagna,Mirandola,earthquake,Europe
+652,1099,Chile,Caldera,3,Atacama,Caldera,earthquake,South America
+665,4736,Pakistan,Mansehra,3,N.W.F.P.,Oghi,earthquake,Asia
+791,02-216,Greece,Chios,3,Aegean, Chios,earthquake,Europe
+792,02-216,Greece,Lesbos,3,Aegean, Skala,earthquake,Europe
+842,02-344,Italy,Ussita,3,Marche, Ussita ,earthquake,Europe
+843,02-344,Italy,Visso,3,Marche,Visso,earthquake,Europe
+844,02-345,Italy,Norcia,3,Umbria,Norcia ,earthquake,Europe
+845,02-347,Italy,Posta,3,Lazio, Posta ,earthquake,Europe
+846,02-347,Italy,Amatrice,3,Lazio,Amatrice,earthquake,Europe
+847,02-347,Italy,Accumoli,3,Lazio, Accumoli,earthquake,Europe
+848,02-348,Italy,Castel Castagna,3,Abruzzo, Csatel Castagna,earthquake,Europe
+849,02-348,Italy,Capitignano,3,Abruzzo, Capitignano,earthquake,Europe
+850,02-348,Italy,Castiglione Messer Raimondo,3,Abruzzo, Csatigkione Messer Raimondo,earthquake,Europe
+851,02-348,Italy,Campotosto,3,Abruzzo, Campotosto,earthquake,Europe
+852,02-348,Italy,Montereale,3,Abruzzo, Montereale,earthquake,Europe
+853,02-348,Italy,Avezzano,3,Abruzzo,Avezzano,earthquake,Europe
+857,02-350,Italy,Lacco Ameno,3,Campania, Lacco Ameno ,earthquake,Europe
+858,02-350,Italy,Casamicciola Terme,3,Campania,Casamicciola Terme,earthquake,Europe
+859,02-350,Italy,Ischia,3,Campania,Ischia Isl.,earthquake,Europe
+959,02-509,Peru,Paratia,3,Puno, Paratia cities ,earthquake,South America
+960,02-511,Peru,Chivay,3,Arequipa, Chivay,earthquake,South America
+961,02-511,Peru,Callalli,3,Arequipa, Callalli ,earthquake,South America
+962,02-511,Peru,Maca,3,Arequipa, Maca,earthquake,South America
+963,02-511,Peru,Madrigal,3,Arequipa, Madrigal,earthquake,South America
+964,02-511,Peru,Ichupampa,3,Arequipa, Ichupampa,earthquake,South America
+965,02-511,Peru,Yanque,3,Arequipa,Yanque,earthquake,South America
+966,02-511,Peru,Tuti,3,Arequipa, Tuti,earthquake,South America
+967,02-511,Peru,Achoma,3,Arequipa, Achoma,earthquake,South America
+968,02-511,Peru,Tapay,3,Arequipa, Tapay,earthquake,South America
+969,02-511,Peru,Lari,3,Arequipa, Lari,earthquake,South America
+986,02-515,Peru,Acari,3,Arequipa, Acari,earthquake,South America
+987,02-515,Peru,Lomas,3,Arequipa, Lomas districts ,earthquake,South America
+988,02-515,Peru,Jaqui,3,Arequipa, Jaqui,earthquake,South America
+989,02-515,Peru,Quicacha,3,Arequipa, Quicaca,earthquake,South America
+990,02-515,Peru,Pullo,3,Ayacucho, Pullo district,earthquake,South America
+991,02-515,Peru,Yauca,3,Arequipa,Yauca,earthquake,South America
+992,02-535,Philippines,Marikaban,3,Batangas, Maricaban Island,earthquake,Asia
+1321,06-208,Pakistan,Sahiwal,3,Punjab, Sahiwal District,earthquake,Asia
+1322,06-208,Pakistan,Sheikhupura,3,Punjab, Sheikhupura District districts ,earthquake,Asia
+1323,06-208,Pakistan,Chakwal,3,Punjab, Chakwal District,earthquake,Asia
+1324,06-208,Pakistan,Mianwali,3,Punjab, Mianwali District,earthquake,Asia
+1325,06-208,Pakistan,Kasur,3,Punjab, Kasur District,earthquake,Asia
+1326,06-208,Pakistan,Jhelum,3,Punjab, Jhelum District,earthquake,Asia
+1341,06-51,China,Cangyuan Va,3,Yunnan, Cangyuan Wa Zizhixian,earthquake,Asia
+1342,06-51,China,Zhenkang,3,Yunnan,Zhenkang Xian,earthquake,Asia
+1343,06-51,China,Gengma Dai And Va,3,Yunnan, Gengma Dai-Wa Zizhixian areas ,earthquake,Asia
+1344,14,Afghanistan,Char Bolak,2,Balkh,Balkh,earthquake,Asia
+1345,14,Afghanistan,Mazar-i-Sharif,2,Balkh,Mazar-I-Sharif District,earthquake,Asia
+1346,25,Afghanistan,Baraki Barak,2,Logar,Baraki Barak,earthquake,Asia
+1347,25,Afghanistan,Muhammad Agha,2,Logar,Mohammad Agha - Lowgar,earthquake,Asia
+1348,25,Afghanistan,Nirkh,2,Wardak,Nirkh,earthquake,Asia
+1349,25,Afghanistan,Puli Alam,2,Logar,Pul-e-Alam,earthquake,Asia
+1350,25,Afghanistan,Sayid Abad,2,Wardak,Sayedabad,earthquake,Asia
+1351,29,Afghanistan,Aybak,2,Samangan,Aybak,earthquake,Asia
+1352,29,Afghanistan,Baharak,2,Badakhshan,Baharak,earthquake,Asia
+1353,29,Afghanistan,Jurm,2,Badakhshan,Jurm,earthquake,Asia
+1354,29,Afghanistan,Khuram Wa Sarbagh,2,Samangan,Khuram Sarbagh - Samagan,earthquake,Asia
+1372,72,Afghanistan,Hisarak,2,Nangarhar,Hisarak,earthquake,Asia
+1373,72,Afghanistan,Khogyani,2,Nangarhar,Khogyani,earthquake,Asia
+1374,72,Afghanistan,Sherzad,2,Nangarhar,Sherzad,earthquake,Asia
+1376,84,Afghanistan,Burka,2,Baghlan,Burka,earthquake,Asia
+1377,84,Afghanistan,Khost Wa Firing,2,Baghlan,Khost Wa Fereng,earthquake,Asia
+1378,84,Afghanistan,Nahrin,2,Baghlan,Nahrin,earthquake,Asia
+1382,87,Afghanistan,Achin,2,Nangarhar,Achin,earthquake,Asia
+1383,87,Afghanistan,Bati Kot,2,Nangarhar,Batikot,earthquake,Asia
+1384,87,Afghanistan,Chaparhar,2,Nangarhar,Chaparhar,earthquake,Asia
+1385,87,Afghanistan,Chawkay,2,Kunar,Chawkay,earthquake,Asia
+1386,87,Afghanistan,Dih Bala,2,Nangarhar,Spinghar,earthquake,Asia
+1387,87,Afghanistan,Goshta,2,Nangarhar,Goshta,earthquake,Asia
+1388,87,Afghanistan,Hisarak,2,Nangarhar,Hesarak,earthquake,Asia
+1389,87,Afghanistan,Kama,2,Nangarhar,Kama,earthquake,Asia
+1390,87,Afghanistan,Khas Kunar,2,Kunar,Khaskunar,earthquake,Asia
+1391,87,Afghanistan,Khogyani,2,Nangarhar,Khogyani,earthquake,Asia
+1392,87,Afghanistan,Muhmand Dara,2,Nangarhar,Muhmand Dara,earthquake,Asia
+1393,87,Afghanistan,Nurgal,2,Kunar,Nurgal,earthquake,Asia
+1394,87,Afghanistan,Sherzad,2,Nangarhar,Sherzad,earthquake,Asia
+1395,87,Afghanistan,Shinwar,2,Nangarhar,Shinwar,earthquake,Asia
+1396,87,Afghanistan,Surkh Rod,2,Nangarhar,Bahsud,earthquake,Asia
+1451,145,Algeria,Bordj Menaiel,2,Boumerdes,Bordj Menaiel,earthquake,Africa
+1452,145,Algeria,Dellys,2,Boumerdes,Dellys,earthquake,Africa
+1453,145,Algeria,Isser,2,Boumerdes,Isser,earthquake,Africa
+1454,145,Algeria,Khemis El Khechna,2,Boumerdes,Khemis El Khechna,earthquake,Africa
+1455,145,Algeria,Reghaia,2,Alger,Reghaia,earthquake,Africa
+1456,145,Algeria,Rouiba,2,Alger,Rouiba,earthquake,Africa
+1457,145,Algeria,Thenia,2,Boumerdes,Thenia,earthquake,Africa
+1458,145,Algeria,Zemmouri,2,Boumerdes,Zemmouri,earthquake,Africa
+1515,238,Argentina,Castro Barros,2,La Rioja,Castro Barros,earthquake,South America
+1525,268,Australia,Perth,2,Western Australia,Perth,earthquake,Oceania
+1777,407,Azerbaijan,Astara,2,Lankaran,Astara,earthquake,Asia
+1778,407,Azerbaijan,Lerik,2,Lankaran,Lerik,earthquake,Asia
+1779,407,Azerbaijan,Masalli,2,Lankaran,Masally,earthquake,Asia
+1780,407,Azerbaijan,Yardimli,2,Lankaran,Yardimili,earthquake,Asia
+1781,408,Azerbaijan,Ucar,2,Aran,Udzhar,earthquake,Asia
+1782,409,Azerbaijan,Baki,2,Absheron,Baku,earthquake,Asia
+1783,409,Azerbaijan,Sumqayit,2,Absheron,Sumgait,earthquake,Asia
+1797,413,Azerbaijan,Balaken,2,Shaki-Zaqatala,Balakan,earthquake,Asia
+1798,414,Azerbaijan,Zaqatala,2,Shaki-Zaqatala,Zagatala,earthquake,Asia
+2412,1088,Chile,Cauquenes,2,Maule,Cauquenes,earthquake,South America
+2413,1088,Chile,Talca,2,Maule,Talca,earthquake,South America
+2414,1099,Chile,Calama,3,Antofagasta,Calama,earthquake,South America
+2415,1099,Chile,Tocopilla,2,Antofagasta,Tocopilla,earthquake,South America
+2416,1103,Chile,Choapa,2,Coquimbo,Choapa,earthquake,South America
+2417,1103,Chile,Elqui,2,Coquimbo,Elqui,earthquake,South America
+2418,1103,Chile,Limari,2,Coquimbo,Limari,earthquake,South America
+2425,1120,Chile,Mejillones,3,Antofagasta,Mejillones,earthquake,South America
+2427,1126,Chile,Arica,2,Arica Y Parinacota,Arica,earthquake,South America
+2430,1705,Colombia,Medellin,2,Antioquia,Murindo Apartado Medellin,earthquake,South America
+2431,1705,Colombia,San Pedro De Uraba,2,Antioquia,San Pedro de Uraba,earthquake,South America
+2432,1705,Colombia,Vigia Del Fuerte,2,Antioquia,Vigia del Fuerte,earthquake,South America
+2469,1731,Colombia,Bajo Baudo,2,Choco,Bajo Baudo,earthquake,South America
+2470,1731,Colombia,Bugalagrande,2,Valle Del Cauca,Bugalagrande,earthquake,South America
+2471,1731,Colombia,Calima,2,Valle Del Cauca,Calima,earthquake,South America
+2472,1731,Colombia,El Cerrito,2,Valle Del Cauca,El Cerrito,earthquake,South America
+2473,1731,Colombia,Vijes,2,Valle Del Cauca,Vijes,earthquake,South America
+2474,1731,Colombia,Zarzal,2,Valle Del Cauca,Zarzal,earthquake,South America
+2491,1740,Colombia,El Charco,2,Narino,El Charco,earthquake,South America
+2492,1740,Colombia,Mosquera,2,Narino,Mosquera,earthquake,South America
+2522,1807,Costa Rica,Aguirre,2,Puntarenas,Aguirre,earthquake,North America
+2523,1807,Costa Rica,Parrita,2,Puntarenas,Parrita,earthquake,North America
+2566,1823,Costa Rica,Abangares,2,Guanacaste,Abangares,earthquake,North America
+2567,1823,Costa Rica,Acosta,2,San Jose,Acosta,earthquake,North America
+2568,1823,Costa Rica,Aguirre,2,Puntarenas,Aguirre,earthquake,North America
+2569,1823,Costa Rica,Atenas,2,Alajuela,Atenas,earthquake,North America
+2570,1823,Costa Rica,Barva,2,Heredia,Barva,earthquake,North America
+2571,1823,Costa Rica,Garabito,2,Puntarenas,Garabito,earthquake,North America
+2572,1823,Costa Rica,Grecia,2,Alajuela,Grecia,earthquake,North America
+2573,1823,Costa Rica,Liberia,2,Guanacaste,Liberia,earthquake,North America
+2574,1823,Costa Rica,Nandayure,2,Guanacaste,Nandayure,earthquake,North America
+2575,1823,Costa Rica,Naranjo,2,Alajuela,Naranjo,earthquake,North America
+2576,1823,Costa Rica,Nicoya,2,Guanacaste,Nicoya,earthquake,North America
+2577,1823,Costa Rica,Puriscal,2,San Jose,Puriscal,earthquake,North America
+2578,1823,Costa Rica,San Carlos,2,Alajuela,San Carlos,earthquake,North America
+2579,1823,Costa Rica,Sarapiqui,2,Heredia,Sarapiqui,earthquake,North America
+2580,1823,Costa Rica,Upala,2,Alajuela,Upala,earthquake,North America
+2581,1823,Costa Rica,Valverde Vega,2,Alajuela,Valverde Vega,earthquake,North America
+2585,1831,Croatia,Dubrovacko Primorje,2,Dubrovacko-Neretvanska,Slano,earthquake,Europe
+2586,1831,Croatia,Ston,2,Dubrovacko-Neretvanska,Ston,earthquake,Europe
+2612,2012,Ecuador,Archidona,2,Napo,Archidona,earthquake,South America
+2613,2012,Ecuador,Tena,2,Napo,Tena,earthquake,South America
+2615,2015,Ecuador,Canoa,3,Manabi,Canoa,earthquake,South America
+2616,2015,Ecuador,Chone,2,Manabi,Chone,earthquake,South America
+2617,2015,Ecuador,Jama,3,Manabi,Jama,earthquake,South America
+2618,2015,Ecuador,Montecristi,2,Manabi,Montecristi,earthquake,South America
+2619,2015,Ecuador,Portoviejo,2,Manabi,Portoviejo,earthquake,South America
+2644,2061,El Salvador,Comasagua,2,La Libertad,Comasagua municipality,earthquake,North America
+2648,2071,El Salvador,Atiquizaya,2,Ahuachapan,Atiquizaya,earthquake,North America
+2649,2071,El Salvador,San Lorenzo,2,Ahuachapan,San Lorenzo,earthquake,North America
+2786,2283,Georgia,Oni,2,Racha-Lechkhumi-Kvemo Svaneti,Oni district,earthquake,Asia
+2796,2299,Germany,Bonn,2,Nordrhein-Westfalen,Bonn,earthquake,Europe
+2797,2299,Germany,Heinsberg,2,Nordrhein-Westfalen,Heinsberg,earthquake,Europe
+2834,2371,Greece,Corinth,3,"Peloponnese, Western Greece And The Ionian Islands",Corinth,earthquake,Europe
+2835,2371,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Patras,earthquake,Europe
+2836,2383,Greece,Kalamata,3,"Peloponnese, Western Greece And The Ionian Islands",Kalamata,earthquake,Europe
+2839,2397,Greece,Florina,3,Epirus And Western Macedonia,Flampoura,earthquake,Europe
+2843,2418,Greece,Lefkada,3,"Peloponnese, Western Greece And The Ionian Islands",Leucade Island,earthquake,Europe
+2844,2418,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Achaias,earthquake,Europe
+2850,2434,Guatemala,Ixcan,2,Quiche,San Antonio Chiquito,earthquake,North America
+2870,2552,Haiti,Croix-des-Bouquets,2,Ouest,Croix des Bouquets,earthquake,North America
+2889,2606,Honduras,Ceguaca,2,Santa Barbara,Ceguaca,earthquake,North America
+2890,2606,Honduras,Chinda,2,Santa Barbara,Chinda,earthquake,North America
+2891,2606,Honduras,Gualala,2,Santa Barbara,Gualala,earthquake,North America
+2892,2606,Honduras,Guanaja,2,Islas De La Bahia,Guanaja,earthquake,North America
+2893,2606,Honduras,Ilama,2,Santa Barbara,Ilama,earthquake,North America
+2894,2606,Honduras,Jose Santos Guardiola,2,Islas De La Bahia,Jose Santos Guardiola,earthquake,North America
+2895,2606,Honduras,La Ceiba,2,Atlantida,La Ceiba,earthquake,North America
+2896,2606,Honduras,La Lima,2,Cortes,La Lima,earthquake,North America
+2897,2606,Honduras,Las Vegas,2,Santa Barbara,Las Vegas,earthquake,North America
+2898,2606,Honduras,Omoa,2,Cortes,Omoa,earthquake,North America
+2899,2606,Honduras,Petoa,2,Santa Barbara,Petoa,earthquake,North America
+2900,2606,Honduras,San Pedro Sula,2,Cortes,San Pedro Sula,earthquake,North America
+2901,2606,Honduras,Tela,2,Atlantida,Tela,earthquake,North America
+2924,2720,India,Darbhanga,2,Bihar,Dharbhanga,earthquake,Asia
+2925,2720,India,Madhubani,2,Bihar,Madhubani,earthquake,Asia
+2926,2720,India,Munger,2,Bihar,Munger,earthquake,Asia
+2927,2720,India,Saharsa,2,Bihar,Saharsa,earthquake,Asia
+2934,2752,India,Latur,2,Maharashtra,Killari,earthquake,Asia
+2935,2752,India,Osmanabad,2,Maharashtra,Osmanabad,earthquake,Asia
+2964,2785,India,Bageshwar,2,Uttarakhand,Bageshwar,earthquake,Asia
+2965,2785,India,Chamoli,2,Uttarakhand,Chamoli,earthquake,Asia
+2966,2785,India,Rudraprayag,2,Uttarakhand,Rudraprayag,earthquake,Asia
+2967,2785,India,Tehri Garhwal,2,Uttarakhand,Tehri Garhwal,earthquake,Asia
+3013,2797,India,Ahmadabad,2,Gujarat,Ahmadabad,earthquake,Asia
+3014,2797,India,Amreli,2,Gujarat,Amreli,earthquake,Asia
+3015,2797,India,Anand,2,Gujarat,Anand,earthquake,Asia
+3016,2797,India,Banas Kantha,2,Gujarat,Banas Kantha,earthquake,Asia
+3017,2797,India,Bharuch,2,Gujarat,Bharuch,earthquake,Asia
+3018,2797,India,Dahod,2,Gujarat,Dahdod,earthquake,Asia
+3019,2797,India,Gandhinagar,2,Gujarat,Gandhinagar,earthquake,Asia
+3020,2797,India,Jamnagar,2,Gujarat,Jamnagar,earthquake,Asia
+3021,2797,India,Junagadh,2,Gujarat,Junagadh,earthquake,Asia
+3022,2797,India,Kheda,2,Gujarat,Kheda,earthquake,Asia
+3023,2797,India,Mahesana,2,Gujarat,Mahesana,earthquake,Asia
+3024,2797,India,Navsari,2,Gujarat,Navsari,earthquake,Asia
+3025,2797,India,Patan,2,Gujarat,Patan,earthquake,Asia
+3026,2797,India,Porbandar,2,Gujarat,Porbandar,earthquake,Asia
+3027,2797,India,Rajkot,2,Gujarat,Rajkot,earthquake,Asia
+3028,2797,India,Sabar Kantha,2,Gujarat,Sabar Kantha,earthquake,Asia
+3029,2797,India,Surat,2,Gujarat,Surat,earthquake,Asia
+3030,2797,India,Surendranagar,2,Gujarat,Surendranagar,earthquake,Asia
+3031,2797,India,Vadodara,2,Gujarat,Vadodara,earthquake,Asia
+3099,2835,India,Alappuzha,2,Kerala,Alappuzha,earthquake,Asia
+3100,2835,India,Chennai,2,Tamil Nadu,Chennai,earthquake,Asia
+3101,2835,India,Cuddalore,2,Tamil Nadu,Cuddalore,earthquake,Asia
+3102,2835,India,East Godavari,2,Andhra Pradesh,East Godavari,earthquake,Asia
+3103,2835,India,Guntur,2,Andhra Pradesh,Guntur,earthquake,Asia
+3104,2835,India,Kancheepuram,2,Tamil Nadu,Kancheepuram,earthquake,Asia
+3105,2835,India,Kanniyakumari,2,Tamil Nadu,Kanniyakumari,earthquake,Asia
+3106,2835,India,Kollam,2,Kerala,Kollam,earthquake,Asia
+3107,2835,India,Krishna,2,Andhra Pradesh,Krishna,earthquake,Asia
+3108,2835,India,Nagappattinam,2,Tamil Nadu,Nagapattinam,earthquake,Asia
+3109,2835,India,Nellore,2,Andhra Pradesh,Nellore,earthquake,Asia
+3110,2835,India,Pudukkottai,2,Tamil Nadu,Pudukkottai,earthquake,Asia
+3111,2835,India,Ramanathapuram,2,Tamil Nadu,Ramanathapuram,earthquake,Asia
+3112,2835,India,Sivaganga,2,Tamil Nadu,Sivaganga,earthquake,Asia
+3113,2835,India,Thanjavur,2,Tamil Nadu,Thanjavur,earthquake,Asia
+3114,2835,India,Thiruvallur,2,Tamil Nadu,Thiruvallur,earthquake,Asia
+3115,2835,India,Thiruvarur,2,Tamil Nadu,Thiruvarur,earthquake,Asia
+3116,2835,India,Thoothukkudi,2,Tamil Nadu,Thoothukudi,earthquake,Asia
+3117,2835,India,Tirunelveli,2,Tamil Nadu,Tirunelveli Kattabo,earthquake,Asia
+3118,2835,India,Viluppuram,2,Tamil Nadu,Villupuram,earthquake,Asia
+3119,2835,India,Visakhapatnam,2,Andhra Pradesh,Vishakhapatnam,earthquake,Asia
+3120,2835,India,West Godavari,2,Andhra Pradesh,West Godavari,earthquake,Asia
+3121,2835,India,Yanam,2,Puducherry,UT Pondicherry,earthquake,Asia
+3193,2854,India,Anantnag,2,Jammu And Kashmir,Anantnag,earthquake,Asia
+3194,2854,India,Jammu,2,Jammu And Kashmir,Jammu,earthquake,Asia
+3195,2854,India,Poonch,2,Jammu And Kashmir,Poonch district,earthquake,Asia
+3403,2943,India,Doda,2,Jammu And Kashmir,Doda,earthquake,Asia
+3404,2943,India,Kishtwar,2,Jammu And Kashmir,Kishtwar,earthquake,Asia
+3453,2995,Indonesia,Tasikmalaya,2,Jawa Barat,Tasikmalaja,earthquake,Asia
+3454,3014,Indonesia,Paniai,2,Papua,Paniai District,earthquake,Asia
+3466,3034,Indonesia,Kuningan,2,Jawa Barat,Kuningan,earthquake,Asia
+3467,3034,Indonesia,Majalengka,2,Jawa Barat,Majalenga,earthquake,Asia
+3468,3034,Indonesia,Sumedang,2,Jawa Barat,Sumedang area,earthquake,Asia
+3469,3035,Indonesia,Aceh Tenggara,2,Aceh,Kutacane,earthquake,Asia
+3470,3041,Indonesia,Ende,2,Nusa Tenggara Timur,Ende,earthquake,Asia
+3471,3041,Indonesia,Ngada,2,Nusa Tenggara Timur,Ngada,earthquake,Asia
+3472,3041,Indonesia,Sikka,2,Nusa Tenggara Timur,Sikka,earthquake,Asia
+3482,3060,Indonesia,Palu,2,Sulawesi Tengah,Palu,earthquake,Asia
+3486,3075,Indonesia,Banggai,2,Sulawesi Tengah,Banggai,earthquake,Asia
+3487,3079,Indonesia,Depok,2,Jawa Barat,West Java Island,earthquake,Asia
+3488,3080,Indonesia,Lebak,2,Banten,Lebak,earthquake,Asia
+3489,3080,Indonesia,Pandeglang,2,Banten,Pandelang,earthquake,Asia
+3490,3080,Indonesia,Serang,2,Banten,Serang,earthquake,Asia
+3503,3095,Indonesia,Manokwari,2,Papua Barat,Ransiki,earthquake,Asia
+3504,3096,Indonesia,Manokwari,2,Papua Barat,Ransiki,earthquake,Asia
+3505,3096,Indonesia,Teluk Wondama,2,Papua Barat,Wasior,earthquake,Asia
+3512,3109,Indonesia,Klungkung,2,Bali,Klungkung area.,earthquake,Asia
+3513,3109,Indonesia,Mataram,2,Nusa Tenggara Barat,Mataram,earthquake,Asia
+3514,3112,Indonesia,Padang Panjang,2,Sumatera Barat,Kota Padangpanjang,earthquake,Asia
+3515,3119,Indonesia,Aceh Singkil,2,Aceh,Banyak Islands,earthquake,Asia
+3521,3127,Indonesia,Bantul,2,Yogyakarta,Bantul-Yogyakarta,earthquake,Asia
+3522,3127,Indonesia,Boyolali,2,Jawa Tengah,Boyolali,earthquake,Asia
+3523,3127,Indonesia,Gunung Kidul,2,Yogyakarta,Gunung Kidul,earthquake,Asia
+3524,3127,Indonesia,Klaten,2,Jawa Tengah,Klaten,earthquake,Asia
+3525,3127,Indonesia,Magelang,2,Jawa Tengah,Magelang,earthquake,Asia
+3526,3127,Indonesia,Purworejo,2,Jawa Tengah,Purworejo,earthquake,Asia
+3527,3127,Indonesia,Sleman,2,Yogyakarta,Sleman,earthquake,Asia
+3539,3132,Indonesia,Bantul,2,Yogyakarta,Bantul,earthquake,Asia
+3540,3132,Indonesia,Banyumas,2,Jawa Tengah,Banyumas,earthquake,Asia
+3541,3132,Indonesia,Ciamis,2,Jawa Barat,Ciamis,earthquake,Asia
+3542,3132,Indonesia,Cilacap,2,Jawa Tengah,Cilacap,earthquake,Asia
+3543,3132,Indonesia,Garut,2,Jawa Barat,Garut,earthquake,Asia
+3544,3132,Indonesia,Gunung Kidul,2,Yogyakarta,Gunungkidul,earthquake,Asia
+3545,3132,Indonesia,Sukabumi,2,Jawa Barat,Sukabumi,earthquake,Asia
+3546,3132,Indonesia,Tasikmalaya,2,Jawa Barat,Tasikmalaya,earthquake,Asia
+3547,3133,Indonesia,Bima,2,Nusa Tenggara Barat,Bima,earthquake,Asia
+3552,3138,Indonesia,Agam,2,Sumatera Barat,Agam,earthquake,Asia
+3553,3138,Indonesia,Bukittinggi,2,Sumatera Barat,Bukittinggi,earthquake,Asia
+3554,3138,Indonesia,Lima Puluh Kota,2,Sumatera Barat,Limapuluhkoto,earthquake,Asia
+3555,3138,Indonesia,Padang Panjang,2,Sumatera Barat,Padang Panjang,earthquake,Asia
+3556,3138,Indonesia,Padang Pariaman,2,Sumatera Barat,Padangpariaman,earthquake,Asia
+3557,3138,Indonesia,Payakumbuh,2,Sumatera Barat,Payakumbuh,earthquake,Asia
+3558,3138,Indonesia,Solok,2,Sumatera Barat,Solok,earthquake,Asia
+3559,3138,Indonesia,Tanah Datar,2,Sumatera Barat,Tanahdatar,earthquake,Asia
+3607,3161,Indonesia,Manokwari,2,Papua Barat,Manokwari,earthquake,Asia
+3608,3165,Indonesia,Bandung,2,Jawa Barat,Bandung Barat,earthquake,Asia
+3609,3165,Indonesia,Banjar,2,Jawa Barat,Banjar,earthquake,Asia
+3610,3165,Indonesia,Kota Bogor,2,Jawa Barat,Bogor,earthquake,Asia
+3611,3165,Indonesia,Ciamis,2,Jawa Barat,Ciamis,earthquake,Asia
+3612,3165,Indonesia,Cianjur,2,Jawa Barat,Cianjur,earthquake,Asia
+3613,3165,Indonesia,Garut,2,Jawa Barat,Garut,earthquake,Asia
+3614,3165,Indonesia,Kuningan,2,Jawa Barat,Kuningan,earthquake,Asia
+3615,3165,Indonesia,Purwakarta,2,Jawa Barat,Purwakarta,earthquake,Asia
+3616,3165,Indonesia,Sukabumi,2,Jawa Barat,Sukabumi,earthquake,Asia
+3617,3165,Indonesia,Sumedang,2,Jawa Barat,Sumedang,earthquake,Asia
+3618,3165,Indonesia,Tasikmalaya,2,Jawa Barat,Tasikmalaya,earthquake,Asia
+3619,3167,Indonesia,Agam,2,Sumatera Barat,Agam,earthquake,Asia
+3620,3167,Indonesia,Bukittinggi,2,Sumatera Barat,Kota Bukitinggi,earthquake,Asia
+3621,3167,Indonesia,Kepulauan Mentawai,2,Sumatera Barat,Kepulauan Mentawai,earthquake,Asia
+3622,3167,Indonesia,Solok,2,Sumatera Barat,Kota Solok,earthquake,Asia
+3623,3167,Indonesia,Lima Puluh Kota,2,Sumatera Barat,Limapuluhkoto,earthquake,Asia
+3624,3167,Indonesia,Padang,2,Sumatera Barat,Kota Padang,earthquake,Asia
+3625,3167,Indonesia,Padang Panjang,2,Sumatera Barat,Kota Padangpanjang,earthquake,Asia
+3626,3167,Indonesia,Padang Pariaman,2,Sumatera Barat,Padangpariaman,earthquake,Asia
+3627,3167,Indonesia,Pariaman,2,Sumatera Barat,Kota Pariaman,earthquake,Asia
+3628,3167,Indonesia,Pasaman,2,Sumatera Barat,Kota Pasaman,earthquake,Asia
+3629,3167,Indonesia,Payakumbuh,2,Sumatera Barat,Kota Payakumbuh,earthquake,Asia
+3630,3167,Indonesia,Sawahlunto,2,Sumatera Barat,Sawahlunto/sijunjung,earthquake,Asia
+3631,3167,Indonesia,Solok Selatan,2,Sumatera Barat,Solok Selatan,earthquake,Asia
+3632,3167,Indonesia,Tanah Datar,2,Sumatera Barat,Tanahdatar,earthquake,Asia
+3639,3183,Indonesia,Jayapura,2,Papua,Jayapura,earthquake,Asia
+3640,3183,Indonesia,Kota Jayapura,2,Papua,Muara Tami district,earthquake,Asia
+3641,3194,Indonesia,Donggala,2,Sulawesi Tengah,Donggala,earthquake,Asia
+3642,3194,Indonesia,Parigi Moutong,2,Sulawesi Tengah,Parigimoutong,earthquake,Asia
+3645,3197,Indonesia,Kota Bogor,2,Jawa Barat,Cibunian,earthquake,Asia
+3646,3197,Indonesia,Tasikmalaya,2,Jawa Barat,Pamijahan,earthquake,Asia
+3647,3207,Indonesia,Bener Meriah,2,Aceh,Bener Meriah,earthquake,Asia
+3663,3270,Iran,Astara,2,Gilan,Astara,earthquake,Asia
+3664,3270,Iran,Mianeh,2,East Azarbaijan,Miane,earthquake,Asia
+3665,3270,Iran,Rasht,2,Gilan,Rasht,earthquake,Asia
+3666,3270,Iran,Rudbar,2,Gilan,Rudbar,earthquake,Asia
+3667,3270,Iran,Tabriz,2,East Azarbaijan,Tabriz,earthquake,Asia
+3676,3299,Iran,Bojnurd,2,North Khorasan,Bojnurd,earthquake,Asia
+3677,3301,Iran,Birjand,2,South Khorasan,Birjand,earthquake,Asia
+3678,3303,Iran,Birjand,2,South Khorasan,Birjand,earthquake,Asia
+3686,3333,Iran,Kabudarahang,2,Hamadan,Kabudarahang,earthquake,Asia
+3687,3333,Iran,Razan,2,Hamadan,Razan,earthquake,Asia
+3688,3340,Iran,Darab,2,Fars,Darab county,earthquake,Asia
+3689,3340,Iran,Jahrom,2,Fars,Jahrom,earthquake,Asia
+3690,3342,Iran,Bam,2,Kerman,Bam,earthquake,Asia
+3693,3351,Iran,Saravan,2,Sistan And Baluchestan,Saravan region,earthquake,Asia
+3694,3357,Iran,Dorud,2,Lorestan,Dorud,earthquake,Asia
+3695,3357,Iran,Khorramabad,2,Lorestan,Khorramabad,earthquake,Asia
+3701,3371,Iran,Khorramabad,2,Lorestan,Khorramabad,earthquake,Asia
+3702,3372,Iran,Bam,2,Kerman,Bam county,earthquake,Asia
+3703,3374,Iran,Ahar,2,East Azarbaijan,Ahar,earthquake,Asia
+3704,3374,Iran,Tabriz,2,East Azarbaijan,Tabriz,earthquake,Asia
+3708,3376,Iran,Birjand,2,South Khorasan,Birjand,earthquake,Asia
+3716,3433,Italy,Avellino,2,Campania,Avellino,earthquake,Europe
+3717,3433,Italy,Caserta,2,Campania,Caserta,earthquake,Europe
+3727,3636,Japan,Ishinomaki,2,Miyagi,Ishinomaki,earthquake,Asia
+3728,3636,Japan,Sendai,2,Miyagi,Sendai,earthquake,Asia
+3729,3665,Japan,Ojiya,2,Niigata,Ojiya,earthquake,Asia
+3730,3665,Japan,Tsubame,2,Niigata,Tsubame,earthquake,Asia
+3731,3668,Japan,Kurihara,2,Miyagi,Kurihara,earthquake,Asia
+3732,3668,Japan,Morioka,2,Iwate,Morioka,earthquake,Asia
+3733,3668,Japan,Sendai,2,Miyagi,Sendai,earthquake,Asia
+3768,3878,Kyrgyzstan,Ak-Talaa,2,Naryn,Ak-Tala district,earthquake,Asia
+3776,3881,Kyrgyzstan,Kochkor,2,Naryn,Semiz-Bel,earthquake,Asia
+3777,3883,Kyrgyzstan,Alai,2,Osh,Alay,earthquake,Asia
+3778,3883,Kyrgyzstan,Kara-Suu,2,Osh,Karasuu,earthquake,Asia
+3779,3883,Kyrgyzstan,Nookat,2,Osh,Nookat,earthquake,Asia
+3780,3884,Kyrgyzstan,Chong-Alay,2,Osh,Chong-Alay,earthquake,Asia
+3920,4183,Mexico,Cuajinicuilapa,2,Guerrero,Cuajinicuilapa,earthquake,North America
+3921,4183,Mexico,Igualapa,2,Guerrero,Igualapa,earthquake,North America
+3922,4183,Mexico,Ometepec,2,Guerrero,Ometepec,earthquake,North America
+3923,4229,Mexico,Manzanillo,2,Colima,Manzanillo,earthquake,North America
+3924,4229,Mexico,Pihuamo,2,Jalisco,Pihuamo,earthquake,North America
+3925,4229,Mexico,Tonila,2,Jalisco,Tonila,earthquake,North America
+3926,4229,Mexico,Villa De Alvarez,2,Colima,Villa de Alvarez,earthquake,North America
+4023,4375,Mozambique,Espungabera,3,Manica,Espungabera,earthquake,Africa
+4024,4375,Mozambique,Gondola,2,Manica,Chimoio,earthquake,Africa
+4025,4375,Mozambique,Machaze,2,Manica,Machaze,earthquake,Africa
+4087,4409,Myanmar,Labutta,3,Ayeyarwady,Labutta,earthquake,Asia
+4088,4409,Myanmar,Pharpon,2,Ayeyarwady,Pya Pon,earthquake,Asia
+4094,4418,Myanmar,Mong Hpayak,3,Shan,Tarlay,earthquake,Asia
+4095,4418,Myanmar,Tarchilaik,2,Shan,Tachilek,earthquake,Asia
+4099,4421,Myanmar,Kyaukse,2,Mandalay,Kyaukse,earthquake,Asia
+4121,4440,Nepal,Mahakali,2,Far-Western,Mahakali,earthquake,Asia
+4122,4440,Nepal,Rapti,2,Mid-Western,Rapti zones,earthquake,Asia
+4123,4440,Nepal,Seti,2,Far-Western,Seti,earthquake,Asia
+4175,4479,Nepal,Dolakha,3,Central,Dolakha,earthquake,Asia
+4226,4689,Pakistan,Chitral,3,N.W.F.P.,Chitral,earthquake,Asia
+4227,4689,Pakistan,Peshawar,2,N.W.F.P.,Peshawar area,earthquake,Asia
+4228,4690,Pakistan,Kohat,2,N.W.F.P.,Kohat,earthquake,Asia
+4229,4690,Pakistan,Peshawar,2,N.W.F.P.,Peshawar,earthquake,Asia
+4246,4708,Pakistan,Peshawar,2,N.W.F.P.,Peshawar,earthquake,Asia
+4247,4708,Pakistan,Swabi,3,N.W.F.P.,Yar Husain,earthquake,Asia
+4249,4715,Pakistan,Badin,3,Sind,Badin,earthquake,Asia
+4260,4736,Pakistan,Mardan,2,N.W.F.P.,Gujrat Tehsil,earthquake,Asia
+4261,4736,Pakistan,Rawalpindi,2,Punjab,Rawalpindi Tehsil,earthquake,Asia
+4262,4736,Pakistan,Shangla,3,N.W.F.P.,Shangla district,earthquake,Asia
+4263,4736,Pakistan,Vehari,3,Punjab,Islamabad Tehsil,earthquake,Asia
+4268,4753,Pakistan,Pishin,3,Baluchistan,Pishin,earthquake,Asia
+4269,4753,Pakistan,Ziarat,3,Baluchistan,Ziarat,earthquake,Asia
+4278,4767,Pakistan,Chagai,3,Baluchistan,Chagai district,earthquake,Asia
+4279,4767,Pakistan,Karachi,2,Sind,Karachi province,earthquake,Asia
+4280,4767,Pakistan,Kharan,3,Baluchistan,Kharan District,earthquake,Asia
+4281,4769,Pakistan,Chagai,3,Baluchistan,Chaghi,earthquake,Asia
+4289,4788,Panama,Bocas Del Toro,2,Bocas Del Toro,Bocas del Toro area,earthquake,North America
+4308,4898,Peru,Nazca,2,Ica,Nazca,earthquake,South America
+4309,4898,Peru,Palpa,2,Ica,Palpa,earthquake,South America
+4329,4917,Peru,Candarave,2,Tacna,Candarave,earthquake,South America
+4330,4917,Peru,General Sanchez Cerro,2,Moquegua,General Sanchez Cerro,earthquake,South America
+4331,4917,Peru,Ilo,2,Moquegua,Ilo,earthquake,South America
+4332,4917,Peru,Jorge Basadre,2,Tacna,Jorge Basadre,earthquake,South America
+4333,4917,Peru,Mariscal Nieto,2,Moquegua,Mariscal Nieto,earthquake,South America
+4334,4917,Peru,Tarata,2,Tacna,Tarata,earthquake,South America
+4335,4918,Peru,Lamas,2,San Martin,Lamas area,earthquake,South America
+4336,4918,Peru,Moyobamba,2,San Martin,Moyobamba,earthquake,South America
+4337,4920,Peru,Chincha,2,Ica,Chincha,earthquake,South America
+4342,4926,Peru,Chincha,2,Ica,Chincha,earthquake,South America
+4610,5275,Philippines,Norala,2,South Cotabato,Norala,earthquake,Asia
+4611,5275,Philippines,Santo Nino,2,South Cotabato,Santo Nino,earthquake,Asia
+4908,5441,Romania,Voiteg,2,Timis,Vouteg,earthquake,Europe
+4916,5495,Russia,Okhinskiy Rayon,2,Sakhalin,Neftegorsk,earthquake,Europe
+4922,5529,Russia,Kosh-Agachskiy Rayon,2,Gorno-Altay,Kosh-Agach,earthquake,Europe
+4923,5529,Russia,Ongudayskiy Rayon,2,Gorno-Altay,Ongudai,earthquake,Europe
+4924,5529,Russia,Shebalinskiy Rayon,2,Gorno-Altay,Shebalino,earthquake,Europe
+4927,5542,Russia,Elizovskiy Rayon,2,Kamchatka,Koryakskiy,earthquake,Europe
+4948,5569,Rwanda,Nyamasheke,2,Iburengerazuba,Nyamasheke,earthquake,Africa
+4949,5569,Rwanda,Rusizi,2,Iburengerazuba,Cyangugu,earthquake,Africa
+4994,5663,Slovenia,Bohinj,2,Gorenjska,Bojinj,earthquake,Europe
+4995,5663,Slovenia,Bovec,2,Goriska,Bovec,earthquake,Europe
+4996,5663,Slovenia,Jesenice,2,Gorenjska,Jesenice,earthquake,Europe
+4997,5663,Slovenia,Kobarid,2,Goriska,Kobarid,earthquake,Europe
+4998,5663,Slovenia,Tolmin,2,Goriska,Tolmin,earthquake,Europe
+4999,5664,Slovenia,Bovec,2,Goriska,Bovec area,earthquake,Europe
+5000,5664,Slovenia,Kobarid,2,Goriska,Kobarid,earthquake,Europe
+5005,5683,Solomon Islands,Gizo,2,Western,Gizo,earthquake,Oceania
+5006,5683,Solomon Islands,Munda,2,Western,Munda,earthquake,Oceania
+5007,5683,Solomon Islands,Noro,2,Western,Noro,earthquake,Oceania
+5008,5683,Solomon Islands,Simbo,2,Western,Simbo,earthquake,Oceania
+5012,5710,Somalia,Baraawe,2,Shabeellaha Hoose,Baraawe,earthquake,Africa
+5013,5710,Somalia,Marka,2,Shabeellaha Hoose,Marka,earthquake,Africa
+5031,5797,Uzbekistan,Jondor,2,Bukhoro,Gazli,earthquake,Asia
+5032,5810,Kyrgyzstan,Uzgen,2,Osh,Uzgen,earthquake,Asia
+5033,5815,Georgia,Oni,2,Racha-Lechkhumi-Kvemo Svaneti,Oni,earthquake,Asia
+5123,6095,Taiwan,Chiayi,2,Taiwan,Jiayi,earthquake,Asia
+5128,6102,Taiwan,Nantou,2,Taiwan,Nantou,earthquake,Asia
+5129,6102,Taiwan,Yulin,2,Taiwan,Yunlin,earthquake,Asia
+5148,6117,Tajikistan,Farkhor,2,Khatlon,Farkhor region,earthquake,Asia
+5152,6131,Tajikistan,Panj,2,Khatlon,Panj,earthquake,Asia
+5153,6131,Tajikistan,Qumsangir,2,Khatlon,Qumsangir,earthquake,Asia
+5165,6135,Tajikistan,Vanj,2,Gorno-Badakhshan,Vanj,earthquake,Asia
+5183,6140,Tajikistan,Nurobod,2,Tadzhikistan Territories,Nurobod,earthquake,Asia
+5184,6140,Tajikistan,Rasht,2,Tadzhikistan Territories,Rasht,earthquake,Asia
+5185,6140,Tajikistan,Tavildara,2,Tadzhikistan Territories,Tavildara,earthquake,Asia
+5248,6341,Turkey,Horasan,2,Erzurum,Horasan,earthquake,Unknown
+5249,6341,Turkey,Pasinler,2,Erzurum,Pasinler,earthquake,Unknown
+5250,6356,Turkey,Dinar,2,Afyon,Dinar,earthquake,Unknown
+5251,6356,Turkey,Evciler,2,Afyon,Evciler,earthquake,Unknown
+5252,6373,Turkey,Orta,2,Cankiri,Orta,earthquake,Unknown
+5253,6383,Turkey,Seferihisar,2,Izmir,Seferihisar,earthquake,Unknown
+5254,6390,Turkey,Askale,2,Erzurum,Askale,earthquake,Unknown
+5256,6409,Turkey,Karakocan,2,Elazig,Basyurt,earthquake,Unknown
+5257,6409,Turkey,Kovancilar,2,Elazig,Kovancilar district,earthquake,Unknown
+5281,6481,United Kingdom,Powys,2,Wales,Powys,earthquake,Europe
+5282,6481,United Kingdom,Wrexham,2,Wales,Wrexham,earthquake,Europe
+5481,6538,United States,Anchorage,2,Alaska,Anchorage,earthquake,North America
+5482,6582,United States,Bonneville,2,Idaho,Eastern Idaho,earthquake,North America
+5483,6582,United States,Custer,2,Idaho,Borah Peak,earthquake,North America
+5488,6651,United States,Berkeley,2,California,Berkeley,earthquake,North America
+5489,6651,United States,San Benito,2,California,Holister,earthquake,North America
+5490,6651,United States,San Francisco,2,California,San Francisco,earthquake,North America
+5491,6651,United States,San Mateo,2,California,San Mateo,earthquake,North America
+5492,6651,United States,Santa Cruz,2,California,Santa Cruz,earthquake,North America
+5507,6760,United States,Los Angeles,2,California,Los Angeles,earthquake,North America
+5508,6760,United States,Orange,2,California,Orange,earthquake,North America
+5509,6760,United States,San Bernardino,2,California,San Bernardino Counties,earthquake,North America
+5510,6760,United States,Ventura,2,California,Ventura,earthquake,North America
+5544,6892,United States,King,2,Washington,Seattle,earthquake,North America
+5545,6892,United States,Pierce,2,Washington,Tacoma,earthquake,North America
+5546,6892,United States,Thurston,2,Washington,Olympia,earthquake,North America
+6033,7138,United States,Napa,2,California,Napa Valley,earthquake,North America
+6034,7138,United States,Solano,2,California,Mare Island,earthquake,North America
+6035,7138,United States,Sonoma,2,California,Sonoma,earthquake,North America
+6090,2835,India,Puducherry,1,Puducherry,Puducherry,earthquake,Asia
+6091,3014,Indonesia,Papua,1,Papua,Eastern Irian Jaya,earthquake,Asia
+6093,3183,Indonesia,Papua,1,Papua,Papua province,earthquake,Asia
+6096,87,Afghanistan,Kuz Kunar,2,Nangarhar,Kuz Kunar,earthquake,Asia
+6102,268,Australia,Cunderdin,2,Western Australia,Meckering,earthquake,Oceania
+6123,408,Azerbaijan,Agdas,2,Aran,Agdash,earthquake,Asia
+6124,408,Azerbaijan,Goycay,2,Aran,Geokchai,earthquake,Asia
+6128,413,Azerbaijan,Qax,2,Shaki-Zaqatala,Balaken-Gakh-Zagatala,earthquake,Asia
+6129,413,Azerbaijan,Zaqatala,2,Shaki-Zaqatala,Zaqatala,earthquake,Asia
+6130,414,Azerbaijan,Qax,2,Shaki-Zaqatala,Gakh,earthquake,Asia
+6154,1691,Colombia,San Juan De Pasto,2,Narino,Pasto,earthquake,South America
+6155,1691,Colombia,Tumaco,2,Narino,Tumaco Island,earthquake,South America
+6156,1704,Colombia,Santiago De Cali,2,Valle Del Cauca,Cali,earthquake,South America
+6157,1705,Colombia,Murindo,2,Antioquia,Murindo,earthquake,South America
+6162,1731,Colombia,Santiago De Cali,2,Valle Del Cauca,Cali,earthquake,South America
+6168,1823,Costa Rica,Alfaro Ruiz,2,Alajuela,Alafaro Ruiz,earthquake,North America
+6174,2061,El Salvador,Nueva San Salvador,2,La Libertad,Nueva San Salvador,earthquake,North America
+6180,2299,Germany,Koln,2,Nordrhein-Westfalen,Koln,earthquake,Europe
+6192,2434,Guatemala,Uspantan,2,Quiche,San Miguel Uspantan,earthquake,North America
+6197,2797,India,Kachchh,2,Gujarat,Kachch-Bhuj,earthquake,Asia
+6199,2835,India,Nicobar Islands,2,Andaman And Nicobar,Nicobar Island,earthquake,Asia
+6227,3035,Indonesia,Gayo Lues,2,Aceh,Bangkejeren,earthquake,Asia
+6228,3041,Indonesia,Flores Timur,2,Nusa Tenggara Timur,East Flores,earthquake,Asia
+6231,3072,Indonesia,Halmahera Tengah,2,Maluku Utara,Halmahera Tengah,earthquake,Asia
+6232,3072,Indonesia,Kepulauan Sula,2,Maluku Utara,Sula Island,earthquake,Asia
+6233,3079,Indonesia,Karawang,2,Jawa Barat,Ciranggon,earthquake,Asia
+6239,3109,Indonesia,Karangasem,2,Bali,Karangasem district,earthquake,Asia
+6246,3167,Indonesia,Pasaman Barat,2,Sumatera Barat,Kota Pasaman Barat,earthquake,Asia
+6247,3167,Indonesia,Pesisir Selatan,2,Sumatera Barat,Pesisir Selatan,earthquake,Asia
+6249,3207,Indonesia,Aceh Tengah,2,Aceh,Aceh Tengah,earthquake,Asia
+6256,3668,Japan,Oshu,2,Iwate,Oshu,earthquake,Asia
+6276,4187,Mexico,Alvaro Obregon,2,Distrito Federal,Alvaro Obregon,earthquake,North America
+6288,4920,Peru,Pisco,2,Ica,Pisco,earthquake,South America
+6289,4926,Peru,Pisco,2,Ica,Pisco,earthquake,South America
+6323,6095,Taiwan,Taitung,2,Taiwan,Taitung,earthquake,Asia
+6331,6341,Turkey,Narman,2,Erzurum,Narman,earthquake,Unknown
+6332,6373,Turkey,Cerkes,2,Cankiri,Cerkes,earthquake,Unknown
+6333,6383,Turkey,Konak,2,Izmir,Konak district,earthquake,Unknown
+6334,6390,Turkey,Ilica,2,Erzurum,Ilica,earthquake,Unknown
+6426,1704,Colombia,Buenaventura,2,Valle Del Cauca,Buenaventura,earthquake,South America
+6427,1731,Colombia,Buenaventura,2,Valle Del Cauca,Buenaventura,earthquake,South America
+6428,1731,Colombia,El Litoral Del San Juan,2,Choco,Litoral de San Juan,earthquake,South America
+6465,2797,India,Bhavnagar,2,Gujarat,Bhavnagar,earthquake,Asia
+6468,2835,India,Ernakulam,2,Kerala,Ernakulam,earthquake,Asia
+6469,2835,India,North And Middle Andaman,2,Andaman And Nicobar,Andaman Island,earthquake,Asia
+6470,2835,India,Prakasam,2,Andhra Pradesh,Prakasam,earthquake,Asia
+6478,3060,Indonesia,Poso,2,Sulawesi Tengah,Poso,earthquake,Asia
+6480,3075,Indonesia,Banggai Kepulauan,2,Sulawesi Tengah,Totikum,earthquake,Asia
+6481,3096,Indonesia,Teluk Bintuni,2,Papua Barat,Bintuni,earthquake,Asia
+6483,3119,Indonesia,Simeulue,2,Aceh,Simeulue,earthquake,Asia
+6484,3127,Indonesia,Kulon Progo,2,Yogyakarta,Kulon Progo,earthquake,Asia
+6485,3132,Indonesia,Kebumen,2,Jawa Tengah,Kebumen,earthquake,Asia
+6486,3133,Indonesia,Sumbawa,2,Nusa Tenggara Barat,Sumbawa region,earthquake,Asia
+6490,3161,Indonesia,Sorong,2,Papua Barat,Sorong,earthquake,Asia
+6536,5542,Russia,Olyutorskiy Rayon,2,Kamchatka,Apuka,earthquake,Europe
+6555,6538,United States,Valdez-Cordova,2,Alaska,Prince William Sound,earthquake,North America
+6557,6651,United States,Santa Clara,2,California,San Jose,earthquake,North America
+6582,1099,Chile,Taltal,3,Antofagasta,Taltal,earthquake,South America
+6583,1099,Chile,Vallenar,3,Atacama,Vallenar,earthquake,South America
+6585,3448,Italy,Carlentini,3,Sicily,Carlentini,earthquake,Europe
+6586,3485,Italy,Sant' Agostino,3,Emilia-Romagna,Sant'Agostino,earthquake,Europe
+6605,1115,Chile,Huara,3,Tarapaca,Huara,earthquake,South America
+6606,4788,Panama,Almirante,3,Bocas Del Toro,Almirante,earthquake,North America
+6611,3127,Indonesia,Kota Yogyakarta,2,Yogyakarta,Kota Yogyakarta,earthquake,Asia
+6648,01-1118,Peru,Tarapoto,3,San Martin, Tarapoto,earthquake,South America
+6649,01-1118,Peru,Juanjui,3,San Martin,Juanjui,earthquake,South America
+6716,01-130,Portugal,Faial Da Terra,3,Azores,Faial and Pico Isl.,earthquake,Europe
+6717,01-130,Portugal,Pico Da Pedra,3,Azores,Faial and Pico Isl.,earthquake,Europe
+6883,01-33,American Samoa,Tula,3,Eastern, Tula,earthquake,Oceania
+6884,01-33,American Samoa,Pago Pago,3,Eastern,Pago Pago,earthquake,Oceania
+6927,01-532,Guadeloupe,Terre-De-Bas,2,Basse-Terre, Terre-de-Bas,earthquake,North America
+7011,01-954,Mexico,Ometepec,2,Guerrero, Ometepec,earthquake,North America
+7012,01-954,Mexico,Cuajinicuilapa,2,Guerrero, Cuajinicuilapa,earthquake,North America
+7013,01-954,Mexico,Igualapa,2,Guerrero, Igualapa,earthquake,North America
+7072,02-113,China,Yangbi Yi,3,Yunnan,Yangbi ,earthquake,Asia
+7078,02-132,China,Aba,3,Sichuan,Aba prefecture,earthquake,Asia
+7094,02-144,China,Yuxi,2,Yunnan,Yuxi ,earthquake,Asia
+7179,02-184,Ecuador,Portoviejo,2,Manabi, Portoviejo district ,earthquake,South America
+7180,02-184,Ecuador,Guayaquil,2,Guayas,Guayaquil district ,earthquake,South America
+7181,02-184,Ecuador,Muisne,2,Esmeraldas, Muisne district ,earthquake,South America
+7182,02-185,Ecuador,Portoviejo,2,Manabi, Portoviejo district ,earthquake,South America
+7183,02-189,El Salvador,Chirilagua,2,San Miguel, Chirilagua ,earthquake,North America
+7184,02-189,El Salvador,Intipuca,2,La Union,Intipuca ,earthquake,North America
+7279,02-242,Haiti,Saint-Louis Du Nord,2,Nord-Ouest, Saint-Louis-du-Nor,earthquake,North America
+7280,02-242,Haiti,Port-de-Paix,2,Nord-Ouest,Port-de-Paix,earthquake,North America
+7296,02-256,India,Bishnupur,2,Manipur, Bishnupur,earthquake,Asia
+7297,02-256,India,Imphal East,2,Manipur, East Imphal,earthquake,Asia
+7298,02-256,India,Tamenglong,2,Manipur, Tamenglong districts ,earthquake,Asia
+7299,02-256,India,Thoubal,2,Manipur, Thoubal,earthquake,Asia
+7300,02-256,India,Imphal West,2,Manipur, West Imphal,earthquake,Asia
+7301,02-256,India,Senapati,2,Manipur, Senapati,earthquake,Asia
+7302,02-256,India,Kamrup,2,Assam,Kamrup district,earthquake,Asia
+7507,02-306,Indonesia,Pidie Jaya,2,Aceh,Pidie Jaya district ,earthquake,Asia
+7534,02-312,Indonesia,Dompu,2,Nusa Tenggara Barat,Dompu district ,earthquake,Asia
+7539,02-317,Indonesia,Ciamis,2,Jawa Barat,Ciamis regency,earthquake,Asia
+7549,02-323,Indonesia,Bogor,2,Jawa Barat, Bogor ,earthquake,Asia
+7550,02-323,Indonesia,Lebak,2,Banten, Lebak,earthquake,Asia
+7551,02-323,Indonesia,Serang,2,Banten, Serang ,earthquake,Asia
+7552,02-323,Indonesia,Cianjur,2,Jawa Barat, Cianjur,earthquake,Asia
+7553,02-323,Indonesia,Sukabumi,2,Jawa Barat, Sukabumi,earthquake,Asia
+7554,02-323,Indonesia,Pandeglang,2,Banten, Pandeglang,earthquake,Asia
+7556,02-325,Indonesia,Lombok Barat,2,Nusa Tenggara Barat, West Lombok,earthquake,Asia
+7557,02-325,Indonesia,Lombok Timur,2,Nusa Tenggara Barat, Central Lombok,earthquake,Asia
+7558,02-325,Indonesia,Mataram,2,Nusa Tenggara Barat, Mataram districts ,earthquake,Asia
+7559,02-328,Indonesia,Sigi,2,Sulawesi Tengah, Sigi,earthquake,Asia
+7560,02-328,Indonesia,Mamuju Utara,2,Sulawesi Barat, Mamuju Utara ,earthquake,Asia
+7561,02-328,Indonesia,Palu,2,Sulawesi Tengah, Palu,earthquake,Asia
+7562,02-328,Indonesia,Poso,2,Sulawesi Tengah, Poso,earthquake,Asia
+7563,02-328,Indonesia,Parigi Moutong,2,Sulawesi Tengah, Parigi Moutong,earthquake,Asia
+7565,02-330,Iran,Mehran,2,Ilam, Mehran City ,earthquake,Asia
+7566,02-330,Iran,Eslamabad-e-Gharb,2,Kermanshah, Islamabad- E- Gharb,earthquake,Asia
+7567,02-330,Iran,Gilan-e-Gharb,2,Kermanshah, Gilane-Garb,earthquake,Asia
+7568,02-330,Iran,Qasr-e-Shirin,2,Kermanshah,Qasre-Shirin,earthquake,Asia
+7569,02-330,Iran,Sarpol-e-Zahab,2,Kermanshah, Sare-Pule-Zahab,earthquake,Asia
+7570,02-333,Iran,Bojnurd,2,North Khorasan,Bojnord,earthquake,Asia
+7571,02-333,Iran,Mashhad,2,Razavi Khorasan,Kopet Dag Mountain,earthquake,Asia
+7572,02-336,Iran,Sarpol-e-Zahab,2,Kermanshah,Sarpol-e Zahab ,earthquake,Asia
+7573,02-339,Iraq,Darbandokeh,2,As-Sulaymaniyah, Darbandikhan,earthquake,Asia
+7574,02-339,Iraq,Halabja,2,As-Sulaymaniyah, Khanaqin and Halabja,earthquake,Asia
+7575,02-339,Iraq,Kalar,2,As-Sulaymaniyah, Kalar,earthquake,Asia
+7577,02-348,Italy,Ascoli Piceno,2,Marche,Ascoli Piceno,earthquake,Europe
+7578,02-348,Italy,Rieti,2,Lazio,Rieti,earthquake,Europe
+7579,02-348,Italy,Fermo,2,Marche, Fermo,earthquake,Europe
+7580,02-348,Italy,Ancona,2,Marche, Ancona,earthquake,Europe
+7581,02-348,Italy,Pescara,2,Abruzzo,Pescara,earthquake,Europe
+7582,02-348,Italy,Macerata,2,Marche, Macerata,earthquake,Europe
+7591,02-357,Japan,Kurayoshi,2,Tottori,Kurayoshi city ,earthquake,Asia
+7603,02-373,Japan,Atsuma,2,Hokkaido,Atsuma village,earthquake,Asia
+7604,02-373,Japan,Sapporo,2,Hokkaido, Sapporo ,earthquake,Asia
+7605,02-373,Japan,Abira,2,Hokkaido, Abira,earthquake,Asia
+7610,02-388,South Korea,Pohang,2,Gyeongsangbuk-Do,Near Pohang,earthquake,Asia
+7611,02-390,Kyrgyzstan,Chong-Alay,2,Osh, Shibee villages ,earthquake,Asia
+7613,02-40,Bangladesh,Panchagarh,2,Rangpur, Panchagarh districts ,earthquake,Asia
+7614,02-40,Bangladesh,Jamalpur,2,Dhaka, Jamalpur districts ,earthquake,Asia
+7615,02-40,Bangladesh,Lalmonirhat,2,Rangpur, Lalmonirhat,earthquake,Asia
+7735,02-434,Mexico,Cuernavaca,2,Morelos,Cuernavaca,earthquake,North America
+7736,02-434,Mexico,Jojutla,2,Morelos, Jojutla,earthquake,North America
+7737,02-434,Mexico,Reforma,2,Chiapas, Reforma,earthquake,North America
+7745,02-437,Mexico,Dist. Juchitan,2,Oaxaca,Juchitan,earthquake,North America
+7746,02-437,Mexico,Cintalapa,2,Chiapas,Cintapala,earthquake,North America
+7783,02-464,New Zealand,Kaikoura,2,Canterbury, Kaikoura ,earthquake,Oceania
+7875,02-511,Peru,Quechualla,3,Arequipa,"
+
+Cabanoconde",earthquake,South America
+7904,02-515,Peru,Huanca Sancos,2,Ayacucho, Sancos district,earthquake,South America
+7905,02-515,Peru,Paucar Del Sara Sara,2,Ayacucho, Paucar del Sara Sara provinces ,earthquake,South America
+7906,02-515,Peru,Lucanas,2,Ayacucho, Lucanas,earthquake,South America
+7907,02-515,Peru,Condesuyos,2,Arequipa, Rio Grande district ,earthquake,South America
+7934,02-537,Philippines,Kananga,2,Leyte,Kananga ,earthquake,Asia
+7935,02-537,Philippines,Ormoc City,2,Leyte, Ormoc City,earthquake,Asia
+7936,02-537,Philippines,Carigara,2,Leyte, Carigara,earthquake,Asia
+8029,02-618,Tajikistan,Rasht,2,Tadzhikistan Territories,Garmskiy district,earthquake,Asia
+8040,02-623,Tanzania,Karagwe,2,Kagera, Karagwe,earthquake,Africa
+8041,02-623,Tanzania,Missenyi,2,Kagera, Missenyi district ,earthquake,Africa
+8042,02-623,Tanzania,Bukoba Rural,2,Kagera,Bukoba,earthquake,Africa
+8110,02-646,Uganda,Kakuuto,2,Rakai,Kakuuto district,earthquake,Africa
+8349,02-86,China,Shihezi,2,Xinjiang Uygur,Near Shihezi district ,earthquake,Asia
+10107,06-141,Indonesia,Sorong,2,Papua Barat,Sorong district ,earthquake,Asia
+10147,06-167,Kyrgyzstan,Chong-Alay,2,Osh,Chong-Alay,earthquake,Asia
+10148,06-167,Kyrgyzstan,Aravan,2,Osh, Aravan districts ,earthquake,Asia
+10149,06-167,Kyrgyzstan,Kara-Kuldja,2,Osh, Kara-Kulja,earthquake,Asia
+10150,06-167,Kyrgyzstan,Kara-Suu,2,Osh, Kara-Suu,earthquake,Asia
+10169,06-208,Pakistan,Muzaffargarh,3,Punjab, Muzaffargarh District,earthquake,Asia
+10170,06-208,Pakistan,Gujranwala,2,Punjab, Gujranwala District,earthquake,Asia
+10171,06-208,Pakistan,Jhang,3,Punjab, Jhang District,earthquake,Asia
+10172,06-209,Pakistan,Khyber,3,F.A.T.A.,Khyber Agency district ,earthquake,Asia
+10186,06-23,Bangladesh,Bogra,2,Rajshahi, Bogra,earthquake,Asia
+10187,06-23,Bangladesh,Narayanganj,2,Dhaka, Narayanganj,earthquake,Asia
+10188,06-23,Bangladesh,Sunamganj,2,Sylhet, Sunamganj district ,earthquake,Asia
+10189,06-23,Bangladesh,Pabna,2,Rajshahi, Pabna districts ,earthquake,Asia
+10190,06-23,Bangladesh,Naogaon,2,Rajshahi, Naogaon,earthquake,Asia
+10191,06-23,Bangladesh,Gaibandha,2,Rangpur, Gaibandha district ,earthquake,Asia
+10192,06-23,Bangladesh,Gazipur,2,Dhaka, Gazipur,earthquake,Asia
+10193,06-23,Bangladesh,Feni,2,Chittagong, Feni districts ,earthquake,Asia
+10194,06-23,Bangladesh,Comilla,2,Chittagong, Comilla,earthquake,Asia
+10195,06-23,Bangladesh,Gangachara,3,Rangpur, Gangachara area ,earthquake,Asia
+10196,06-23,Bangladesh,Savar,3,Dhaka,Savar area ,earthquake,Asia
+10197,06-23,Bangladesh,Gopalganj,2,Dhaka, Gopalganj districts ,earthquake,Asia
+10198,06-23,Bangladesh,Habiganj,2,Sylhet, Habiganj district ,earthquake,Asia
+10218,06-261,Tajikistan,Rushon,2,Gorno-Badakhshan, Rushanskiy,earthquake,Asia
+10219,06-261,Tajikistan,Shughnon,2,Gorno-Badakhshan, Shugnanskiy,earthquake,Asia
+10220,06-261,Tajikistan,Murghob,2,Gorno-Badakhshan,Badakhshoni Kuni province,earthquake,Asia
+10221,06-261,Tajikistan,Vanj,2,Gorno-Badakhshan, Vanchskiy,earthquake,Asia
+10243,06-3,Afghanistan,Ishkashim,2,Badakhshan,Eshkmesh district,earthquake,Asia
+10273,06-60,China,Shigatse,2,Xizang,Shigatse district ,earthquake,Asia
+10276,06-86,Democratic Republic Of The Congo,Kabare,2,Sud-Kivu,Kabare,earthquake,Africa
+10277,06-86,Democratic Republic Of The Congo,Bukavu,2,Sud-Kivu, Bukavu ,earthquake,Africa
+10348,562,Bangladesh,Maheshkhali,3,Chittagong,Maheshkhali,earthquake,Asia
+10354,2378,Greece,Volos,3,Thessaly And Central Greece,Volos,earthquake,Europe
+10401,2,Afghanistan,Baghlan,1,Baghlan,Baghlan province,earthquake,Asia
+10402,3,Afghanistan,Badakhshan,1,Badakhshan,North-East,earthquake,Asia
+10403,3,Afghanistan,Baghlan,1,Baghlan,Baghlan,earthquake,Asia
+10404,3,Afghanistan,Kunar,1,Kunar,North-East,earthquake,Asia
+10405,3,Afghanistan,Kunduz,1,Kunduz,North-East,earthquake,Asia
+10406,3,Afghanistan,Nuristan,1,Nuristan,Nuristan,earthquake,Asia
+10407,3,Afghanistan,Panjshir,1,Panjshir,North-East,earthquake,Asia
+10408,3,Afghanistan,Takhar,1,Takhar,North-East,earthquake,Asia
+10409,4,Afghanistan,Jalal Abad,2,Nangarhar,Jalal-Abad,earthquake,Asia
+10410,5,Afghanistan,Badakhshan,1,Badakhshan,Badakhstan,earthquake,Asia
+10411,5,Afghanistan,Kunar,1,Kunar,Konar,earthquake,Asia
+10412,5,Afghanistan,Nangarhar,1,Nangarhar,Nangarhar,earthquake,Asia
+10424,8,Afghanistan,Badakhshan,1,Badakhshan,Badakhshan province,earthquake,Asia
+10430,14,Afghanistan,Jawzjan,1,Jawzjan,Jowzan,earthquake,Asia
+10433,17,Afghanistan,Bilchiragh,2,Faryab,Pakhalsoz,earthquake,Asia
+10434,17,Afghanistan,Kabul,1,Kabul,Qala-E-Khwaja,earthquake,Asia
+10444,19,Afghanistan,Hirat,1,Hirat,Herat area,earthquake,Asia
+10451,22,Afghanistan,Rustaq,2,Takhar,Rustaq,earthquake,Asia
+10457,24,Afghanistan,Badakhshan,1,Badakhshan,Faizabad,earthquake,Asia
+10458,26,Afghanistan,Nuristan,1,Nuristan,Nuristan,earthquake,Asia
+10459,28,Afghanistan,Jabalussaraj,2,Parwan,Jabalussaraj,earthquake,Asia
+10460,28,Afghanistan,Kapisa,1,Kapisa,Kapisa,earthquake,Asia
+10461,28,Afghanistan,Panjshir,1,Panjshir,Panjsher,earthquake,Asia
+10462,29,Afghanistan,Kabul,1,Kabul,Kaboul,earthquake,Asia
+10463,29,Afghanistan,Takhar,1,Takhar,Takhar province,earthquake,Asia
+10465,31,Afghanistan,Nahrin,2,Baghlan,Nahrin,earthquake,Asia
+10467,33,Afghanistan,Nahrin,2,Baghlan,Nahrin district,earthquake,Asia
+10471,37,Afghanistan,Khan Char Bagh,2,Faryab,Yaka Bagh,earthquake,Asia
+10472,37,Afghanistan,Takhar,1,Takhar,Takhar,earthquake,Asia
+10486,46,Afghanistan,Paktya,1,Paktya,Paktya province,earthquake,Asia
+10511,52,Afghanistan,Surkh Rod,2,Nangarhar,Jalalabad district,earthquake,Asia
+10512,53,Afghanistan,Alishing,2,Laghman,Alishang,earthquake,Asia
+10513,53,Afghanistan,Badakhshan,1,Badakhshan,Badakhsan,earthquake,Asia
+10514,53,Afghanistan,Surkh Rod,2,Nangarhar,Jalalabad,earthquake,Asia
+10574,74,Afghanistan,Samangan,1,Samangan,Samangan,earthquake,Asia
+10593,84,Afghanistan,Kabul,1,Kabul,Guzargah-e,earthquake,Asia
+10600,87,Afghanistan,Kohistan,2,Badghis,Hasarak,earthquake,Asia
+10601,87,Afghanistan,Markazi Bihsud,2,Wardak,Behsud,earthquake,Asia
+10643,94,Albania,Diber,1,Diber,Shupenze,earthquake,Europe
+10644,96,Albania,Lushnjes,2,Fier,Lushnje,earthquake,Europe
+10645,97,Albania,Tirane,1,Tirane,Tirana,earthquake,Europe
+10654,102,Albania,Kukes,1,Kukes,Kukes,earthquake,Europe
+10679,108,Albania,Peshkopi,3,Diber,Peshkopi,earthquake,Europe
+10686,112,Algeria,M'Sila,1,M'Sila,Beni Illmane,earthquake,Africa
+10687,113,Algeria,M'Sila,1,M'Sila,M'sila & Environs,earthquake,Africa
+10690,116,Algeria,El Asnam,2,Bouira,El Asnam,earthquake,Africa
+10691,117,Algeria,El Asnam,2,Bouira,El Asnam area,earthquake,Africa
+10694,121,Algeria,Constantine,1,Constantine,Constantine,earthquake,Africa
+10695,121,Algeria,Skikda,1,Skikda,Skikda,earthquake,Africa
+10696,122,Algeria,Bordj Bou Arreridj,1,Bordj Bou Arreridj,Daira de Bordj Bou Naama,earthquake,Africa
+10697,122,Algeria,Larbaa,2,Tissemsilt,Larbaa,earthquake,Africa
+10698,123,Algeria,Blida,1,Blida,Blida area,earthquake,Africa
+10699,124,Algeria,Blida,1,Blida,Blida,earthquake,Africa
+10700,124,Algeria,Boumerdes,1,Boumerdes,Boumerdes,earthquake,Africa
+10701,124,Algeria,Mostaganem,1,Mostaganem,El-Nador,earthquake,Africa
+10702,124,Algeria,Tipaza,1,Tipaza,Tipasa,earthquake,Africa
+10703,125,Algeria,Ain Defla,1,Ain Defla,Ain-Defla,earthquake,Africa
+10712,128,Algeria,Mascara,1,Mascara,Mascara province,earthquake,Africa
+10722,133,Algeria,Ain Temouchent,1,Ain Temouchent,Ain Temuchent,earthquake,Africa
+10764,146,Algeria,Zemmouri,2,Boumerdes,Zemmouri,earthquake,Africa
+10773,149,Algeria,Boumerdes,1,Boumerdes,Boumerdes region,earthquake,Africa
+10780,152,Algeria,Boumerdes,1,Boumerdes,Boumerdes,earthquake,Africa
+10785,156,Algeria,Bejaia,2,Bejaia,Laalam,earthquake,Africa
+10842,169,Algeria,Alger,1,Alger,Alger,earthquake,Africa
+10843,169,Algeria,Boumerdes,1,Boumerdes,Boumerdes,earthquake,Africa
+10899,211,Argentina,Caucete,2,San Juan,Caucete,earthquake,South America
+10900,211,Argentina,Cordoba,1,Cordoba,Cardoba,earthquake,South America
+10902,215,Argentina,Mendoza,1,Mendoza,Mendoza province,earthquake,South America
+10990,264,Armenia,Tavush,1,Tavush,Tavush region,earthquake,Asia
+10998,291,Australia,Cessnock,2,New South Wales,Cessnock,earthquake,Oceania
+11024,388,Austria,Arnoldstein,3,Karnten,Arnoldstein,earthquake,Europe
+11151,484,Bangladesh,Sylhet,1,Sylhet,Syhlet,earthquake,Asia
+11153,491,Bangladesh,Banari Para,3,Barisal,Banaripara area,earthquake,Asia
+11261,652,Barbados,Saint Michael,1,Saint Michael,Bridgetown,earthquake,North America
+11276,663,Belgium,Liege,2,Wallonie,Seraing,earthquake,Europe
+11316,721,Bhutan,Monggar,1,Monggar,Monggar,earthquake,Asia
+11317,721,Bhutan,Trashigang,1,Trashigang,Trashigang,earthquake,Asia
+11318,722,Bhutan,Paro,1,Paro,Paro,earthquake,Asia
+11319,722,Bhutan,Thimphu,1,Thimphu,Thimphu,earthquake,Asia
+11325,727,Bolivia,Tarija,1,Tarija,Tarija,earthquake,South America
+11348,736,Bolivia,Aiquile,3,Cochabamba,Aiquile,earthquake,South America
+11463,793,Brazil,Joao Camara,2,Rio Grande Do Norte,Joao Camara,earthquake,South America
+11464,793,Brazil,Sao Leopoldo,2,Rio Grande Do Sul,Pobo Branco,earthquake,South America
+11530,881,Bulgaria,Ruse,1,Ruse,Ruse,earthquake,Europe
+11531,881,Bulgaria,Svishtov,2,Veliko Tarnovo,Svishtov,earthquake,Europe
+11536,883,Bulgaria,Strazhitsa,2,Veliko Tarnovo,Strazhitsa,earthquake,Europe
+11586,895,Bulgaria,Kardzhali,1,Kardzhali,Kardzhali,earthquake,Europe
+11617,903,Bulgaria,Pernik,1,Pernik,Pernik,earthquake,Europe
+11667,924,Burundi,Rugombo,2,Cibitoke,Cibitoke-Rugombo,earthquake,Africa
+11905,1080,Chile,Puerto Montt,3,Los Lagos,Puerto Montt,earthquake,South America
+11906,1080,Chile,Valdivia,2,Los Rios,Valdivia,earthquake,South America
+11907,1081,Chile,Coquimbo,1,Coquimbo,Coquimbo,earthquake,South America
+11908,1081,Chile,Santiago,2,Region Metropolitana De Santiago,Santiago,earthquake,South America
+11909,1082,Chile,Antofagasta,1,Antofagasta,Taltal & Catalina,earthquake,South America
+11910,1085,Chile,Coquimbo,1,Coquimbo,Salamnca,earthquake,South America
+11911,1085,Chile,Valparaiso,1,Valparaiso,Valparaiso,earthquake,South America
+11913,1088,Chile,La Serena,3,Coquimbo,La Serena,earthquake,South America
+11914,1088,Chile,Rancagua,3,Libertador General Bernardo O'Higgins,Rancegua,earthquake,South America
+11915,1088,Chile,Santiago,2,Region Metropolitana De Santiago,Santiago,earthquake,South America
+11916,1088,Chile,Valparaiso,1,Valparaiso,Valparaiso,earthquake,South America
+11918,1091,Chile,Arica,2,Arica Y Parinacota,Arica,earthquake,South America
+11919,1091,Chile,Iquique,2,Tarapaca,Iquique,earthquake,South America
+11925,1099,Chile,Arica,2,Arica Y Parinacota,Arica,earthquake,South America
+11926,1099,Chile,Iquique,2,Tarapaca,Iquique,earthquake,South America
+11927,1099,Chile,La Serena,3,Coquimbo,La serena,earthquake,South America
+11959,1123,Chile,Araucania,1,Araucania,La Araucania,earthquake,South America
+11960,1123,Chile,Maule,1,Maule,Maule,earthquake,South America
+11961,1123,Chile,O'Higgins,3,Aisen Del General Carlos Ibanez Del Campo,O'Higgins,earthquake,South America
+11962,1123,Chile,Valparaiso,1,Valparaiso,Valparaiso,earthquake,South America
+11965,1125,Chile,Bio-Bio,1,Bio-Bio,Bio-Bio,earthquake,South America
+11966,1125,Chile,Parral,3,Maule,Parral,earthquake,South America
+11967,1125,Chile,Santiago,2,Region Metropolitana De Santiago,Santiago,earthquake,South America
+11968,1126,Chile,Iquique,3,Tarapaca,Alto Hospicio,earthquake,South America
+11971,1131,China,Hebei,1,Hebei,Hopeh,earthquake,Asia
+11972,1133,China,Tianjin,1,Tianjin,Tientsin,earthquake,Asia
+11974,1136,China,Beijing,1,Beijing,Pek,earthquake,Asia
+11975,1136,China,Hebei,1,Hebei,Tangshan,earthquake,Asia
+11976,1136,China,Tianjin,1,Tianjin,Tientsin,earthquake,Asia
+11977,1138,China,Jiangsu,1,Jiangsu,Jiangsu province,earthquake,Asia
+11978,1139,China,Jiangxi,1,Jiangxi,Wu-Yuan,earthquake,Asia
+11979,1139,China,Nei Mongol,1,Nei Mongol,Inner Mongolia,earthquake,Asia
+11987,1166,China,Jiangsu,1,Jiangsu,Wushi,earthquake,Asia
+11991,1174,China,Jiangxi,1,Jiangxi,Ganzhou-Xunwu,earthquake,Asia
+11992,1177,China,Jiangxi,1,Jiangxi,South Jiangxi,earthquake,Asia
+11993,1179,China,Ningxia Hui,1,Ningxia Hui,Ningxia province,earthquake,Asia
+12009,1198,China,Hebei,1,Hebei,Hebei,earthquake,Asia
+12010,1198,China,Shanxi,1,Shanxi,Shanxi,earthquake,Asia
+12011,1199,China,Chongqing,1,Chongqing,Jiangbei county,earthquake,Asia
+12012,1201,China,Qinghai,1,Qinghai,Qinghai Province,earthquake,Asia
+12016,1212,China,Beijing,1,Beijing,Tian Zhu,earthquake,Asia
+12021,1218,China,Hebei,1,Hebei,Hebei province,earthquake,Asia
+12022,1218,China,Jiangsu,1,Jiangsu,Guangling,earthquake,Asia
+12023,1218,China,Shanxi,1,Shanxi,Yuxian,earthquake,Asia
+12047,1251,China,Qinghai,1,Qinghai,Gonghe,earthquake,Asia
+12064,1278,China,Nei Mongol,1,Nei Mongol,Guyang county,earthquake,Asia
+12084,1302,China,Hebei,1,Hebei,Hebei province,earthquake,Asia
+12094,1317,China,Henan,1,Henan,Yongcheng,earthquake,Asia
+12095,1319,China,Hebei,1,Hebei,Zangbei,earthquake,Asia
+12112,1332,China,Shanxi,1,Shanxi,Shanxi Province,earthquake,Asia
+12113,1333,China,Beijing,1,Beijing,Sanjianfang,earthquake,Asia
+12147,1393,China,Qinghai,1,Qinghai,Qinghai province,earthquake,Asia
+12161,1402,China,Nei Mongol,1,Nei Mongol,Balin-Zuo Qi,earthquake,Asia
+12165,1408,China,Anhui,1,Anhui,Min Xian,earthquake,Asia
+12167,1413,China,Nei Mongol,1,Nei Mongol,Nei Mongol Zizhiqu,earthquake,Asia
+12169,1415,China,Qinghai,1,Qinghai,Qinghai,earthquake,Asia
+12205,1457,China,Jiangxi,1,Jiangxi,Jiujiang,earthquake,Asia
+12214,1471,China,Guizhou,1,Guizhou,Liping,earthquake,Asia
+12223,1480,China,Henan,1,Henan,Yanjin County,earthquake,Asia
+12227,1484,China,Henan,1,Henan,Yanjin Xian,earthquake,Asia
+12228,1487,China,Hubei,1,Hubei,Hubei,earthquake,Asia
+12229,1488,China,Nei Mongol,1,Nei Mongol,Inner Mongolia Autonomous,earthquake,Asia
+12247,1508,China,Chongqing,1,Chongqing,Chongqing,earthquake,Asia
+12248,1508,China,Guizhou,1,Guizhou,Guizhou,earthquake,Asia
+12249,1508,China,Henan,1,Henan,Henan,earthquake,Asia
+12250,1508,China,Hubei,1,Hubei,Hubei,earthquake,Asia
+12251,1508,China,Hunan,1,Hunan,Hunan,earthquake,Asia
+12252,1508,China,Shaanxi,1,Shaanxi,Shaanxi,earthquake,Asia
+12253,1508,China,Shanxi,1,Shanxi,Shanxi,earthquake,Asia
+12270,1524,China,Jilin,1,Jilin,Yangi,earthquake,Asia
+12303,1547,China,Guizhou,1,Guizhou,Guizhou,earthquake,Asia
+12304,1550,China,Qinghai,1,Qinghai,Qinghai province,earthquake,Asia
+12354,1588,China,Jiangsu,1,Jiangsu,Yangzhou,earthquake,Asia
+12363,1597,China,Guizhou,1,Guizhou,Guizhou province,earthquake,Asia
+12367,1601,China,Jiangsu,1,Jiangsu,Yunlong,earthquake,Asia
+12373,1604,China,Jiangxi,1,Jiangxi,Lushan,earthquake,Asia
+12386,1619,China,Shaanxi,1,Shaanxi,Wudu Xian,earthquake,Asia
+12394,1632,China,Jilin,1,Jilin,Jilin Sheng,earthquake,Asia
+12396,1635,China,Hubei,1,Hubei,Badong,earthquake,Asia
+12397,1637,China,Hebei,1,Hebei,Yutian,earthquake,Asia
+12424,1657,China,Guizhou,1,Guizhou,Guizhou,earthquake,Asia
+12461,1684,Colombia,Neiva,2,Huila,Neiva,earthquake,South America
+12463,1686,Colombia,Bahia Solano,2,Choco,Bahia Solano,earthquake,South America
+12464,1686,Colombia,Pereira,2,Risaralda,Pereira,earthquake,South America
+12466,1691,Colombia,Guapi,2,Cauca,Gorgona Island,earthquake,South America
+12468,1695,Colombia,Popayan,2,Cauca,Popayan city,earthquake,South America
+12481,1707,Colombia,Puerto Rondon,2,Arauca,Puerto Rondon,earthquake,South America
+12483,1709,Colombia,Huila,1,Huila,Huila,earthquake,South America
+12484,1709,Colombia,La Cruz,2,Narino,La Cruz,earthquake,South America
+12485,1709,Colombia,Paez,2,Cauca,Toez,earthquake,South America
+12486,1710,Colombia,Boyaca,1,Boyaca,Boyaca Province,earthquake,South America
+12487,1710,Colombia,Casanare,1,Casanare,Casanare Department,earthquake,South America
+12488,1711,Colombia,Pereira,2,Risaralda,Pereira,earthquake,South America
+12491,1716,Colombia,Armenia,2,Quindio,Armenia,earthquake,South America
+12492,1716,Colombia,Risaralda,1,Risaralda,Risaralda,earthquake,South America
+12493,1716,Colombia,Tolima,1,Tolima,Tolima,earthquake,South America
+12503,1721,Colombia,Jurado,2,Choco,Jurado,earthquake,South America
+12581,1743,Colombia,Meta,1,Meta,Meta,earthquake,South America
+12582,1743,Colombia,Quetame,2,Cundinamarca,Quetame,earthquake,South America
+12631,1753,Colombia,Cauca,1,Cauca,Cauca,earthquake,South America
+12632,1753,Colombia,Narino,1,Narino,Narino,earthquake,South America
+12633,1753,Colombia,Quindio,1,Quindio,Quindio,earthquake,South America
+12634,1753,Colombia,Risaralda,1,Risaralda,Risaralda,earthquake,South America
+12654,1760,Colombia,Cundinamarca,1,Cundinamarca,Bogoto,earthquake,South America
+12655,1760,Colombia,Santander,1,Santander,Santander Province,earthquake,South America
+12672,1768,Comoros,Nzwani,1,Nzwani,Anjouan Island,earthquake,Africa
+12689,1780,Costa Rica,San Carlos,2,Alajuela,South Laguna Arenal,earthquake,North America
+12690,1782,Costa Rica,San Jose,1,San Jose,SE San Jose,earthquake,North America
+12691,1783,Costa Rica,San Jose,1,San Jose,San Jose province,earthquake,North America
+12693,1785,Costa Rica,Puntarenas,1,Puntarenas,Puntarenas,earthquake,North America
+12694,1785,Costa Rica,San Jose,1,San Jose,San Jose,earthquake,North America
+12695,1786,Costa Rica,Alajuela,1,Alajuela,Alajuela,earthquake,North America
+12696,1786,Costa Rica,Heredia,1,Heredia,Heredia,earthquake,North America
+12697,1786,Costa Rica,San Jose,1,San Jose,San Jose,earthquake,North America
+12698,1787,Costa Rica,Matina,2,Limon,Matina,earthquake,North America
+12699,1788,Costa Rica,Limon,1,Limon,Limon,earthquake,North America
+12700,1789,Costa Rica,San Jose,1,San Jose,San JosÃÂÃÂ©,earthquake,North America
+12702,1791,Costa Rica,Turrialba,2,Cartago,Turrialba,earthquake,North America
+12728,1807,Costa Rica,San Jose,1,San Jose,San Jose,earthquake,North America
+12743,1817,Costa Rica,Barva,2,Heredia,Barva,earthquake,North America
+12744,1817,Costa Rica,Cartago,1,Cartago,Cartago,earthquake,North America
+12745,1817,Costa Rica,Poas,2,Alajuela,Poas cantons,earthquake,North America
+12746,1817,Costa Rica,San Jose,1,San Jose,Los Guido,earthquake,North America
+12761,1823,Costa Rica,Limon,1,Limon,Limon,earthquake,North America
+12792,1854,Cuba,Granma,1,Granma,Granma,earthquake,North America
+12793,1854,Cuba,Las Tunas,1,Las Tunas,Las Tunas,earthquake,North America
+12794,1854,Cuba,Santiago De Cuba,1,Santiago De Cuba,Santiago de Cuba,earthquake,North America
+12859,1895,Cyprus,Nicosia,1,Nicosia,Nicosia,earthquake,Asia
+12860,1895,Cyprus,Paphos,1,Paphos,Paphos,earthquake,Asia
+12935,1969,Dominican Republic,Duarte,1,Duarte,San Francisco de Macoris,earthquake,North America
+12936,1969,Dominican Republic,Nagua,2,Maria Trinidad Sanchez,Nagua,earthquake,North America
+12937,1969,Dominican Republic,Puerto Plata,1,Puerto Plata,Puerto Plata,earthquake,North America
+12938,1969,Dominican Republic,Santiago,1,Santiago,Santiago,earthquake,North America
+13056,2002,Ecuador,Loja,1,Loja,Loja province,earthquake,South America
+13057,2004,Ecuador,Latacunga,2,Pichincha,Cotopaxi   Pinchincha,earthquake,South America
+13058,2005,Ecuador,Guayaquil,2,Guayas,Guayaquil,earthquake,South America
+13059,2007,Ecuador,Carchi,1,Carchi,Carchi,earthquake,South America
+13060,2007,Ecuador,Imbabura,1,Imbabura,Imbabura,earthquake,South America
+13061,2007,Ecuador,Napo,1,Napo,Napo,earthquake,South America
+13062,2007,Ecuador,Pastaza,1,Pastaza,Pastaza,earthquake,South America
+13063,2008,Ecuador,Ambato,2,Tungurahua,Ambato,earthquake,South America
+13064,2009,Ecuador,Pomasqui,3,Pichincha,Pomasqui,earthquake,South America
+13072,2011,Ecuador,Quevedo,2,Los Rios,Quevedo,earthquake,South America
+13073,2012,Ecuador,Pastaza,1,Pastaza,Pastaza,earthquake,South America
+13074,2012,Ecuador,Santiago,2,Morona Santiago,Santiago,earthquake,South America
+13075,2013,Ecuador,La Victoria,3,Cotopaxi,La Victoria,earthquake,South America
+13131,2027,Ecuador,Quito,2,Pichincha,Quito,earthquake,South America
+13140,2033,Egypt,Al Fayyum,1,Al Fayyum,Fayoum,earthquake,Africa
+13141,2033,Egypt,Al Qahirah,1,Al Qahirah,Cairo,earthquake,Africa
+13146,2036,Egypt,Al Qahirah,1,Al Qahirah,Cairo,earthquake,Africa
+13151,2041,Egypt,Al Qahirah,1,Al Qahirah,Cairo,earthquake,Africa
+13158,2047,El Salvador,San Salvador,1,San Salvador,San Salvador,earthquake,North America
+13161,2051,El Salvador,San Salvador,1,San Salvador,San Salvador,earthquake,North America
+13184,2061,El Salvador,Ahuachapan,1,Ahuachapan,Ahuachapan,earthquake,North America
+13185,2061,El Salvador,Cabanas,1,Cabanas,Cabanas,earthquake,North America
+13186,2061,El Salvador,Chalatenango,1,Chalatenango,Chalatenango,earthquake,North America
+13187,2061,El Salvador,Cuscatlan,1,Cuscatlan,Cuscatlan,earthquake,North America
+13188,2061,El Salvador,La Paz,1,La Paz,La Paz,earthquake,North America
+13189,2061,El Salvador,La Union,1,La Union,La Union,earthquake,North America
+13190,2061,El Salvador,Morazan,1,Morazan,Morazan,earthquake,North America
+13191,2061,El Salvador,San Miguel,1,San Miguel,San Miguel,earthquake,North America
+13192,2061,El Salvador,San Salvador,1,San Salvador,San Salvador,earthquake,North America
+13193,2061,El Salvador,San Vicente,1,San Vicente,San Vicente,earthquake,North America
+13194,2061,El Salvador,Santa Ana,1,Santa Ana,Santa Ana,earthquake,North America
+13195,2061,El Salvador,Sonsonate,1,Sonsonate,Sonsonate,earthquake,North America
+13196,2061,El Salvador,Usulutan,1,Usulutan,Tecapan,earthquake,North America
+13197,2062,El Salvador,Cojutepeque,2,Cuscatlan,Cojutepeque area,earthquake,North America
+13198,2062,El Salvador,La Libertad,1,La Libertad,La Libertad,earthquake,North America
+13199,2062,El Salvador,Morazan,1,Morazan,Morazan,earthquake,North America
+13200,2062,El Salvador,San Juan Tepezontes,2,La Paz,San Juan Tepezontes,earthquake,North America
+13201,2062,El Salvador,San Salvador,1,San Salvador,San Salvador,earthquake,North America
+13202,2062,El Salvador,San Vicente,1,San Vicente,San Vicente,earthquake,North America
+13206,2066,El Salvador,Apaneca,2,Ahuachapan,Apaneca,earthquake,North America
+13207,2066,El Salvador,Juayua,2,Sonsonate,Juayua,earthquake,North America
+13234,2086,Ethiopia,Afar Zone 1,2,Afar,Serdo,earthquake,Africa
+13280,2141,Fiji,Serua,2,Western,Fiji Islands,earthquake,Oceania
+13298,2173,France,Provence-Alpes-Cote D'Azur,1,Provence-Alpes-Cote D'Azur,Cote d'Azur,earthquake,Europe
+13370,2272,Georgia,Shida Kartli,1,Shida Kartli,Dzhava-Tskhinvazli,earthquake,Asia
+13371,2273,Georgia,Mtskheta-Mtianeti,1,Mtskheta-Mtianeti,Barisakho,earthquake,Asia
+13378,2278,Georgia,Tbilisi,1,Tbilisi,Tbilisi area,earthquake,Asia
+13386,2283,Georgia,Sachkhere,2,Imereti,Sachkhere,earthquake,Asia
+13423,2324,Germany,Waldkirch,3,Baden-Wurttemberg,Waldkirch,earthquake,Europe
+13455,2351,Germany,Reutlingen,2,Baden-Wurttemberg,Swabian Alb,earthquake,Europe
+13470,2371,Greece,Thessaly,2,Thessaly And Central Greece,Thessaly,earthquake,Europe
+13471,2373,Greece,Peloponnese,2,"Peloponnese, Western Greece And The Ionian Islands",Megalopos,earthquake,Europe
+13472,2381,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Vonitsa,earthquake,Europe
+13473,2382,Greece,Preveza,3,Epirus And Western Macedonia,Preveza region,earthquake,Europe
+13474,2386,Greece,Preveza,3,Epirus And Western Macedonia,Kanalaki,earthquake,Europe
+13475,2387,Greece,Kilkis,3,Macedonia And Thrace,Goumenisa,earthquake,Europe
+13476,2388,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Pyrgos-Amalias,earthquake,Europe
+13477,2389,Greece,Patras,3,"Peloponnese, Western Greece And The Ionian Islands",Patras,earthquake,Europe
+13480,2391,Greece,Patras,3,"Peloponnese, Western Greece And The Ionian Islands",Patras,earthquake,Europe
+13481,2392,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Aiyion,earthquake,Europe
+13482,2393,Greece,Konitsa,3,Epirus And Western Macedonia,Konitsa,earthquake,Europe
+13486,2396,Greece,Kastoria,3,Epirus And Western Macedonia,Ag Anargiri,earthquake,Europe
+13487,2396,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Menidi,earthquake,Europe
+13491,2400,Greece,Skyros,3,Thessaly And Central Greece,Skyros,earthquake,Europe
+13495,2404,Greece,West Greece,2,"Peloponnese, Western Greece And The Ionian Islands",Vartholomio,earthquake,Europe
+13498,2411,Greece,Lefkada,3,"Peloponnese, Western Greece And The Ionian Islands",Lefkada,earthquake,Europe
+13507,2421,Greece,Cephalonia,3,"Peloponnese, Western Greece And The Ionian Islands",Fiskardo,earthquake,Europe
+13508,2422,Greece,Lemnos,3,Aegean,Limnos,earthquake,Europe
+13509,2422,Greece,Samothrace,3,Macedonia And Thrace,Samothrace,earthquake,Europe
+13515,2431,Guatemala,Guatemala,1,Guatemala,Guatemala city,earthquake,North America
+13516,2432,Guatemala,Jutiapa,1,Jutiapa,Jutiapia,earthquake,North America
+13517,2432,Guatemala,Santa Rosa,1,Santa Rosa,Santa Rosa,earthquake,North America
+13518,2435,Guatemala,Ixchiguan,2,San Marcos,Ixchiguan,earthquake,North America
+13521,2438,Guatemala,Chimaltenango,1,Chimaltenango,Chamaltenango,earthquake,North America
+13522,2440,Guatemala,Chimaltenango,1,Chimaltenango,Chimaltenango,earthquake,North America
+13523,2440,Guatemala,Escuintla,1,Escuintla,Escuintla,earthquake,North America
+13524,2440,Guatemala,Sacatepequez,1,Sacatepequez,Sacatepeguez,earthquake,North America
+13525,2440,Guatemala,Solola,1,Solola,Solola,earthquake,North America
+13544,2449,Guatemala,Jutiapa,1,Jutiapa,Jutapia Department,earthquake,North America
+13616,2469,Guatemala,Guatemala,1,Guatemala,Guatemala city,earthquake,North America
+13617,2469,Guatemala,Santa Rosa,1,Santa Rosa,Cuilapa,earthquake,North America
+13638,2471,Guatemala,Chimaltenango,1,Chimaltenango,Chimaltenango,earthquake,North America
+13639,2471,Guatemala,Guatemala,1,Guatemala,Guatemala,earthquake,North America
+13640,2471,Guatemala,Huehuetenango,1,Huehuetenango,Huehuetenango,earthquake,North America
+13641,2471,Guatemala,Quezaltenango,1,Quezaltenango,Quetzaltenango,earthquake,North America
+13642,2471,Guatemala,Quiche,1,Quiche,Quiche,earthquake,North America
+13643,2471,Guatemala,Retalhuleu,1,Retalhuleu,Retalhuleu,earthquake,North America
+13644,2471,Guatemala,Sacatepequez,1,Sacatepequez,Sacatepequez,earthquake,North America
+13645,2471,Guatemala,San Marcos,1,San Marcos,San Marcos,earthquake,North America
+13646,2471,Guatemala,Solola,1,Solola,Solola,earthquake,North America
+13647,2471,Guatemala,Suchitepequez,1,Suchitepequez,Suchitepequez,earthquake,North America
+13648,2471,Guatemala,Totonicapan,1,Totonicapan,Totonicapan,earthquake,North America
+13649,2472,Guatemala,Ayutla,2,San Marcos,Ayutla,earthquake,North America
+13650,2474,Guatemala,Huehuetenango,1,Huehuetenango,Huehuetenango,earthquake,North America
+13651,2474,Guatemala,Quezaltenango,1,Quezaltenango,Quetzaltenango,earthquake,North America
+13652,2474,Guatemala,Retalhuleu,1,Retalhuleu,Retalhuleu,earthquake,North America
+13653,2474,Guatemala,San Marcos,1,San Marcos,San Marcos,earthquake,North America
+13654,2474,Guatemala,Solola,1,Solola,Solola,earthquake,North America
+13655,2474,Guatemala,Suchitepequez,1,Suchitepequez,Suchitepequez,earthquake,North America
+13656,2474,Guatemala,Totonicapan,1,Totonicapan,Totonicapan,earthquake,North America
+13657,2476,Guinea,Gaoual,2,Boke,Gaoual-Koumbia,earthquake,Africa
+13799,2552,Haiti,Grand'Anse,1,Grand'Anse,Jeremie,earthquake,North America
+13800,2552,Haiti,Jacmel,2,Sud-Est,Jacmel,earthquake,North America
+13801,2552,Haiti,L'Artibonite,1,L'Artibonite,Gonaeves,earthquake,North America
+13802,2552,Haiti,Les Cayes,2,Sud,Les Cayes,earthquake,North America
+13833,2575,Honduras,Comayagua,1,Comayagua,Comayagua area,earthquake,North America
+13882,2601,Honduras,Las Vegas,2,Santa Barbara,Las Vegas,earthquake,North America
+13883,2601,Honduras,Yoro,1,Yoro,El Progresso,earthquake,North America
+13905,2606,Honduras,El Progreso,2,Yoro,El Progreso,earthquake,North America
+13906,2606,Honduras,Intibuca,1,Intibuca,Jesus de Otoro,earthquake,North America
+13907,2606,Honduras,Trinidad,2,Copan,Trinidad,earthquake,North America
+13957,2630,Hungary,Heves,1,Heves,Heves region,earthquake,Europe
+13967,2635,Iceland,Sudurland,1,Sudurland,Sudurland,earthquake,Europe
+13968,2636,Iceland,Sudurland,1,Sudurland,Sudurland,earthquake,Europe
+13969,2636,Iceland,Vestfirdir,1,Vestfirdir,Vestfirdir,earthquake,Europe
+13983,2664,India,Himachal Pradesh,1,Himachal Pradesh,Himachal Pradesh,earthquake,Asia
+13992,2683,India,Jammu,2,Jammu And Kashmir,Jammu,earthquake,Asia
+13993,2685,India,Gangtok,3,Sikkim,Gangtok Region,earthquake,Asia
+14004,2703,India,Cachar,2,Assam,Cachar district,earthquake,Asia
+14009,2708,India,Kangra,2,Himachal Pradesh,Dharmsala,earthquake,Asia
+14035,2740,India,Uttarkashi,2,Uttarakhand,Uttarkashi,earthquake,Asia
+14049,2752,India,Chamba,2,Himachal Pradesh,Holi,earthquake,Asia
+14050,2754,India,Latur,2,Maharashtra,Latur area,earthquake,Asia
+14078,2774,India,Jabalpur,2,Madhya Pradesh,Jabalpur,earthquake,Asia
+14163,2854,India,Dhar,2,Madhya Pradesh,Bagh,earthquake,Asia
+14242,2933,India,Assam,1,Assam,Assam,earthquake,Asia
+14243,2933,India,Bihar,1,Bihar,Bihar,earthquake,Asia
+14244,2933,India,Meghalaya,1,Meghalaya,Meghalaya,earthquake,Asia
+14245,2933,India,Sikkim,1,Sikkim,Sikkim,earthquake,Asia
+14280,2968,India,Bihar,1,Bihar,Bihar,earthquake,Asia
+14281,2968,India,Sikkim,1,Sikkim,Siikim,earthquake,Asia
+14282,2969,India,Bihar,1,Bihar,Bihar state,earthquake,Asia
+14286,2974,Indonesia,Malang,2,Jawa Timur,Malang,earthquake,Asia
+14290,2977,Indonesia,Donggala,2,Sulawesi Tengah,Donggala,earthquake,Asia
+14291,2978,Indonesia,Majene,2,Sulawesi Barat,Majene,earthquake,Asia
+14292,2980,Indonesia,Bali,1,Bali,Bali,earthquake,Asia
+14297,2984,Indonesia,Nusa Tenggara Timur,1,Nusa Tenggara Timur,Sumba,earthquake,Asia
+14299,2988,Indonesia,Nusa Tenggara Timur,1,Nusa Tenggara Timur,Sumabxa Island,earthquake,Asia
+14300,2992,Indonesia,Bengkulu,1,Bengkulu,Bengkulu area,earthquake,Asia
+14301,2992,Indonesia,Sumatera Selatan,1,Sumatera Selatan,South Sumatra,earthquake,Asia
+14302,2993,Indonesia,Bali,1,Bali,Bali,earthquake,Asia
+14303,2996,Indonesia,Ternate,2,Maluku Utara,Ternate,earthquake,Asia
+14307,2998,Indonesia,Bojonegoro,2,Jawa Timur,Solo Valley,earthquake,Asia
+14310,3001,Indonesia,Sukabumi,2,Jawa Barat,Sukabumi,earthquake,Asia
+14313,3005,Indonesia,Banda Aceh,2,Aceh,Banda Aceh,earthquake,Asia
+14314,3006,Indonesia,Mamuju,2,Sulawesi Barat,Mamuju,earthquake,Asia
+14322,3021,Indonesia,Alor,2,Nusa Tenggara Timur,South Pantar Island,earthquake,Asia
+14331,3029,Indonesia,Alor,2,Nusa Tenggara Timur,Alor,earthquake,Asia
+14332,3030,Indonesia,Jayawijaya,2,Papua,Jayawijaya,earthquake,Asia
+14338,3037,Indonesia,Gorontalo,1,Gorontalo,Gorontalo area,earthquake,Asia
+14339,3038,Indonesia,Alor,2,Nusa Tenggara Timur,Kalabahi,earthquake,Asia
+14340,3040,Indonesia,Brebes,2,Jawa Tengah,Brebes area,earthquake,Asia
+14341,3046,Indonesia,Bekasi,2,Jawa Barat,Sumberjaya,earthquake,Asia
+14342,3046,Indonesia,Sumatera Selatan,1,Sumatera Selatan,South Sumatra,earthquake,Asia
+14344,3049,Indonesia,Banyuwangi,2,Jawa Timur,Sarongan,earthquake,Asia
+14345,3053,Indonesia,Denpasar,2,Bali,Denpasar,earthquake,Asia
+14352,3061,Indonesia,Solok Selatan,2,Sumatera Barat,Gunungkerinci,earthquake,Asia
+14359,3069,Indonesia,Parepare,2,Sulawesi Selatan,Parepare,earthquake,Asia
+14360,3071,Indonesia,Malang,2,Jawa Timur,Malang area,earthquake,Asia
+14367,3074,Indonesia,Kota Bogor,2,Jawa Barat,Karyasari,earthquake,Asia
+14368,3074,Indonesia,Jakarta Raya,1,Jakarta Raya,Jakarta,earthquake,Asia
+14369,3074,Indonesia,Pandeglang,2,Banten,Pandelang District,earthquake,Asia
+14371,3078,Indonesia,Lahat,2,Sumatera Selatan,Lahat,earthquake,Asia
+14378,3084,Indonesia,Bengkulu,1,Bengkulu,Bengkulu,earthquake,Asia
+14388,3101,Indonesia,Dompu,2,Nusa Tenggara Barat,Dompu area,earthquake,Asia
+14398,3111,Indonesia,Nabire,2,Papua,Nabire,earthquake,Asia
+14401,3115,Indonesia,Alor,2,Nusa Tenggara Timur,Alor district,earthquake,Asia
+14402,3116,Indonesia,Nabire,2,Papua,Nabire,earthquake,Asia
+14403,3118,Indonesia,Gorontalo,1,Gorontalo,Clbes,earthquake,Asia
+14404,3118,Indonesia,Palu,2,Sulawesi Tengah,Palu area,earthquake,Asia
+14405,3118,Indonesia,Sulawesi Barat,1,Sulawesi Barat,Clbes,earthquake,Asia
+14406,3118,Indonesia,Sulawesi Utara,1,Sulawesi Utara,Clbes,earthquake,Asia
+14407,3119,Indonesia,Nias,2,Sumatera Utara,Nias,earthquake,Asia
+14415,3125,Indonesia,Buru,2,Maluku,Buru district,earthquake,Asia
+14420,3127,Indonesia,Banten,1,Banten,Banten,earthquake,Asia
+14421,3127,Indonesia,Jakarta Raya,1,Jakarta Raya,Java,earthquake,Asia
+14424,3134,Indonesia,Mandailing Natal,2,Sumatera Utara,Muara Sipongi,earthquake,Asia
+14427,3143,Indonesia,Banten,1,Banten,Banten,earthquake,Asia
+14428,3143,Indonesia,Jakarta Raya,1,Jakarta Raya,Java Island,earthquake,Asia
+14429,3143,Indonesia,Jawa Tengah,1,Jawa Tengah,Jawa Tengah,earthquake,Asia
+14430,3143,Indonesia,Situbondo,2,Jawa Timur,Situbondo,earthquake,Asia
+14431,3144,Indonesia,Bengkulu,1,Bengkulu,Bengkulu,earthquake,Asia
+14432,3144,Indonesia,Padang,2,Sumatera Barat,Padang,earthquake,Asia
+14446,3157,Indonesia,Lahat,2,Sumatera Selatan,Lahat,earthquake,Asia
+14452,3159,Indonesia,Buol,2,Sulawesi Tengah,Buol district,earthquake,Asia
+14453,3159,Indonesia,Gorontalo,1,Gorontalo,Gorontalo,earthquake,Asia
+14457,3163,Indonesia,Kepulauan Sangihe,2,Sulawesi Utara,Kepulauan Talaud,earthquake,Asia
+14459,3165,Indonesia,Cilacap,2,Jawa Tengah,Cilacap,earthquake,Asia
+14460,3165,Indonesia,Jakarta Raya,1,Jakarta Raya,Jakarta,earthquake,Asia
+14462,3167,Indonesia,Merangin,2,Jambi,Merangin,earthquake,Asia
+14463,3169,Indonesia,Bima,2,Nusa Tenggara Barat,Kota Bima,earthquake,Asia
+14467,3178,Indonesia,Kepulauan Mentawai,2,Sumatera Barat,Kepulauan Mentawai,earthquake,Asia
+14471,3186,Indonesia,Aceh Singkil,2,Aceh,Singkil,earthquake,Asia
+14478,3196,Indonesia,Mamuju,2,Sulawesi Barat,Mamuju regency,earthquake,Asia
+14505,3221,Iran,Lar,2,Fars,Lar,earthquake,Asia
+14506,3223,Iran,Maku,2,West Azarbaijan,Maku,earthquake,Asia
+14507,3224,Iran,Razavi Khorasan,1,Razavi Khorasan,Khorasan province,earthquake,Asia
+14508,3226,Iran,Razavi Khorasan,1,Razavi Khorasan,Khurasan province,earthquake,Asia
+14511,3230,Iran,Fars,1,Fars,Qir,earthquake,Asia
+14513,3232,Iran,South Khorasan,1,South Khorasan,South Khorasan province,earthquake,Asia
+14514,3234,Iran,Chahar Mahall And Bakhtiari,1,Chahar Mahall And Bakhtiari,Shahr Kord,earthquake,Asia
+14515,3235,Iran,Chaldoran,2,West Azarbaijan,Chaldoran,earthquake,Asia
+14516,3237,Iran,Zarand,2,Kerman,Bab-Tangal,earthquake,Asia
+14517,3238,Iran,Razavi Khorasan,1,Razavi Khorasan,Khorasan province,earthquake,Asia
+14518,3238,Iran,Tabas,2,Yazd,Tabas,earthquake,Asia
+14519,3239,Iran,Izeh County,2,Khuzestan,Izeh,earthquake,Asia
+14520,3240,Iran,Razavi Khorasan,1,Razavi Khorasan,Meshed,earthquake,Asia
+14521,3241,Iran,Razavi Khorasan,1,Razavi Khorasan,Khorasan province,earthquake,Asia
+14522,3242,Iran,Razavi Khorasan,1,Razavi Khorasan,Khorasan province,earthquake,Asia
+14523,3243,Iran,Markazi,1,Markazi,Kishan,earthquake,Asia
+14524,3244,Iran,Qom,1,Qom,Qom-Saveh,earthquake,Asia
+14525,3245,Iran,Qom,1,Qom,Qom,earthquake,Asia
+14527,3247,Iran,Kerman,1,Kerman,Kerman province,earthquake,Asia
+14528,3248,Iran,Kerman,1,Kerman,Golbaf,earthquake,Asia
+14529,3250,Iran,Mazandaran,1,Mazandaran,Damavand-Amol,earthquake,Asia
+14530,3251,Iran,Zanjan,1,Zanjan,Zanjan,earthquake,Asia
+14531,3252,Iran,Fars,1,Fars,Firuzabad-Johrom,earthquake,Asia
+14532,3252,Iran,Kerman,1,Kerman,Fath-Abad,earthquake,Asia
+14533,3254,Iran,Chahar Mahall And Bakhtiari,1,Chahar Mahall And Bakhtiari,Mamasani,earthquake,Asia
+14536,3256,Iran,Chahar Mahall And Bakhtiari,1,Chahar Mahall And Bakhtiari,Mamasani,earthquake,Asia
+14537,3257,Iran,Sepidan,2,Fars,Doshman Ziari,earthquake,Asia
+14538,3259,Iran,Tehran,1,Tehran,Teheran,earthquake,Asia
+14542,3263,Iran,Birjand,2,South Khorasan,Birjand,earthquake,Asia
+14543,3264,Iran,Kohgiluyeh And Buyer Ahmad,1,Kohgiluyeh And Buyer Ahmad,Deh Dasht,earthquake,Asia
+14544,3265,Iran,Chahar Mahall And Bakhtiari,1,Chahar Mahall And Bakhtiari,Mamasani,earthquake,Asia
+14546,3268,Iran,Fars,1,Fars,Fars,earthquake,Asia
+14547,3268,Iran,Kohgiluyeh And Buyer Ahmad,1,Kohgiluyeh And Buyer Ahmad,Yasuj,earthquake,Asia
+14548,3269,Iran,Kohgiluyeh And Buyer Ahmad,1,Kohgiluyeh And Buyer Ahmad,Deh Borzog-e Sisakht,earthquake,Asia
+14549,3270,Iran,Khalkhal,2,Ardebil,Khalkhal,earthquake,Asia
+14550,3270,Iran,Qazvin,1,Qazvin,Ghazvin,earthquake,Asia
+14551,3270,Iran,Zanjan,1,Zanjan,Zanjan,earthquake,Asia
+14554,3272,Iran,Darab,2,Fars,Darab,earthquake,Asia
+14565,3276,Iran,Behbahan,2,Khuzestan,Behbahan area,earthquake,Asia
+14568,3279,Iran,Chahar Mahall And Bakhtiari,1,Chahar Mahall And Bakhtiari,Lordegan-Aradal,earthquake,Asia
+14576,3283,Iran,Nehbandan,2,South Khorasan,Nehbandan area,earthquake,Asia
+14589,3287,Iran,Kohgiluyeh And Buyer Ahmad,1,Kohgiluyeh And Buyer Ahmad,Gachsaran-Dogonbadan,earthquake,Asia
+14591,3289,Iran,Qazvin,1,Qazvin,Sefid Abeh,earthquake,Asia
+14592,3289,Iran,Sistan And Baluchestan,1,Sistan And Baluchestan,Sistan,earthquake,Asia
+14593,3290,Iran,Fars,1,Fars,Fars Province,earthquake,Asia
+14594,3291,Iran,Shiraz,2,Fars,Shiraz,earthquake,Asia
+14618,3300,Iran,Ardebil,1,Ardebil,Ardabil region,earthquake,Asia
+14624,3305,Iran,Kerman,1,Kerman,Kerman,earthquake,Asia
+14625,3305,Iran,Tehran,1,Tehran,Golbaft,earthquake,Asia
+14635,3307,Iran,Birjand,2,South Khorasan,Birjand,earthquake,Asia
+14636,3307,Iran,Razavi Khorasan,1,Razavi Khorasan,Gonobad,earthquake,Asia
+14643,3310,Iran,Ilam,1,Ilam,Darreh Shahr,earthquake,Asia
+14644,3311,Iran,Fars,1,Fars,Fars Province,earthquake,Asia
+14645,3311,Iran,Tabriz,2,East Azarbaijan,Tabriz,earthquake,Asia
+14646,3313,Iran,Fars,1,Fars,Fars Province,earthquake,Asia
+14655,3317,Iran,Golestan,1,Golestan,Ali-Abad,earthquake,Asia
+14656,3317,Iran,Mazandaran,1,Mazandaran,Mazandaran,earthquake,Asia
+14658,3319,Iran,Bardeskan,2,Razavi Khorasan,Bardeskan,earthquake,Asia
+14659,3320,Iran,Hajiabad,2,Hormozgan,Hajiabad,earthquake,Asia
+14660,3320,Iran,Kashmar/Khalilabad,2,Razavi Khorasan,Kashmar,earthquake,Asia
+14661,3320,Iran,Qazvin,1,Qazvin,Mohammadieh,earthquake,Asia
+14675,3328,Iran,Birjand,2,South Khorasan,Birjand area,earthquake,Asia
+14681,3332,Iran,Mazandaran,1,Mazandaran,Shahneh,earthquake,Asia
+14682,3332,Iran,Sonqor,2,Kermanshah,Sonqor,earthquake,Asia
+14683,3332,Iran,Yazd,1,Yazd,Behabad city,earthquake,Asia
+14684,3333,Iran,Abhar,2,Zanjan,Abhar,earthquake,Asia
+14685,3333,Iran,Qazvin,1,Qazvin,Qazvin,earthquake,Asia
+14691,3336,Iran,Kermanshah,1,Kermanshah,Kermanchah province,earthquake,Asia
+14692,3337,Iran,Kazerun,2,Fars,Kazerun district,earthquake,Asia
+14694,3339,Iran,Razavi Khorasan,1,Razavi Khorasan,Torbat-e Jam,earthquake,Asia
+14695,3340,Iran,Ilam,1,Ilam,Darreh Shur,earthquake,Asia
+14696,3340,Iran,Razavi Khorasan,1,Razavi Khorasan,Deh No,earthquake,Asia
+14700,3345,Iran,Alborz,1,Alborz,Taleghan region,earthquake,Asia
+14701,3345,Iran,Fars,1,Fars,Firoozabad,earthquake,Asia
+14702,3345,Iran,Nur,2,Mazandaran,Nur,earthquake,Asia
+14703,3345,Iran,Qasr E Shirin,2,Kermanshah,Qasr-e-shirin,earthquake,Asia
+14704,3345,Iran,Qazvin,1,Qazvin,Alamout,earthquake,Asia
+14705,3345,Iran,Tehran,1,Tehran,Savojbolagh-Teheran,earthquake,Asia
+14708,3347,Iran,Gorgan,2,Golestan,Gorgan county,earthquake,Asia
+14711,3349,Iran,Esfahan,1,Esfahan,Baharestan,earthquake,Asia
+14712,3349,Iran,Kermanshah,1,Kermanshah,Eslam Abad,earthquake,Asia
+14713,3349,Iran,Markazi,1,Markazi,Fathabad,earthquake,Asia
+14714,3349,Iran,Yazd,1,Yazd,Behabad,earthquake,Asia
+14715,3349,Iran,Zarand,2,Kerman,Zarand region,earthquake,Asia
+14720,3355,Iran,Lorestan,1,Lorestan,Ghiahdan,earthquake,Asia
+14721,3356,Iran,Baft,2,Kerman,Baft,earthquake,Asia
+14722,3356,Iran,Sistan And Baluchestan,1,Sistan And Baluchestan,Kahnug,earthquake,Asia
+14723,3358,Iran,Zarand,2,Kerman,Zarand,earthquake,Asia
+14728,3362,Iran,Lorestan,1,Lorestan,Borugerd,earthquake,Asia
+14730,3367,Iran,Andimeshk,2,Khuzestan,Andimeshk,earthquake,Asia
+14731,3368,Iran,Fars,1,Fars,Lamerd,earthquake,Asia
+14732,3369,Iran,Razavi Khorasan,1,Razavi Khorasan,Torbat-e Heydariyeh,earthquake,Asia
+14733,3370,Iran,Shahrud,2,Semnan,Shahrud,earthquake,Asia
+14734,3371,Iran,Hamadan,1,Hamadan,Razan,earthquake,Asia
+14735,3373,Iran,Razavi Khorasan,1,Razavi Khorasan,Nishabur,earthquake,Asia
+14736,3377,Iran,North Khorasan,1,North Khorasan,Baghan,earthquake,Asia
+14737,3377,Iran,Shabestar,2,East Azarbaijan,Tasouj,earthquake,Asia
+14738,3377,Iran,Shiraz,2,Fars,Shiraz,earthquake,Asia
+14739,3378,Iran,Sistan And Baluchestan,1,Sistan And Baluchestan,Sistan-Balochistan province,earthquake,Asia
+14740,3380,Iran,Bastak,2,Hormozgan,Bastak,earthquake,Asia
+14747,3382,Iran,Abdanan,2,Ilam,Abdanan,earthquake,Asia
+14758,3385,Iraq,Arbil,1,Arbil,Arbil Region,earthquake,Asia
+14807,3424,Italy,Toscana,1,Toscana,Toscana,earthquake,Europe
+14808,3425,Italy,Ancona,2,Marche,Ancona,earthquake,Europe
+14809,3428,Italy,Friuli-Venezia Giulia,1,Friuli-Venezia Giulia,Friuli,earthquake,Europe
+14810,3429,Italy,Friuli-Venezia Giulia,1,Friuli-Venezia Giulia,Friuli,earthquake,Europe
+14812,3433,Italy,Potenza,2,Basilicata,Potenza,earthquake,Europe
+14813,3434,Italy,Abruzzo,1,Abruzzo,South,earthquake,Europe
+14814,3434,Italy,Apulia,1,Apulia,South,earthquake,Europe
+14815,3434,Italy,Basilicata,1,Basilicata,Basilicata,earthquake,Europe
+14816,3434,Italy,Calabria,1,Calabria,South,earthquake,Europe
+14817,3434,Italy,Campania,1,Campania,Campania,earthquake,Europe
+14818,3434,Italy,Molise,1,Molise,Molise,earthquake,Europe
+14819,3436,Italy,Avellino,2,Campania,Avellino,earthquake,Europe
+14820,3436,Italy,Potenza,2,Basilicata,Potenza,earthquake,Europe
+14821,3437,Italy,Perugia,2,Umbria,Perugia area,earthquake,Europe
+14822,3440,Italy,Abruzzo,1,Abruzzo,Abruzzo area,earthquake,Europe
+14823,3447,Italy,Potenza,2,Basilicata,Potenza area,earthquake,Europe
+14837,3456,Italy,Marche,1,Marche,Marche,earthquake,Europe
+14838,3456,Italy,Umbria,1,Umbria,Umbria,earthquake,Europe
+14855,3467,Italy,Palermo,2,Sicily,Palermo,earthquake,Europe
+14863,3472,Italy,Alessandria,2,Piemonte,Alessandria,earthquake,Europe
+14888,3486,Italy,Emilia-Romagna,1,Emilia-Romagna,Emilia Romagna,earthquake,Europe
+15037,3523,Japan,Miyagi,1,Miyagi,Onagawa,earthquake,Asia
+15066,3525,Japan,Kagawa,1,Kagawa,Kagawa,earthquake,Asia
+15126,3537,Japan,Aomori,1,Aomori,Aomori Prefecture,earthquake,Asia
+15172,3543,Japan,Shizuoka,1,Shizuoka,Izu-Hanto,earthquake,Asia
+15174,3553,Japan,Sendai,2,Miyagi,Sendai,earthquake,Asia
+15175,3556,Japan,Aichi,1,Aichi,Aichi,earthquake,Asia
+15176,3556,Japan,Akita,1,Akita,Akita,earthquake,Asia
+15177,3556,Japan,Aomori,1,Aomori,Honshu,earthquake,Asia
+15178,3556,Japan,Chiba,1,Chiba,Chiba,earthquake,Asia
+15179,3556,Japan,Fukui,1,Fukui,Fukui,earthquake,Asia
+15180,3556,Japan,Gifu,1,Gifu,Honshu,earthquake,Asia
+15181,3556,Japan,Gunma,1,Gunma,Gunma,earthquake,Asia
+15182,3556,Japan,Hiroshima,1,Hiroshima,Honshu,earthquake,Asia
+15183,3556,Japan,Hyogo,1,Hyogo,Honshu,earthquake,Asia
+15184,3556,Japan,Ibaraki,1,Ibaraki,Honshu,earthquake,Asia
+15185,3556,Japan,Ishikawa,1,Ishikawa,Honshu,earthquake,Asia
+15186,3556,Japan,Iwate,1,Iwate,Honshu,earthquake,Asia
+15187,3556,Japan,Kanagawa,1,Kanagawa,Kanagawa,earthquake,Asia
+15188,3556,Japan,Kyoto,1,Kyoto,Honshu,earthquake,Asia
+15189,3556,Japan,Mie,1,Mie,Honshu,earthquake,Asia
+15190,3556,Japan,Miyagi,1,Miyagi,Honshu,earthquake,Asia
+15191,3556,Japan,Nagano,1,Nagano,Honshu,earthquake,Asia
+15192,3556,Japan,Nara,1,Nara,Nara,earthquake,Asia
+15193,3556,Japan,Osaka,1,Osaka,Osaka,earthquake,Asia
+15194,3556,Japan,Saitama,1,Saitama,Honshu,earthquake,Asia
+15195,3556,Japan,Shiga,1,Shiga,Shiga,earthquake,Asia
+15196,3556,Japan,Shizuoka,1,Shizuoka,Honshu,earthquake,Asia
+15197,3556,Japan,Tochigi,1,Tochigi,Tochigi,earthquake,Asia
+15198,3556,Japan,Tottori,1,Tottori,Honshu,earthquake,Asia
+15199,3556,Japan,Toyama,1,Toyama,Honshu,earthquake,Asia
+15200,3556,Japan,Yamagata,1,Yamagata,Yamagata,earthquake,Asia
+15201,3556,Japan,Yamaguchi,1,Yamaguchi,Yamaguchi,earthquake,Asia
+15202,3556,Japan,Yamanashi,1,Yamanashi,Honshu,earthquake,Asia
+15236,3569,Japan,Aichi,1,Aichi,Aichi,earthquake,Asia
+15237,3569,Japan,Akita,1,Akita,Akita,earthquake,Asia
+15238,3569,Japan,Aomori,1,Aomori,Honshu,earthquake,Asia
+15239,3569,Japan,Chiba,1,Chiba,Chiba,earthquake,Asia
+15240,3569,Japan,Fukui,1,Fukui,Fukui,earthquake,Asia
+15241,3569,Japan,Gifu,1,Gifu,Honshu,earthquake,Asia
+15242,3569,Japan,Gunma,1,Gunma,Gunma,earthquake,Asia
+15243,3569,Japan,Hiroshima,1,Hiroshima,Honshu,earthquake,Asia
+15244,3569,Japan,Hyogo,1,Hyogo,Honshu,earthquake,Asia
+15245,3569,Japan,Ibaraki,1,Ibaraki,Honshu,earthquake,Asia
+15246,3569,Japan,Ishikawa,1,Ishikawa,Ishkawa,earthquake,Asia
+15247,3569,Japan,Iwate,1,Iwate,Honshu,earthquake,Asia
+15248,3569,Japan,Kanagawa,1,Kanagawa,Kanagawa,earthquake,Asia
+15249,3569,Japan,Kyoto,1,Kyoto,Honshu,earthquake,Asia
+15250,3569,Japan,Mie,1,Mie,Honshu,earthquake,Asia
+15251,3569,Japan,Miyagi,1,Miyagi,Honshu,earthquake,Asia
+15252,3569,Japan,Nagano,1,Nagano,Kai-Chubu,earthquake,Asia
+15253,3569,Japan,Nara,1,Nara,Nara,earthquake,Asia
+15254,3569,Japan,Osaka,1,Osaka,Osaka,earthquake,Asia
+15255,3569,Japan,Saitama,1,Saitama,Honshu,earthquake,Asia
+15256,3569,Japan,Shiga,1,Shiga,Shiga,earthquake,Asia
+15257,3569,Japan,Shizuoka,1,Shizuoka,Kai-Chubu,earthquake,Asia
+15258,3569,Japan,Tochigi,1,Tochigi,Tochigi,earthquake,Asia
+15259,3569,Japan,Tottori,1,Tottori,Honshu,earthquake,Asia
+15260,3569,Japan,Toyama,1,Toyama,Kai-Chubu,earthquake,Asia
+15261,3569,Japan,Yamagata,1,Yamagata,Yamagata,earthquake,Asia
+15262,3569,Japan,Yamaguchi,1,Yamaguchi,Yamaguchi,earthquake,Asia
+15263,3569,Japan,Yamanashi,1,Yamanashi,Honshu,earthquake,Asia
+15264,3572,Japan,Kagawa,1,Kagawa,Kagawa,earthquake,Asia
+15265,3572,Japan,Tokushima,1,Tokushima,Shikoku Island,earthquake,Asia
+15266,3573,Japan,Nagano,1,Nagano,Nagano prefecture,earthquake,Asia
+15302,3579,Japan,Chiba,1,Chiba,Chiba prefecture,earthquake,Asia
+15359,3603,Japan,Aichi,1,Aichi,Aichi,earthquake,Asia
+15360,3603,Japan,Akita,1,Akita,Akita,earthquake,Asia
+15361,3603,Japan,Chiba,1,Chiba,Chiba,earthquake,Asia
+15362,3603,Japan,Fukui,1,Fukui,Fukui,earthquake,Asia
+15363,3603,Japan,Gifu,1,Gifu,Honshu,earthquake,Asia
+15364,3603,Japan,Gunma,1,Gunma,Gunma,earthquake,Asia
+15365,3603,Japan,Hachinohe,2,Aomori,Hachinohe,earthquake,Asia
+15366,3603,Japan,Hiroshima,1,Hiroshima,Honshu,earthquake,Asia
+15367,3603,Japan,Hyogo,1,Hyogo,Honshu,earthquake,Asia
+15368,3603,Japan,Ibaraki,1,Ibaraki,Honshu,earthquake,Asia
+15369,3603,Japan,Ishikawa,1,Ishikawa,Honshu,earthquake,Asia
+15370,3603,Japan,Iwate,1,Iwate,Honshu,earthquake,Asia
+15371,3603,Japan,Kanagawa,1,Kanagawa,Kanagawa,earthquake,Asia
+15372,3603,Japan,Kyoto,1,Kyoto,Honshu,earthquake,Asia
+15373,3603,Japan,Mie,1,Mie,Honshu,earthquake,Asia
+15374,3603,Japan,Miyagi,1,Miyagi,Honshu,earthquake,Asia
+15375,3603,Japan,Nagano,1,Nagano,Honshu,earthquake,Asia
+15376,3603,Japan,Nara,1,Nara,Nara,earthquake,Asia
+15377,3603,Japan,Osaka,1,Osaka,Osaka,earthquake,Asia
+15378,3603,Japan,Saitama,1,Saitama,Honshu,earthquake,Asia
+15379,3603,Japan,Shiga,1,Shiga,Shiga,earthquake,Asia
+15380,3603,Japan,Shizuoka,1,Shizuoka,Honshu,earthquake,Asia
+15381,3603,Japan,Tochigi,1,Tochigi,Tochigi,earthquake,Asia
+15382,3603,Japan,Tottori,1,Tottori,Honshu,earthquake,Asia
+15383,3603,Japan,Toyama,1,Toyama,Honshu,earthquake,Asia
+15384,3603,Japan,Yamagata,1,Yamagata,Yamagata,earthquake,Asia
+15385,3603,Japan,Yamaguchi,1,Yamaguchi,Yamaguchi,earthquake,Asia
+15386,3603,Japan,Yamanashi,1,Yamanashi,Honshu,earthquake,Asia
+15387,3604,Japan,Kobe,2,Hyogo,Kobe,earthquake,Asia
+15388,3604,Japan,Kyoto,1,Kyoto,Kyoto prefecture,earthquake,Asia
+15389,3604,Japan,Osaka,1,Osaka,Osaka,earthquake,Asia
+15478,3624,Japan,Tottori,1,Tottori,Tottori,earthquake,Asia
+15482,3626,Japan,Kure,2,Hiroshima,Kure,earthquake,Asia
+15488,3634,Japan,Akita,1,Akita,Akita,earthquake,Asia
+15489,3634,Japan,Aomori,1,Aomori,Aomori,earthquake,Asia
+15490,3634,Japan,Iwate,1,Iwate,Iwate,earthquake,Asia
+15491,3634,Japan,Miyagi,1,Miyagi,Miyagi,earthquake,Asia
+15492,3634,Japan,Yamagata,1,Yamagata,Yamagata,earthquake,Asia
+15498,3636,Japan,Tokushima,1,Tokushima,Narusetyoo,earthquake,Asia
+15556,3649,Japan,Ojiya,2,Niigata,Ojiya,earthquake,Asia
+15557,3649,Japan,Yamanashi,1,Yamanashi,Tarusawa,earthquake,Asia
+15559,3651,Japan,Fukuoka,1,Fukuoka,Hukuokasi Nisiku,earthquake,Asia
+15560,3651,Japan,Genkai,2,Saga,Genkai,earthquake,Asia
+15561,3652,Japan,Fukuoka,1,Fukuoka,Kyushu Island,earthquake,Asia
+15562,3652,Japan,Kumamoto,1,Kumamoto,Kyushu Island,earthquake,Asia
+15563,3652,Japan,Miyazaki,1,Miyazaki,Miyazaki,earthquake,Asia
+15564,3652,Japan,Oita,1,Oita,Oita,earthquake,Asia
+15565,3652,Japan,Saga,1,Saga,Saga,earthquake,Asia
+15589,3661,Japan,Toyama,1,Toyama,Toyama,earthquake,Asia
+15590,3661,Japan,Wajima,2,Ishikawa,Wajima,earthquake,Asia
+15591,3662,Japan,Mie,1,Mie,Mie-Nara-Siga,earthquake,Asia
+15592,3662,Japan,Nara,1,Nara,Nara,earthquake,Asia
+15593,3662,Japan,Shiga,1,Shiga,Shiga,earthquake,Asia
+15602,3665,Japan,Nagano,1,Nagano,Nagano,earthquake,Asia
+15603,3665,Japan,Toyama,1,Toyama,Toyama prefecture,earthquake,Asia
+15607,3668,Japan,Akita,1,Akita,Akita,earthquake,Asia
+15608,3669,Japan,Hachinohe,2,Aomori,Hachinohe,earthquake,Asia
+15620,3674,Japan,Akita,1,Akita,Akita,earthquake,Asia
+15621,3674,Japan,Aomori,1,Aomori,Aomori,earthquake,Asia
+15622,3674,Japan,Chiba,1,Chiba,Chiba,earthquake,Asia
+15623,3674,Japan,Gunma,1,Gunma,Gunma,earthquake,Asia
+15624,3674,Japan,Ibaraki,1,Ibaraki,Ibaraki,earthquake,Asia
+15625,3674,Japan,Iwate,1,Iwate,Iwate,earthquake,Asia
+15626,3674,Japan,Kanagawa,1,Kanagawa,Kanagawa,earthquake,Asia
+15627,3674,Japan,Miyagi,1,Miyagi,Miyagi,earthquake,Asia
+15628,3674,Japan,Nagano,1,Nagano,Nagano,earthquake,Asia
+15629,3674,Japan,Saitama,1,Saitama,Saitama,earthquake,Asia
+15630,3674,Japan,Tochigi,1,Tochigi,Tochigi,earthquake,Asia
+15631,3674,Japan,Yamagata,1,Yamagata,Yamagata,earthquake,Asia
+15632,3675,Japan,Miyagi,1,Miyagi,Miyagi prefecture,earthquake,Asia
+15633,3675,Japan,Yamagata,1,Yamagata,Yamagata prefecture,earthquake,Asia
+15677,3689,Japan,Hyogo,1,Hyogo,Hyogo prefecture,earthquake,Asia
+15760,3703,Japan,Hakuba,2,Nagano,Hakuba,earthquake,Asia
+15773,3719,Kazakhstan,Zhambyl,1,Zhambyl,Zhambyl province,earthquake,Asia
+15783,3728,Kenya,Kapenguria,2,West Pokot,Kapenguria,earthquake,Africa
+15802,3737,Kenya,Mombasa,1,Mombasa,Mombassa,earthquake,Africa
+16116,3876,Kyrgyzstan,Osh,1,Osh,Osh,earthquake,Asia
+16117,3876,Kyrgyzstan,Suzak,2,Jalal-Abad,Djalalabad,earthquake,Asia
+16118,3877,Kyrgyzstan,Naryn,1,Naryn,Naryn,earthquake,Asia
+16119,3877,Kyrgyzstan,Suzak,2,Jalal-Abad,Dshalal-Abad,earthquake,Asia
+16120,3877,Kyrgyzstan,Talas,1,Talas,Talas,earthquake,Asia
+16125,3885,Kyrgyzstan,Batken,1,Batken,Batken,earthquake,Asia
+16201,3922,Libya,Al Marj,1,Al Marj,Marj,earthquake,Africa
+16274,4003,Malawi,Salima,1,Salima,Salima district,earthquake,Africa
+16362,4022,Malawi,Karonga,1,Karonga,Karonga district,earthquake,Africa
+16363,4023,Malawi,Karonga,1,Karonga,Karonga district,earthquake,Africa
+16413,4055,Malaysia,Pulau Pinang,1,Pulau Pinang,Penang Island,earthquake,Asia
+16539,4129,Mexico,Guerrero,1,Guerrero,Guerrero,earthquake,North America
+16540,4129,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16544,4134,Mexico,Chiapas,1,Chiapas,Chiapas state,earthquake,North America
+16546,4139,Mexico,Colima,1,Colima,Colima,earthquake,North America
+16547,4139,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16549,4141,Mexico,Puebla,1,Puebla,Puebla,earthquake,North America
+16551,4147,Mexico,Oaxaca,1,Oaxaca,Oaxaca,earthquake,North America
+16552,4148,Mexico,Guerrero,1,Guerrero,Guerrero,earthquake,North America
+16553,4148,Mexico,Jalisco,1,Jalisco,Gudalajara,earthquake,North America
+16554,4148,Mexico,Monterrey,2,Nuevo Leon,Monterrey,earthquake,North America
+16555,4148,Mexico,Puebla,1,Puebla,Puebla,earthquake,North America
+16557,4151,Mexico,Oaxaca,1,Oaxaca,Oaxaca state,earthquake,North America
+16558,4153,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16559,4154,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16560,4158,Mexico,Jalisco,1,Jalisco,Jalisco,earthquake,North America
+16561,4158,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16562,4161,Mexico,Mexicali,2,Baja California,Mexicali,earthquake,North America
+16587,4180,Mexico,Guerrero,1,Guerrero,Guerrero state,earthquake,North America
+16590,4183,Mexico,Oaxaca,1,Oaxaca,Oaxaca,earthquake,North America
+16595,4185,Mexico,Colima,1,Colima,Colima,earthquake,North America
+16596,4185,Mexico,Guerrero,1,Guerrero,Guerrero,earthquake,North America
+16597,4185,Mexico,Jalisco,1,Jalisco,Jalisco,earthquake,North America
+16598,4185,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16603,4187,Mexico,Jalisco,1,Jalisco,Nuevo Mexico,earthquake,North America
+16604,4187,Mexico,Villaflores,2,Chiapas,Villaflores,earthquake,North America
+16611,4193,Mexico,Arteaga,2,Michoacan,Arteaga area,earthquake,North America
+16612,4194,Mexico,Arteaga,2,Michoacan,Arteaga,earthquake,North America
+16628,4206,Mexico,Oaxaca,1,Oaxaca,Oaxaca State,earthquake,North America
+16629,4206,Mexico,Puebla,1,Puebla,West Puebla,earthquake,North America
+16630,4207,Mexico,Guerrero,1,Guerrero,Guerrero,earthquake,North America
+16645,4211,Mexico,Oaxaca,1,Oaxaca,North Puerto Angel,earthquake,North America
+16651,4215,Mexico,Lazaro Cardenas,2,Michoacan,Lazaro Cardenas,earthquake,North America
+16678,4229,Mexico,Chihuahua,1,Chihuahua,Cuahutemoc,earthquake,North America
+16679,4229,Mexico,Veracruz,1,Veracruz,Minatitlan,earthquake,North America
+16755,4264,Mexico,Mexicali,2,Baja California,Mexicali,earthquake,North America
+16792,4278,Mexico,Guerrero,1,Guerrero,Guerrero state,earthquake,North America
+16793,4279,Mexico,Guerrero,1,Guerrero,Guerrero,earthquake,North America
+16794,4279,Mexico,Mexico,1,Mexico,Mexico,earthquake,North America
+16795,4279,Mexico,Oaxaca,1,Oaxaca,Oaxaca,earthquake,North America
+16813,4287,Mexico,Distrito Federal,1,Distrito Federal,Distrito Federal,earthquake,North America
+16814,4287,Mexico,Guerrero,1,Guerrero,Guerrero,earthquake,North America
+16815,4287,Mexico,Michoacan,1,Michoacan,Michoacan,earthquake,North America
+16816,4287,Mexico,Morelos,1,Morelos,Morelos,earthquake,North America
+16819,4289,Mexico,Chiapas,1,Chiapas,Puerto Madero,earthquake,North America
+16918,4320,Morocco,Agadir-Ida Ou Tanane,2,Souss-Massa-Draa,Agadir,earthquake,Africa
+16937,4335,Morocco,Al Hoceima,2,Taza-Al Hoceima-Taounate,Imzouren,earthquake,Africa
+16938,4335,Morocco,Errachidia,2,Tadla-Azilal,Ait Youssef Ouali,earthquake,Africa
+16939,4335,Morocco,Kenitra,2,Gharb-Chrarda-Beni Hssen,Beni Abdallah,earthquake,Africa
+16940,4335,Morocco,Nador,2,Oriental,Imrabten,earthquake,Africa
+17008,4401,Myanmar,Thabeikkyin,3,Mandalay,Thabeikkyin area,earthquake,Asia
+17010,4404,Myanmar,Shan,1,Shan,Shan state,earthquake,Asia
+17031,4421,Myanmar,Shwebo,2,Sagaing,Shwebo,earthquake,Asia
+17071,4448,Nepal,Bhaktapur,3,Central,Bhaktapur,earthquake,Asia
+17082,4470,Nepal,Lamjung,3,West,Lamjung,earthquake,Asia
+17083,4470,Nepal,Syangja,3,Mid-Western,Syangja,earthquake,Asia
+17090,4478,Nepal,Gorkha,3,West,Gorkha,earthquake,Asia
+17091,4490,Netherlands,Roermond,2,Limburg,Roermond,earthquake,Europe
+17097,4507,New Zealand,West Coast,1,West Coast,Inangahua,earthquake,Oceania
+17098,4508,New Zealand,Kermadec Islands,2,Northern Islands,Kermadec Islands,earthquake,Oceania
+17108,4522,New Zealand,Bay Of Plenty,1,Bay Of Plenty,Bay of Plenty,earthquake,Oceania
+17132,4552,New Zealand,Nelson,1,Nelson,Nelson,earthquake,Oceania
+17133,4552,New Zealand,West Coast,1,West Coast,South Island,earthquake,Oceania
+17134,4554,New Zealand,Porirua,2,Wellington,Porirua,earthquake,Oceania
+17139,4557,Nicaragua,Managua,1,Managua,Managua,earthquake,North America
+17141,4560,Nicaragua,Managua,1,Managua,Managua,earthquake,North America
+17142,4563,Nicaragua,Managua,1,Managua,Managua,earthquake,North America
+17143,4563,Nicaragua,Rivas,1,Rivas,Rivas,earthquake,North America
+17144,4565,Nicaragua,Carazo,1,Carazo,Huehuete,earthquake,North America
+17145,4565,Nicaragua,Corinto,2,Chinandega,Corinto,earthquake,North America
+17146,4565,Nicaragua,Leon,1,Leon,Poneloya,earthquake,North America
+17147,4565,Nicaragua,Managua,1,Managua,Pochomil,earthquake,North America
+17148,4565,Nicaragua,Matagalpa,1,Matagalpa,Matagalpa,earthquake,North America
+17149,4565,Nicaragua,Rivas,1,Rivas,San Juan Del Sur,earthquake,North America
+17154,4570,Nicaragua,Ticuantepe,2,Managua,Ticuantepe,earthquake,North America
+17161,4573,Nicaragua,Masaya,1,Masaya,Masaya,earthquake,North America
+17231,4597,Nicaragua,Managua,1,Managua,Managua,earthquake,North America
+17393,4671,Pakistan,Punjab,1,Punjab,Indus River Valley,earthquake,Asia
+17396,4677,Pakistan,Baluchistan,1,Baluchistan,Koshkak,earthquake,Asia
+17398,4680,Pakistan,F.A.T.A.,1,F.A.T.A.,F.A.T.A.,earthquake,Asia
+17399,4680,Pakistan,N.W.F.P.,1,N.W.F.P.,Chiltral-Landi Kotal,earthquake,Asia
+17400,4681,Pakistan,Chitral,3,N.W.F.P.,Chitral,earthquake,Asia
+17402,4683,Pakistan,Khuzdar,3,Baluchistan,Khuzdar area,earthquake,Asia
+17403,4686,Pakistan,Kalat,2,Baluchistan,Kalat Area,earthquake,Asia
+17404,4687,Pakistan,Baluchistan,1,Baluchistan,South Baluchistan Province,earthquake,Asia
+17405,4692,Pakistan,Quetta,2,Baluchistan,Quetta,earthquake,Asia
+17420,4703,Pakistan,Sibi,2,Baluchistan,Sibi district,earthquake,Asia
+17424,4708,Pakistan,Rawalpindi,2,Punjab,Rawalpindi,earthquake,Asia
+17437,4718,Pakistan,Bajaur,3,F.A.T.A.,Bajaur Agency,earthquake,Asia
+17441,4723,Pakistan,Azad Kashmir,1,Azad Kashmir,Tata Pani,earthquake,Asia
+17473,4753,Pakistan,N.W.F.P.,1,N.W.F.P.,Road Mulazai,earthquake,Asia
+17480,4762,Pakistan,Chagai,3,Baluchistan,Dalbadin,earthquake,Asia
+17481,4762,Pakistan,Jakobabad,3,Sind,Jacobabad,earthquake,Asia
+17493,4770,Pakistan,Awaran,3,Baluchistan,Awaran,earthquake,Asia
+17517,4787,Panama,Bocas Del Toro,2,Bocas Del Toro,Bocas Del Toro,earthquake,North America
+17518,4787,Panama,Chiriqui,1,Chiriqui,Chiriqui,earthquake,North America
+17529,4798,Panama,Panama,1,Panama,Panama city,earthquake,North America
+17530,4799,Panama,Puerto Armuelles,3,Chiriqui,Puerto Armuelles,earthquake,North America
+17554,4821,Papua New Guinea,East Sepik,1,East Sepik,East Sepik province,earthquake,Oceania
+17555,4826,Papua New Guinea,Goroka,2,Eastern Highlands,Goroka,earthquake,Oceania
+17556,4828,Papua New Guinea,Sandaun,1,Sandaun,Sandaun Province,earthquake,Oceania
+17557,4830,Papua New Guinea,East New Britain,1,East New Britain,East New Britain,earthquake,Oceania
+17558,4833,Papua New Guinea,Wewak,2,East Sepik,Wewak,earthquake,Oceania
+17562,4835,Papua New Guinea,Lae,2,Morobe,Lae,earthquake,Oceania
+17625,4861,Peru,Arequipa,1,Arequipa,Arequipa,earthquake,South America
+17626,4864,Peru,Moyobamba,2,San Martin,Moyobamba,earthquake,South America
+17627,4865,Peru,Huancayo,2,Junin,Huancayo,earthquake,South America
+17628,4866,Peru,Chimbote,3,Ancash,Chimbote,earthquake,South America
+17629,4867,Peru,Piura,1,Piura,Piura,earthquake,South America
+17630,4867,Peru,Tumbes,1,Tumbes,Tumbes,earthquake,South America
+17631,4868,Peru,Lima,1,Lima,Lima area,earthquake,South America
+17635,4872,Peru,Arequipa,1,Arequipa,Arequipa,earthquake,South America
+17636,4873,Peru,Ayacucho,1,Ayacucho,Ayacucho,earthquake,South America
+17637,4875,Peru,Ayacucho,1,Ayacucho,Ayacucho area,earthquake,South America
+17638,4876,Peru,Ayacucho,1,Ayacucho,Ayacucho,earthquake,South America
+17639,4876,Peru,Huancavelica,1,Huancavelica,Huancavelica,earthquake,South America
+17642,4878,Peru,Huancayo,2,Junin,Huancayo,earthquake,South America
+17643,4878,Peru,Lunahuana,3,Lima,Lunahuana,earthquake,South America
+17644,4880,Peru,Chimbote,3,Ancash,Chimbote,earthquake,South America
+17645,4881,Peru,Chimbote,3,Ancash,Chimbote area,earthquake,South America
+17646,4882,Peru,Huarmey,2,Ancash,Huarmey area,earthquake,South America
+17647,4883,Peru,Chimbote,3,Ancash,Chimbote,earthquake,South America
+17648,4883,Peru,Coronel Portillo,2,Ucayali,Pucallpa,earthquake,South America
+17649,4883,Peru,Cusco,1,Cusco,Cuzco,earthquake,South America
+17654,4889,Peru,Amazonas,1,Amazonas,Amazonas,earthquake,South America
+17655,4889,Peru,Moyobamba,2,San Martin,Moyoyamba,earthquake,South America
+17658,4891,Peru,Lucanas,2,Ayacucho,Mayobamba,earthquake,South America
+17659,4891,Peru,Rioja,2,San Martin,Rioja,earthquake,South America
+17663,4895,Peru,Lima,1,Lima,Lima region,earthquake,South America
+17679,4898,Peru,Caraveli,2,Arequipa,Caraveli,earthquake,South America
+17680,4898,Peru,Huancavelica,1,Huancavelica,Huancavelica,earthquake,South America
+17681,4898,Peru,Lucanas,2,Ayacucho,Lucanas,earthquake,South America
+17697,4901,Peru,Arequipa,1,Arequipa,Arequipa Area,earthquake,South America
+17699,4903,Peru,Chuschi,3,Ayacucho,Chuschi area,earthquake,South America
+17707,4907,Peru,Arequipa,1,Arequipa,Arequipa,earthquake,South America
+17708,4907,Peru,Ayacucho,1,Ayacucho,Ayacucho,earthquake,South America
+17709,4907,Peru,Moquegua,1,Moquegua,Moquegua,earthquake,South America
+17710,4907,Peru,Tacna,1,Tacna,Tacna,earthquake,South America
+17711,4908,Peru,Antabamba,2,Apurimac,Antabamba,earthquake,South America
+17712,4909,Peru,Cayarani,3,Arequipa,Cayarani,earthquake,South America
+17747,4917,Peru,Punta De Bombon,3,Arequipa,Punta de Bombon,earthquake,South America
+17756,4920,Peru,Canete,2,Lima,San Vicente de Canete,earthquake,South America
+17779,4925,Peru,Canete,2,Lima,San Vicente de Canete,earthquake,South America
+17780,4925,Peru,Ica,1,Ica,Ica,earthquake,South America
+17781,4926,Peru,Canete,2,Lima,Canete,earthquake,South America
+17788,4928,Peru,Arequipa,1,Arequipa,Arequipa,earthquake,South America
+17789,4928,Peru,Ayacucho,1,Ayacucho,Ayacucho,earthquake,South America
+17790,4928,Peru,Ica,1,Ica,Ica,earthquake,South America
+17798,4932,Peru,Paruro,2,Cusco,Paruro-Cuzco,earthquake,South America
+17845,4947,Philippines,Metropolitan Manila,1,Metropolitan Manila,Manila,earthquake,Asia
+17854,4951,Philippines,Camarines Norte,1,Camarines Norte,Bicol Region,earthquake,Asia
+17855,4951,Philippines,Camarines Sur,1,Camarines Sur,Bicol Region,earthquake,Asia
+17856,4951,Philippines,Catanduanes,1,Catanduanes,Bicol Region,earthquake,Asia
+17857,4951,Philippines,Sorsogon,1,Sorsogon,Bicol Region,earthquake,Asia
+17871,4967,Philippines,Camarines Norte,1,Camarines Norte,Bicol Region,earthquake,Asia
+17872,4967,Philippines,Camarines Sur,1,Camarines Sur,Bicol Region,earthquake,Asia
+17873,4967,Philippines,Catanduanes,1,Catanduanes,Bicol Region,earthquake,Asia
+17874,4967,Philippines,Romblon,1,Romblon,Tablas Island,earthquake,Asia
+17875,4967,Philippines,Sorsogon,1,Sorsogon,Bicol Region,earthquake,Asia
+17940,5026,Philippines,Catanduanes,1,Catanduanes,Catanduanes,earthquake,Asia
+17950,5039,Philippines,Ilocos Norte,1,Ilocos Norte,Ilocos Norte,earthquake,Asia
+17966,5049,Philippines,Caraga,2,Davao Oriental,Mindanao,earthquake,Asia
+17967,5049,Philippines,Davao City,2,Davao Del Sur,Mindanao,earthquake,Asia
+18081,5078,Philippines,Bohol,1,Bohol,Bohol,earthquake,Asia
+18082,5078,Philippines,Cagayan De Oro,2,Misamis Oriental,Cagayan De Oro,earthquake,Asia
+18083,5078,Philippines,Camiguin,1,Camiguin,Camiguin,earthquake,Asia
+18084,5078,Philippines,North Cotabato,1,North Cotabato,Cotabato,earthquake,Asia
+18085,5079,Philippines,Culasi,2,Antique,Culasi,earthquake,Asia
+18086,5082,Philippines,Baguio City,2,Benguet,Baguio,earthquake,Asia
+18087,5082,Philippines,Cabanatuan,2,Nueva Ecija,Cabanatuan,earthquake,Asia
+18088,5082,Philippines,Dagupan,2,Pangasinan,Dagupan,earthquake,Asia
+18215,5111,Philippines,Cagayan De Oro,2,Misamis Oriental,Cagayan De Oro,earthquake,Asia
+18254,5123,Philippines,Camarines Norte,1,Camarines Norte,Bicol Region,earthquake,Asia
+18255,5123,Philippines,Camarines Sur,1,Camarines Sur,Bicol Region,earthquake,Asia
+18256,5123,Philippines,Catanduanes,1,Catanduanes,Bicol Region,earthquake,Asia
+18257,5123,Philippines,Sorsogon,1,Sorsogon,Bicol Region,earthquake,Asia
+18264,5125,Philippines,Biliran,1,Biliran,Samar Island,earthquake,Asia
+18265,5125,Philippines,Eastern Samar,1,Eastern Samar,Samar Island,earthquake,Asia
+18266,5125,Philippines,Southern Leyte,1,Southern Leyte,Samar Island,earthquake,Asia
+18421,5159,Philippines,Manila,2,Metropolitan Manila,Manila Region,earthquake,Asia
+18502,5178,Philippines,General Santos,2,South Cotabato,General Santos city,earthquake,Asia
+18503,5178,Philippines,Kiamba,2,Sarangani,Kiamba,earthquake,Asia
+18971,5275,Philippines,Metropolitan Manila,1,Metropolitan Manila,Pablacion,earthquake,Asia
+18972,5275,Philippines,Panay,2,Capiz,Panay,earthquake,Asia
+19251,5314,Philippines,Valencia City,2,Bukidnon,Valencia,earthquake,Asia
+19291,5321,Philippines,Tayasan,2,Negros Oriental,Tayasan,earthquake,Asia
+19370,5332,Philippines,Guiuan,2,Eastern Samar,Guiuan,earthquake,Asia
+19371,5333,Philippines,Maramag,2,Bukidnon,Maramag,earthquake,Asia
+19507,5351,Philippines,Bohol,1,Bohol,Catigbian,earthquake,Asia
+19508,5351,Philippines,Guimaras,1,Guimaras,Guimaras,earthquake,Asia
+19509,5351,Philippines,Iloilo,1,Iloilo,Iloilo,earthquake,Asia
+19510,5351,Philippines,Negros Occidental,1,Negros Occidental,Negros Occidental,earthquake,Asia
+19511,5351,Philippines,Negros Oriental,1,Negros Oriental,Negros Oriental,earthquake,Asia
+19512,5351,Philippines,Siquijor,1,Siquijor,Siquijor,earthquake,Asia
+19677,5374,Poland,Bytom,2,Slaskie,Bytom,earthquake,Europe
+19751,5436,Romania,Bucharest,1,Bucharest,Bucharest,earthquake,Europe
+19752,5438,Romania,Braila,1,Braila,Bucharest-Braila-Brasov,earthquake,Europe
+19753,5438,Romania,Brasov,1,Brasov,Bucharest-Braila-Brasov,earthquake,Europe
+19754,5438,Romania,Bucharest,1,Bucharest,Bucharest,earthquake,Europe
+19755,5439,Romania,Orsova,2,Mehedinti,Orsova,earthquake,Europe
+19986,5507,Russia,Kizilyurt,2,Dagestan,Kizilyurt area,earthquake,Europe
+20010,5512,Russia,Uglegorsk Rayon,2,Sakhalin,Uglegorsky,earthquake,Europe
+20028,5529,Russia,Altay,1,Altay,Ust'-Ulagan,earthquake,Europe
+20038,5532,Russia,Tatarstan,1,Tatarstan,Tatarsky,earthquake,Europe
+20049,5547,Russia,Nevel'sk,2,Sakhalin,Nevelsk,earthquake,Europe
+20050,5548,Russia,Chechnya,1,Chechnya,Chechnya,earthquake,Europe
+20069,5564,Rwanda,Gisenyi,3,Iburengerazuba,Gisenyi region,earthquake,Africa
+20211,5622,Serbia,Kraljevo,2,Raski,Kraljevo,earthquake,Europe
+20251,5641,Seychelles,Anse Aux Pins,1,Anse Aux Pins,Anse Aux Pins,earthquake,Africa
+20252,5641,Seychelles,Anse Boileau,1,Anse Boileau,Anse Boileau,earthquake,Africa
+20253,5641,Seychelles,Anse Etoile,1,Anse Etoile,Anse Etoile,earthquake,Africa
+20254,5641,Seychelles,Anse Royale,1,Anse Royale,Anse Royale,earthquake,Africa
+20255,5641,Seychelles,Au Cap,1,Au Cap,Au Cap,earthquake,Africa
+20256,5641,Seychelles,Baie Lazare,1,Baie Lazare,Baie Lazare,earthquake,Africa
+20257,5641,Seychelles,Baie Sainte Anne,1,Baie Sainte Anne,Baie Sainte Anne,earthquake,Africa
+20258,5641,Seychelles,Beau Vallon,1,Beau Vallon,Beau Vallon,earthquake,Africa
+20259,5641,Seychelles,Belombre,1,Belombre,Bel Ombre,earthquake,Africa
+20260,5641,Seychelles,Cascade,1,Cascade,Cascade,earthquake,Africa
+20261,5641,Seychelles,Glacis,1,Glacis,Glacis,earthquake,Africa
+20262,5641,Seychelles,Grand' Anse,1,Grand' Anse,Grand'Anse,earthquake,Africa
+20263,5641,Seychelles,Pointe La Rue,1,Pointe La Rue,MahÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©,earthquake,Africa
+20264,5641,Seychelles,Takamaka,1,Takamaka,Takamaka,earthquake,Africa
+20310,5674,Solomon Islands,Guadalcanal,1,Guadalcanal,Guadalcanal,earthquake,Oceania
+20311,5674,Solomon Islands,Honiara,1,Honiara,Honiara,earthquake,Oceania
+20315,5678,Solomon Islands,Makira Ulawa,1,Makira Ulawa,San Cristobal,earthquake,Oceania
+20324,5686,Solomon Islands,Honiara,1,Honiara,Honiara Island,earthquake,Oceania
+20354,5710,Somalia,Iskushuban,2,Bari,Hafun,earthquake,Africa
+20355,5710,Somalia,Mudug,1,Mudug,Mudug,earthquake,Africa
+20356,5710,Somalia,Nugaal,1,Nugaal,Nugal,earthquake,Africa
+20399,5739,South Africa,West Rand,2,Gauteng,Carletonville,earthquake,Africa
+20425,5769,South Africa,North West,1,North West,Klerksdorp,earthquake,Africa
+20451,5786,South Africa,North West,1,North West,North West,earthquake,Africa
+20452,5790,Uzbekistan,Tashkent,1,Tashkent,Tashkent,earthquake,Asia
+20453,5791,Uzbekistan,Jondor,2,Bukhoro,Gazli,earthquake,Asia
+20455,5794,Turkmenistan,Balkan,1,Balkan,Kum-Dag,earthquake,Asia
+20456,5799,Georgia,Samtskhe-Javakheti,1,Samtskhe-Javakheti,Akhalkalaki,earthquake,Asia
+20458,5802,Armenia,Lori,1,Lori,Spitak,earthquake,Asia
+20459,5802,Armenia,Shirak,1,Shirak,Leninakan,earthquake,Asia
+20460,5803,Tajikistan,Hissor,2,Tadzhikistan Territories,Hisor,earthquake,Asia
+20463,5809,Kazakhstan,Akkol'Skiy,2,Aqmola,Akkol,earthquake,Asia
+20464,5811,Tajikistan,Shughnon,2,Gorno-Badakhshan,Khorog,earthquake,Asia
+20465,5812,Russia,Ust'-Kamchatskiy Rayon,2,Kamchatka,Kamchatka Peninsula,earthquake,Europe
+20467,5815,Georgia,Sachkhere,2,Imereti,Sachkhere,earthquake,Asia
+20479,5838,Spain,Murcia,2,Region De Murcia,Mula,earthquake,Europe
+20502,5855,Spain,Murcia,2,Region De Murcia,Lorca,earthquake,Europe
+20634,5889,Sri Lanka,Ampara,1,Ampara,Ampara,earthquake,Asia
+20635,5889,Sri Lanka,Colombo,1,Colombo,Colombo,earthquake,Asia
+20636,5889,Sri Lanka,Galle,1,Galle,Galle,earthquake,Asia
+20637,5889,Sri Lanka,Gampaha,1,Gampaha,Gampaha,earthquake,Asia
+20638,5889,Sri Lanka,Hambantota,1,Hambantota,Hambanthota,earthquake,Asia
+20639,5889,Sri Lanka,Kalutara,1,Kalutara,Kalutara,earthquake,Asia
+20640,5889,Sri Lanka,Matara,1,Matara,Matara,earthquake,Asia
+20641,5889,Sri Lanka,Mullaitivu,1,Mullaitivu,Mullaitivu,earthquake,Asia
+20642,5889,Sri Lanka,Puttalam,1,Puttalam,Puttalam,earthquake,Asia
+20643,5889,Sri Lanka,Trincomalee,1,Trincomalee,Trincomalee,earthquake,Asia
+20644,5889,Sri Lanka,Vavuniya,1,Vavuniya,Vavuniya,earthquake,Asia
+20784,5952,Sudan,Khartoum,1,Khartoum,Khartoum,earthquake,Africa
+20947,6041,Taiwan,Taipei,1,Taipei,Taipei,earthquake,Asia
+20963,6060,Taiwan,Nantou,2,Taiwan,Nantou,earthquake,Asia
+20964,6060,Taiwan,Taichung,1,Taichung,Taichung County,earthquake,Asia
+20965,6061,Taiwan,Chiayi City,2,Taiwan,Jiayi Province,earthquake,Asia
+20972,6069,Taiwan,Hualien,2,Taiwan,Hualien,earthquake,Asia
+20991,6086,Taiwan,Pingtung,2,Taiwan,Pingtung,earthquake,Asia
+21002,6095,Taiwan,Kaohsiung,1,Kaohsiung,Gaoxiong Xian,earthquake,Asia
+21003,6095,Taiwan,Tainan,1,Tainan,Tainan,earthquake,Asia
+21007,6101,Taiwan,Nantou,2,Taiwan,Nantou Xian,earthquake,Asia
+21008,6102,Taiwan,Taipei,1,Taipei,Taipei,earthquake,Asia
+21020,6120,Tajikistan,Roghun,2,Tadzhikistan Territories,Roghun,earthquake,Asia
+21021,6121,Tajikistan,Gorno-Badakhshan,1,Gorno-Badakhshan,Haut-Badakhchan,earthquake,Asia
+21027,6127,Tajikistan,Pandjakent,2,Leninabad,Pedzhikent,earthquake,Asia
+21032,6133,Tajikistan,Asht,2,Leninabad,Asht district,earthquake,Asia
+21035,6139,Tajikistan,Leninabad,1,Leninabad,Khujand,earthquake,Asia
+21036,6139,Tajikistan,Rasht,2,Tadzhikistan Territories,Gharm,earthquake,Asia
+21041,6145,Tanzania,Arusha,1,Arusha,Arusha,earthquake,Africa
+21042,6145,Tanzania,Kilimanjaro,1,Kilimanjaro,Northern,earthquake,Africa
+21043,6145,Tanzania,Manyara,1,Manyara,Manyara,earthquake,Africa
+21044,6145,Tanzania,Tanga,1,Tanga,Northern,earthquake,Africa
+21056,6160,Tanzania,Namanyere,3,Rukwa,Namanyere,earthquake,Africa
+21058,6162,Tanzania,Rungwe,2,Mbeya,Rungwe district,earthquake,Africa
+21062,6165,Tanzania,Bunda,2,Mara,Bunda area,earthquake,Africa
+21065,6169,Tanzania,Kigoma,1,Kigoma,Kungwe,earthquake,Africa
+21302,6211,Thailand,Chiang Rai,1,Chiang Rai,ChiangRai,earthquake,Asia
+21392,6243,Thailand,Satun,1,Satun,Satun,earthquake,Asia
+21393,6243,Thailand,Trang,1,Trang,Trang,earthquake,Asia
+21531,6264,Thailand,Chiang Mai,1,Chiang Mai,Chiang Mai,earthquake,Asia
+21532,6264,Thailand,Chiang Rai,1,Chiang Rai,Chiang Rai,earthquake,Asia
+21533,6264,Thailand,Lampang,1,Lampang,Northern,earthquake,Asia
+21534,6264,Thailand,Lamphun,1,Lamphun,Northern,earthquake,Asia
+21535,6264,Thailand,Mae Hong Son,1,Mae Hong Son,Northern,earthquake,Asia
+21536,6264,Thailand,Nan,1,Nan,Northern,earthquake,Asia
+21537,6264,Thailand,Phayao,1,Phayao,Phayao,earthquake,Asia
+21538,6264,Thailand,Phrae,1,Phrae,Northern,earthquake,Asia
+21539,6264,Thailand,Uttaradit,1,Uttaradit,Northern,earthquake,Asia
+21630,6272,Thailand,Chiang Rai,1,Chiang Rai,Chiang Rai,earthquake,Asia
+21631,6272,Thailand,Lampang,1,Lampang,Lampang,earthquake,Asia
+21632,6272,Thailand,Lamphun,1,Lamphun,Lamphun,earthquake,Asia
+21633,6272,Thailand,Mae Hong Son,1,Mae Hong Son,Mae Hong Son,earthquake,Asia
+21634,6272,Thailand,Nan,1,Nan,Phrae and Nan,earthquake,Asia
+21635,6272,Thailand,Phayao,1,Phayao,Phayao,earthquake,Asia
+21636,6272,Thailand,Phrae,1,Phrae,Phrae and Nan,earthquake,Asia
+21669,6286,Tonga,Tongatapu,1,Tongatapu,Tongatapu,earthquake,Oceania
+21684,6296,Tonga,Niuas,1,Niuas,Niuatoputapu,earthquake,Oceania
+21744,6322,Turkey,Bursa,1,Bursa,Bursa & Balikesir,earthquake,Unknown
+21745,6323,Turkey,Mus,1,Mus,Mus province,earthquake,Unknown
+21746,6324,Turkey,Varto,2,Mus,Varto,earthquake,Unknown
+21747,6326,Turkey,Antalya,1,Antalya,North Anatolia,earthquake,Unknown
+21748,6328,Turkey,Alasehir,2,Manisa,West Alasehir,earthquake,Unknown
+21749,6329,Turkey,Gediz,2,Kutahya,Gediz,earthquake,Unknown
+21750,6330,Turkey,Burdur,1,Burdur,Burdur,earthquake,Unknown
+21751,6331,Turkey,Bingol,1,Bingol,Bingol,earthquake,Unknown
+21752,6331,Turkey,Erzincan,1,Erzincan,Erzincan,earthquake,Unknown
+21754,6334,Turkey,Lice,2,Diyarbakir,Lice,earthquake,Unknown
+21755,6336,Turkey,Denizli,1,Denizli,Denizli,earthquake,Unknown
+21756,6337,Turkey,Muradiye,2,Van,Muradiye,earthquake,Unknown
+21757,6338,Turkey,Diyarbakir,1,Diyarbakir,Lice-Palu,earthquake,Unknown
+21758,6339,Turkey,Erzincan,1,Erzincan,Erzincan,earthquake,Unknown
+21759,6341,Turkey,Kars,1,Kars,Kars,earthquake,Unknown
+21760,6344,Turkey,Erzincan,1,Erzincan,Erzincan,earthquake,Unknown
+21761,6345,Turkey,Erzurum,1,Erzurum,Erzurum area,earthquake,Unknown
+21762,6346,Turkey,Adiyaman,1,Adiyaman,Adiyaman,earthquake,Unknown
+21763,6346,Turkey,Malatya,1,Malatya,Malatya,earthquake,Unknown
+21764,6347,Turkey,Aydin,1,Aydin,Aydin area,earthquake,Unknown
+21778,6353,Turkey,Erzincan,1,Erzincan,Erzican province,earthquake,Unknown
+21783,6358,Turkey,Amasya,1,Amasya,Amasya,earthquake,Unknown
+21784,6358,Turkey,Corum,1,Corum,Corum,earthquake,Unknown
+21789,6361,Turkey,Ceyhan,2,Adana,Ceyhan,earthquake,Unknown
+21790,6361,Turkey,Hatay,1,Hatay,Hatay,earthquake,Unknown
+21792,6364,Turkey,Kayseri,1,Kayseri,Kayseri,earthquake,Unknown
+21793,6365,Turkey,Bolu,1,Bolu,Bolu,earthquake,Unknown
+21794,6365,Turkey,Bursa,1,Bursa,Bursa,earthquake,Unknown
+21795,6365,Turkey,Eskisehir,1,Eskisehir,Eskisehir,earthquake,Unknown
+21796,6365,Turkey,Istanbul,1,Istanbul,Istanbul,earthquake,Unknown
+21797,6365,Turkey,Sakarya,1,Sakarya,Sakarya,earthquake,Unknown
+21798,6365,Turkey,Tekirdag,1,Tekirdag,Tekirdag,earthquake,Unknown
+21799,6365,Turkey,Yalova,1,Yalova,Yalova,earthquake,Unknown
+21800,6365,Turkey,Zinguldak,1,Zinguldak,Zonguldak,earthquake,Unknown
+21801,6366,Turkey,Kocaeli,1,Kocaeli,Izmit,earthquake,Unknown
+21802,6367,Turkey,Bursa,1,Bursa,Bursa,earthquake,Unknown
+21803,6367,Turkey,Istanbul,1,Istanbul,Istanbul,earthquake,Unknown
+21804,6367,Turkey,Kocaeli,1,Kocaeli,Kocaeli,earthquake,Unknown
+21805,6367,Turkey,Sakarya,1,Sakarya,Sakarya,earthquake,Unknown
+21806,6367,Turkey,Yalova,1,Yalova,Yalova,earthquake,Unknown
+21807,6368,Turkey,Marmaris,2,Mugla,Marmaris,earthquake,Unknown
+21808,6369,Turkey,Sakarya,1,Sakarya,Sakarya Province,earthquake,Unknown
+21809,6370,Turkey,Bolu,1,Bolu,Bolu,earthquake,Unknown
+21810,6371,Turkey,Poturge,2,Malatya,Poturge,earthquake,Unknown
+21813,6373,Turkey,Cubuk,2,Ankara,Cubuk,earthquake,Unknown
+21817,6376,Turkey,Osmaniye,1,Osmaniye,Osmaniye province,earthquake,Unknown
+21818,6377,Turkey,Erzurum,1,Erzurum,Erzurum area,earthquake,Unknown
+21820,6379,Turkey,Bolvadin,2,Afyon,Bolvadin,earthquake,Unknown
+21831,6384,Turkey,Bingol,1,Bingol,Bingol,earthquake,Unknown
+21832,6384,Turkey,Sancaktepe,2,Istanbul,Sancaktepe,earthquake,Unknown
+21833,6385,Turkey,Buldan,2,Denizli,Buldan,earthquake,Unknown
+21917,6389,Turkey,Askale,2,Erzurum,Buyukgecit,earthquake,Unknown
+21920,6393,Turkey,Dogubeyazit,2,Agri,Dogubeyazit,earthquake,Unknown
+21926,6397,Turkey,Hakkari,1,Hakkari,Hakkari,earthquake,Unknown
+21927,6397,Turkey,Seyhan,2,Adana,Seyhan,earthquake,Unknown
+21928,6397,Turkey,Van,1,Van,Van,earthquake,Unknown
+21929,6399,Turkey,Bingol,1,Bingol,Bingol province,earthquake,Unknown
+21947,6409,Turkey,Demirci,2,Manisa,Demirci,earthquake,Unknown
+21948,6410,Turkey,Simav,2,Kutahya,Simav,earthquake,Unknown
+21952,6412,Turkey,Bitlis,1,Bitlis,Bitlis,earthquake,Unknown
+21953,6412,Turkey,Hakkari,1,Hakkari,Hakkari,earthquake,Unknown
+21954,6413,Turkey,Van,1,Van,Van province,earthquake,Unknown
+21956,6415,Turkey,Tekirdag,1,Tekirdag,Tekirdag,earthquake,Unknown
+21957,6415,Turkey,Yalova,1,Yalova,Yalova,earthquake,Unknown
+21958,6415,Turkey,Yenice,2,Canakkale,Yenice,earthquake,Unknown
+21959,6417,Turkmenistan,Balkan,1,Balkan,Balkanabad,earthquake,Asia
+21976,6424,Uganda,Bwamba,2,Bundibugyo,Bwamba county,earthquake,Africa
+21977,6425,Uganda,Arua,1,Arua,Arua,earthquake,Africa
+21978,6426,Uganda,Moyo,1,Moyo,Moyo area,earthquake,Africa
+21979,6428,Uganda,Bundibugyo,1,Bundibugyo,Bund Ibugyo,earthquake,Africa
+21980,6428,Uganda,Fort Portal,2,Kabarole,Fort Portal,earthquake,Africa
+21981,6428,Uganda,Kasese,1,Kasese,Kasese,earthquake,Africa
+22077,6481,United Kingdom,Shropshire,2,England,Wrexham-Welshpool-Shrewsbury,earthquake,Europe
+22097,6533,United States,Hawaii,1,Hawaii,Hawaii,earthquake,North America
+22101,6541,United States,King,2,Washington,Seattle,earthquake,North America
+22105,6548,United States,Los Angeles,2,California,San Fernando,earthquake,North America
+22120,6564,United States,Kentucky,1,Kentucky,Kentucky,earthquake,North America
+22125,6579,United States,Fresno,2,California,Coalinga,earthquake,North America
+22128,6584,United States,Hawaii,1,Hawaii,Hawai,earthquake,North America
+22153,6604,United States,Orange,2,California,Newport Beach,earthquake,North America
+22163,6612,United States,Los Angeles,2,California,Los Angeles-Whittier,earthquake,North America
+22164,6613,United States,Imperial,2,California,Imperial county,earthquake,North America
+22205,6644,United States,Hawaii,1,Hawaii,Hawaii,earthquake,North America
+22208,6651,United States,Oakland,2,Michigan,Oakland,earthquake,North America
+22225,6658,United States,Contra Costa,2,California,Alamo,earthquake,North America
+22358,6697,United States,Los Angeles,2,California,Pasadena,earthquake,North America
+22387,6715,United States,Humboldt,2,California,Petrolia,earthquake,North America
+22388,6715,United States,Oakland,2,Michigan,Ferndale,earthquake,North America
+22400,6722,United States,San Bernardino,2,California,Landers California,earthquake,North America
+22512,6769,United States,Eureka,2,Nevada,Eureka,earthquake,North America
+22818,6883,United States,Napa,2,California,Napa valley,earthquake,North America
+22989,6943,United States,Cambria,2,Pennsylvania,Cambria,earthquake,North America
+22990,6943,United States,San Luis Obispo,2,California,Templeton,earthquake,North America
+23104,6992,United States,Hawaii,1,Hawaii,Hawai Island,earthquake,North America
+23220,7022,United States,Elko,2,Nevada,Wells,earthquake,North America
+23312,7051,United States,Eureka,2,Nevada,Eureka,earthquake,North America
+23313,7051,United States,Humboldt,2,California,Rio Dell,earthquake,North America
+23314,7051,United States,Oakland,2,Michigan,Ferndale,earthquake,North America
+23315,7051,United States,Plymouth,2,Massachusetts,Pine Hills,earthquake,North America
+23677,7168,Uzbekistan,Andijon,1,Andijon,Andizhan oblast,earthquake,Asia
+23678,7170,Uzbekistan,Ferghana,1,Ferghana,Fergana region,earthquake,Asia
+23684,7183,Vanuatu,Port Vila,2,Shefa,Port Vila,earthquake,Oceania
+23685,7184,Vanuatu,Sanma,1,Sanma,Espiritu Santo,earthquake,Oceania
+23691,7192,Vanuatu,Penama,1,Penama,Pentecost,earthquake,Oceania
+23694,7195,Vanuatu,Port Vila,2,Shefa,Port Vila,earthquake,Oceania
+23695,7196,Vanuatu,Torba,1,Torba,Merelava,earthquake,Oceania
+23705,7204,Venezuela,Libertador,2,Distrito Capital,Caracas,earthquake,South America
+23706,7204,Venezuela,Vargas,1,Vargas,Vargas,earthquake,South America
+23707,7205,Venezuela,San Cristobal,2,Tachira,San Cristobal,earthquake,South America
+23708,7206,Venezuela,Anzoategui,1,Anzoategui,Eastern Venezuela,earthquake,South America
+23709,7206,Venezuela,Monagas,1,Monagas,Monagas,earthquake,South America
+23710,7206,Venezuela,Sucre,1,Sucre,Eastern Venezuela,earthquake,South America
+23711,7207,Venezuela,Federacion,2,Falcon,Churuguara,earthquake,South America
+23717,7215,Venezuela,Ribero,2,Sucre,Cariaco,earthquake,South America
+24240,7389,Yemen,Hazm Al Udayn,2,Ibb,Hazm Al Udayn,earthquake,Asia
+24298,7417,Yemen,Dhamar,1,Dhamar,Dhamar province,earthquake,Asia
+24306,7421,Macedonia,Aracinovo,1,Aracinovo,Skopje,earthquake,Unknown
+24307,7421,Macedonia,Gazi Baba,1,Gazi Baba,Skopje,earthquake,Unknown
+24308,7421,Macedonia,Studenicani,1,Studenicani,Skopje,earthquake,Unknown
+24309,7424,Macedonia,Debar,1,Debar,Debar,earthquake,Unknown
+24310,7428,Montenegro,Ulcinj,1,Ulcinj,Kotor-Ulcinj,earthquake,Europe
+24311,7429,Serbia,Rasinski,1,Rasinski,Aleksandrovac,earthquake,Europe
+24312,7429,Serbia,Raska,2,Raski,Raska,earthquake,Europe
+24313,7431,Bosnia And Herzegovina,Repuplika Srpska,1,Repuplika Srpska,Banja Luka,earthquake,Europe
+24314,7432,Macedonia,Aracinovo,1,Aracinovo,Skopje,earthquake,Unknown
+24315,7432,Macedonia,Gazi Baba,1,Gazi Baba,Skopje,earthquake,Unknown
+24316,7432,Macedonia,Studenicani,1,Studenicani,Skopje,earthquake,Unknown
+24317,7433,Macedonia,Demir Kapija,1,Demir Kapija,Demir Kapija,earthquake,Unknown
+24318,7433,Macedonia,Negotino,1,Negotino,Negotino,earthquake,Unknown
+24320,7438,Democratic Republic Of The Congo,Tanganyika,1,Tanganyika,Shaba province,earthquake,Africa
+24334,7453,Democratic Republic Of The Congo,Bukavu,2,Sud-Kivu,Bukavu,earthquake,Africa
+24393,1119,Chile,Aisen Del General Carlos Ibanez Del Campo,1,Aisen Del General Carlos Ibanez Del Campo,Aysen region,earthquake,South America
+24394,1123,Chile,Region Metropolitana De Santiago,1,Region Metropolitana De Santiago,Metropolitana Santiago,earthquake,South America
+24395,1772,Democratic Republic Of The Congo,Tanganyika,1,Tanganyika,Tanganyika,earthquake,Africa
+24437,2633,Iceland,Hofudborgarsv??di,1,Hofudborgarsv??di,Nordurland Eystra,earthquake,Europe
+24541,4951,Philippines,Metropolitan Manila,1,Metropolitan Manila,National Capital Region,earthquake,Asia
+24542,4967,Philippines,Metropolitan Manila,1,Metropolitan Manila,National Capital Region,earthquake,Asia
+24555,5123,Philippines,Metropolitan Manila,1,Metropolitan Manila,National Capital Region,earthquake,Asia
+24606,5634,Kosovo,Gnjilane,1,Gnjilane,Gjilan,earthquake,Unknown
+24624,5641,Seychelles,La Digue And Inner Islands,1,La Digue And Inner Islands,La Digue,earthquake,Africa
+24638,5931,Saint Lucia,Castries,1,Castries,Castries,earthquake,North America
+24639,5931,Saint Lucia,Gros Islet,1,Gros Islet,Cap Estate,earthquake,North America
+24640,5931,Saint Lucia,Soufriere,1,Soufriere,Soufriere,earthquake,North America
+24676,6326,Turkey,Bartin,1,Bartin,Bartin,earthquake,Unknown
+24677,6338,Turkey,Elazig,1,Elazig,Elazig,earthquake,Unknown
+24678,6344,Turkey,Gumushane,1,Gumushane,Gumushane,earthquake,Unknown
+24770,7421,Macedonia,Aerodrom,1,Aerodrom,Skopje,earthquake,Unknown
+24771,7421,Macedonia,Butel,1,Butel,Skopje,earthquake,Unknown
+24772,7421,Macedonia,Cair,1,Cair,Skopje,earthquake,Unknown
+24773,7421,Macedonia,Centar,1,Centar,Skopje,earthquake,Unknown
+24774,7421,Macedonia,Cucer Sandevo,1,Cucer Sandevo,Skopje,earthquake,Unknown
+24775,7421,Macedonia,Gjorce Petrov,1,Gjorce Petrov,Skopje,earthquake,Unknown
+24776,7421,Macedonia,Ilinden,1,Ilinden,Skopje,earthquake,Unknown
+24777,7421,Macedonia,Karpos,1,Karpos,Skopje,earthquake,Unknown
+24778,7421,Macedonia,Kisela Voda,1,Kisela Voda,Skopje,earthquake,Unknown
+24779,7421,Macedonia,Petrovec,1,Petrovec,Skopje,earthquake,Unknown
+24780,7421,Macedonia,Saraj,1,Saraj,Skopje,earthquake,Unknown
+24781,7421,Macedonia,Sopiste,1,Sopiste,Skopje,earthquake,Unknown
+24782,7421,Macedonia,Suto Orizari,1,Suto Orizari,Skopje,earthquake,Unknown
+24783,7421,Macedonia,Zelenikovo,1,Zelenikovo,Skopje,earthquake,Unknown
+24784,7429,Kosovo,Kosovska Mitrovica,1,Kosovska Mitrovica,Mt Kopaonik,earthquake,Unknown
+24785,7429,Serbia,Toplicki,1,Toplicki,Kursumlija,earthquake,Europe
+24786,7432,Macedonia,Aerodrom,1,Aerodrom,Skopje,earthquake,Unknown
+24787,7432,Macedonia,Butel,1,Butel,Skopje,earthquake,Unknown
+24788,7432,Macedonia,Cair,1,Cair,Skopje,earthquake,Unknown
+24789,7432,Macedonia,Centar,1,Centar,Skopje,earthquake,Unknown
+24790,7432,Macedonia,Cucer Sandevo,1,Cucer Sandevo,Skopje,earthquake,Unknown
+24791,7432,Macedonia,Gjorce Petrov,1,Gjorce Petrov,Skopje,earthquake,Unknown
+24792,7432,Macedonia,Ilinden,1,Ilinden,Skopje,earthquake,Unknown
+24793,7432,Macedonia,Karpos,1,Karpos,Skopje,earthquake,Unknown
+24794,7432,Macedonia,Kisela Voda,1,Kisela Voda,Skopje,earthquake,Unknown
+24795,7432,Macedonia,Petrovec,1,Petrovec,Skopje,earthquake,Unknown
+24796,7432,Macedonia,Saraj,1,Saraj,Skopje,earthquake,Unknown
+24797,7432,Macedonia,Sopiste,1,Sopiste,Skopje,earthquake,Unknown
+24798,7432,Macedonia,Suto Orizari,1,Suto Orizari,Skopje,earthquake,Unknown
+24799,7432,Macedonia,Zelenikovo,1,Zelenikovo,Skopje,earthquake,Unknown
+24811,211,Argentina,Buenos Aires,1,Buenos Aires,Buenos Aires,earthquake,South America
+24843,281,Australia,New South Wales,1,New South Wales,Newcastle,earthquake,Oceania
+24950,544,Bangladesh,Chittagong,1,Chittagong,Chittagong,earthquake,Asia
+24953,558,Bangladesh,Chittagong,1,Chittagong,Maheshkhali Island,earthquake,Asia
+24959,586,Bangladesh,Chittagong,1,Chittagong,Chittagong-Cox's Bazar-Rangamati,earthquake,Asia
+24960,595,Bangladesh,Barisal,1,Barisal,Barisal,earthquake,Asia
+24961,595,Bangladesh,Chittagong,1,Chittagong,Chittagong,earthquake,Asia
+24962,595,Bangladesh,Khulna,1,Khulna,Khulna,earthquake,Asia
+25025,847,Brazil,Minas Gerais,1,Minas Gerais,Minas Gerais,earthquake,South America
+25094,1133,China,Guangdong,1,Guangdong,Swatow,earthquake,Asia
+25096,1135,China,Liaoning,1,Liaoning,Anshan Liaoning,earthquake,Asia
+25099,1142,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25103,1148,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25105,1152,China,Shandong,1,Shandong,Heze,earthquake,Asia
+25108,1155,China,Sichuan,1,Sichuan,Neijiang area,earthquake,Asia
+25109,1156,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25113,1160,China,Xinjiang Uygur,1,Xinjiang Uygur,Wuqia-Shufu,earthquake,Asia
+25115,1162,China,Xizang,1,Xizang,Tibet,earthquake,Asia
+25137,1188,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25138,1189,China,Gansu,1,Gansu,Baiju,earthquake,Asia
+25141,1191,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25148,1196,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25149,1199,China,Sichuan,1,Sichuan,Sichuan Province,earthquake,Asia
+25161,1212,China,Gansu,1,Gansu,Gansu Province,earthquake,Asia
+25162,1215,China,Xinjiang Uygur,1,Xinjiang Uygur,Keping,earthquake,Asia
+25184,1233,China,Xizang,1,Xizang,Lhasa prefecture,earthquake,Asia
+25191,1238,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25203,1250,China,Xinjiang Uygur,1,Xinjiang Uygur,Shufu,earthquake,Asia
+25222,1261,China,Fujian,1,Fujian,Fujian,earthquake,Asia
+25223,1261,China,Guangdong,1,Guangdong,Guandong,earthquake,Asia
+25224,1261,Taiwan,Taiwan,1,Taiwan,Taiwan,earthquake,Asia
+25225,1262,China,Guangdong,1,Guangdong,Gungdong,earthquake,Asia
+25226,1262,China,Guangxi,1,Guangxi,Guangxi,earthquake,Asia
+25235,1267,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25236,1268,China,Gansu,1,Gansu,Ganzu,earthquake,Asia
+25241,1273,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25243,1275,China,Zhejiang,1,Zhejiang,Lishui,earthquake,Asia
+25244,1276,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang,earthquake,Asia
+25258,1286,China,Yunnan,1,Yunnan,Yunnan Province,earthquake,Asia
+25260,1288,China,Xinjiang Uygur,1,Xinjiang Uygur,Southern Xinjiang,earthquake,Asia
+25261,1289,China,Xinjiang Uygur,1,Xinjiang Uygur,Jiashi,earthquake,Asia
+25262,1290,China,Xinjiang Uygur,1,Xinjiang Uygur,Shule,earthquake,Asia
+25263,1291,China,Xinjiang Uygur,1,Xinjiang Uygur,Jiashi,earthquake,Asia
+25275,1304,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang,earthquake,Asia
+25280,1309,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang,earthquake,Asia
+25289,1313,China,Xinjiang Uygur,1,Xinjiang Uygur,Jiashi,earthquake,Asia
+25291,1316,China,Sichuan,1,Sichuan,Sichuan,earthquake,Asia
+25292,1317,China,Sichuan,1,Sichuan,Shichuan province,earthquake,Asia
+25293,1317,China,Yunnan,1,Yunnan,Ninglang,earthquake,Asia
+25294,1318,China,Yunnan,1,Yunnan,Yunnan,earthquake,Asia
+25305,1333,China,Liaoning,1,Liaoning,Liaoning province,earthquake,Asia
+25307,1335,China,Liaoning,1,Liaoning,Xiuyan Manzu Zizhixian,earthquake,Asia
+25308,1336,China,Yunnan,1,Yunnan,Guantun,earthquake,Asia
+25309,1337,China,Yunnan,1,Yunnan,Qiubei,earthquake,Asia
+25314,1343,China,Gansu,1,Gansu,Gansu Sheng,earthquake,Asia
+25319,1349,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25324,1355,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25326,1357,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25328,1359,China,Sichuan,1,Sichuan,Yanyuan Xian,earthquake,Asia
+25329,1359,China,Yunnan,1,Yunnan,Yunnan Sheng,earthquake,Asia
+25338,1367,China,Shanghai,1,Shanghai,Donghua,earthquake,Asia
+25339,1367,China,Yunnan,1,Yunnan,Yunnan,earthquake,Asia
+25347,1374,China,Yunnan,1,Yunnan,Yunan province,earthquake,Asia
+25359,1383,China,Sichuan,1,Sichuan,Xinlong Xian,earthquake,Asia
+25365,1389,China,Gansu,1,Gansu,Yumen Shi,earthquake,Asia
+25368,1391,China,Xinjiang Uygur,1,Xinjiang Uygur,Jiashi Xian,earthquake,Asia
+25371,1394,China,Xinjiang Uygur,1,Xinjiang Uygur,Bachu Xian,earthquake,Asia
+25378,1400,China,Yunnan,1,Yunnan,Yunnan Sheng,earthquake,Asia
+25381,1402,China,Xinjiang Uygur,1,Xinjiang Uygur,Tianshan,earthquake,Asia
+25387,1406,China,Yunnan,1,Yunnan,Yunnan Sheng,earthquake,Asia
+25388,1407,China,Gansu,1,Gansu,Minle Xian,earthquake,Asia
+25389,1408,China,Gansu,1,Gansu,Gansu province,earthquake,Asia
+25390,1409,China,Yunnan,1,Yunnan,Zhaotong,earthquake,Asia
+25391,1411,China,Yunnan,1,Yunnan,Ludian Xian,earthquake,Asia
+25392,1412,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang Uygur Zizhiqu,earthquake,Asia
+25405,1428,China,Yunnan,1,Yunnan,Ludian Xian,earthquake,Asia
+25411,1431,China,Gansu,1,Gansu,Gansu Sheng,earthquake,Asia
+25412,1432,China,Yunnan,1,Yunnan,Baoshan city,earthquake,Asia
+25439,1459,China,Yunnan,1,Yunnan,Mojiang county,earthquake,Asia
+25449,1471,China,Gansu,1,Gansu,Xinsi,earthquake,Asia
+25450,1471,China,Yunnan,1,Yunnan,Linjian,earthquake,Asia
+25459,1480,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25467,1484,China,Sichuan,1,Sichuan,Eastern Sichuan,earthquake,Asia
+25468,1484,China,Yunnan,1,Yunnan,Doushaguan-Yanjin,earthquake,Asia
+25473,1492,China,Yunnan,1,Yunnan,Pu'er,earthquake,Asia
+25488,1508,China,Gansu,1,Gansu,Gansu,earthquake,Asia
+25489,1508,China,Yunnan,1,Yunnan,Yunnan,earthquake,Asia
+25490,1509,China,Sichuan,1,Sichuan,Sichuan,earthquake,Asia
+25504,1516,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25507,1519,China,Yunnan,1,Yunnan,Yingjiang,earthquake,Asia
+25509,1521,China,Sichuan,1,Sichuan,Huili,earthquake,Asia
+25510,1521,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25515,1524,China,Xizang,1,Xizang,Tibet,earthquake,Asia
+25518,1527,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25519,1528,China,Xinjiang Uygur,1,Xinjiang Uygur,Zhaosu,earthquake,Asia
+25526,1535,China,Yunnan,1,Yunnan,Yao'an,earthquake,Asia
+25535,1548,China,Sichuan,1,Sichuan,Moxizhen,earthquake,Asia
+25536,1549,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25548,1556,China,Sichuan,1,Sichuan,Ningnan,earthquake,Asia
+25549,1556,China,Yunnan,1,Yunnan,Qiaojia,earthquake,Asia
+25555,1561,China,Shandong,1,Shandong,Pingyuan,earthquake,Asia
+25556,1561,China,Yunnan,1,Yunnan,Yingjiang,earthquake,Asia
+25557,1562,China,Shandong,1,Shandong,Pingyuan,earthquake,Asia
+25558,1562,China,Yunnan,1,Yunnan,Yingjiang,earthquake,Asia
+25559,1563,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25563,1567,China,Xinjiang Uygur,1,Xinjiang Uygur,Dabancheng,earthquake,Asia
+25577,1572,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang region,earthquake,Asia
+25581,1574,China,Xizang,1,Xizang,Rikaze Shi,earthquake,Asia
+25583,1576,China,Xinjiang Uygur,1,Xinjiang Uygur,Gongliu,earthquake,Asia
+25584,1577,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang,earthquake,Asia
+25594,1584,China,Sichuan,1,Sichuan,Lijiang-Yanyuan,earthquake,Asia
+25595,1584,China,Yunnan,1,Yunnan,Sichuan-Yunnan Border,earthquake,Asia
+25596,1585,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang,earthquake,Asia
+25610,1597,China,Yunnan,1,Yunnan,Yunnan,earthquake,Asia
+25611,1599,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang province,earthquake,Asia
+25612,1601,China,Yunnan,1,Yunnan,Eryuan,earthquake,Asia
+25619,1604,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25639,1619,China,Gansu,1,Gansu,Tianshui Shi,earthquake,Asia
+25647,1626,China,Sichuan,1,Sichuan,Sichan,earthquake,Asia
+25648,1626,China,Yunnan,1,Yunnan,Benzilan,earthquake,Asia
+25656,1633,China,Xinjiang Uygur,1,Xinjiang Uygur,Keping,earthquake,Asia
+25659,1637,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang province,earthquake,Asia
+25665,1640,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25669,1644,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+25670,1645,China,Yunnan,1,Yunnan,Yunnan,earthquake,Asia
+25694,1657,China,Guangdong,1,Guangdong,Longtoushan,earthquake,Asia
+25695,1657,China,Sichuan,1,Sichuan,Sichuan,earthquake,Asia
+25705,1665,China,Sichuan,1,Sichuan,Weiyuan city,earthquake,Asia
+25706,1665,China,Yunnan,1,Yunnan,Yongping,earthquake,Asia
+25707,1666,China,Sichuan,1,Sichuan,Sichuan province,earthquake,Asia
+25708,1668,China,Sichuan,1,Sichuan,Weiyuan,earthquake,Asia
+25709,1669,China,Xinjiang Uygur,1,Xinjiang Uygur,Shawan,earthquake,Asia
+25710,1671,China,Xizang,1,Xizang,Shigatse,earthquake,Asia
+25718,1680,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjiang region,earthquake,Asia
+25723,1704,Colombia,Choco,1,Choco,Choco Department,earthquake,South America
+25724,1716,Colombia,Valle Del Cauca,1,Valle Del Cauca,Valle del Cauca,earthquake,South America
+25741,1753,Colombia,Valle Del Cauca,1,Valle Del Cauca,Valle Del Cauca,earthquake,South America
+25765,1854,Cuba,Holguin,1,Holguin,Holguin,earthquake,North America
+25822,2003,Ecuador,Esmeraldas,1,Esmeraldas,Esmeraldas,earthquake,South America
+25896,2646,India,Maharashtra,1,Maharashtra,Maharashtra,earthquake,Asia
+25964,2740,India,Uttar Pradesh,1,Uttar Pradesh,Uttar Pradesh,earthquake,Asia
+26121,2933,India,West Bengal,1,West Bengal,West Bengal,earthquake,Asia
+26144,2968,India,Uttar Pradesh,1,Uttar Pradesh,Uttar Pradesh,earthquake,Asia
+26145,2968,India,West Bengal,1,West Bengal,West BEngal,earthquake,Asia
+26148,2975,Indonesia,Sulawesi Selatan,1,Sulawesi Selatan,South Sulawesi,earthquake,Asia
+26155,2984,Indonesia,Nusa Tenggara Barat,1,Nusa Tenggara Barat,Lombok,earthquake,Asia
+26157,2988,Indonesia,Nusa Tenggara Barat,1,Nusa Tenggara Barat,Lombok Island,earthquake,Asia
+26158,2991,Indonesia,Jawa Barat,1,Jawa Barat,West Java,earthquake,Asia
+26159,2993,Indonesia,Nusa Tenggara Barat,1,Nusa Tenggara Barat,Lombok,earthquake,Asia
+26171,3005,Indonesia,Sumatera Utara,1,Sumatera Utara,North Sumatra,earthquake,Asia
+26172,3006,Indonesia,Sulawesi Tengah,1,Sulawesi Tengah,Sulawesi Tengah,earthquake,Asia
+26199,3035,Indonesia,Sumatera Utara,1,Sumatera Utara,North Sumatra,earthquake,Asia
+26206,3045,Indonesia,Maluku Utara,1,Maluku Utara,Halmahera,earthquake,Asia
+26207,3045,Indonesia,Papua,1,Papua,Irian Jaya region,earthquake,Asia
+26210,3053,Indonesia,Maluku,1,Maluku,Maluki,earthquake,Asia
+26211,3053,Indonesia,Sumatera Utara,1,Sumatera Utara,North Sumatra,earthquake,Asia
+26224,3063,Indonesia,Sulawesi Tengah,1,Sulawesi Tengah,Sulawesi Tengah,earthquake,Asia
+26230,3072,Indonesia,Maluku,1,Maluku,Maluku,earthquake,Asia
+26242,3085,Indonesia,Jawa Barat,1,Jawa Barat,Jawa Barat province,earthquake,Asia
+26257,3104,Indonesia,Maluku Utara,1,Maluku Utara,Morotai Island,earthquake,Asia
+26258,3105,Indonesia,Maluku,1,Maluku,Maluku province,earthquake,Asia
+26266,3109,Indonesia,Riau,1,Riau,Riau Islands,earthquake,Asia
+26269,3117,Indonesia,Aceh,1,Aceh,Nangroe Aceh Darussalam,earthquake,Asia
+26270,3117,Indonesia,Sumatera Utara,1,Sumatera Utara,Sumatera Utara,earthquake,Asia
+26271,3118,Indonesia,Sulawesi Selatan,1,Sulawesi Selatan,Clbes,earthquake,Asia
+26272,3118,Indonesia,Sulawesi Tenggara,1,Sulawesi Tenggara,Sulawesi Tenggara,earthquake,Asia
+26280,3127,Indonesia,Jawa Barat,1,Jawa Barat,Java,earthquake,Asia
+26281,3127,Indonesia,Jawa Timur,1,Jawa Timur,Java,earthquake,Asia
+26285,3143,Indonesia,Jawa Barat,1,Jawa Barat,Java Island,earthquake,Asia
+26286,3143,Indonesia,Yogyakarta,1,Yogyakarta,Java Island,earthquake,Asia
+26287,3144,Indonesia,Jambi,1,Jambi,Jambi,earthquake,Asia
+26288,3144,Indonesia,Riau,1,Riau,Riau,earthquake,Asia
+26294,3152,Indonesia,Sumatera Utara,1,Sumatera Utara,North Sumatra,earthquake,Asia
+26308,3161,Indonesia,Papua,1,Papua,Papua,earthquake,Asia
+26321,3186,Indonesia,Sumatera Utara,1,Sumatera Utara,Northern Sumatra,earthquake,Asia
+26333,3203,Indonesia,Aceh,1,Aceh,Aceh province,earthquake,Asia
+26336,3211,Indonesia,Aceh,1,Aceh,Aceh Province,earthquake,Asia
+26348,3233,Iran,Hormozgan,1,Hormozgan,Bandar Abbas,earthquake,Asia
+26349,3235,Iran,Hormozgan,1,Hormozgan,Ilchi,earthquake,Asia
+26350,3236,Iran,Hormozgan,1,Hormozgan,Hormozgan,earthquake,Asia
+26368,3335,Iran,Khuzestan,1,Khuzestan,Masjed-e Soleiman,earthquake,Asia
+26369,3341,Iran,Khuzestan,1,Khuzestan,Masjed-e Soleiman,earthquake,Asia
+26373,3376,Iran,Hormozgan,1,Hormozgan,Zirkooh,earthquake,Asia
+26374,3379,Iran,Bushehr,1,Bushehr,Borazjan,earthquake,Asia
+26376,3420,Italy,Sicily,1,Sicily,Western Sicily,earthquake,Europe
+26392,3525,Japan,Niigata,1,Niigata,Niigata,earthquake,Asia
+26409,3537,Japan,Hokkaido,1,Hokkaido,Hokkaido,earthquake,Asia
+26427,3556,Japan,Fukushima,1,Fukushima,Honshu,earthquake,Asia
+26428,3556,Japan,Niigata,1,Niigata,Honshu,earthquake,Asia
+26429,3556,Japan,Okayama,1,Okayama,Okayama,earthquake,Asia
+26430,3556,Japan,Shimane,1,Shimane,Honshu,earthquake,Asia
+26431,3556,Japan,Tokyo,1,Tokyo,Oshima Island,earthquake,Asia
+26432,3556,Japan,Wakayama,1,Wakayama,Honshu,earthquake,Asia
+26433,3559,Japan,Tokyo,1,Tokyo,Tokyo,earthquake,Asia
+26435,3563,Japan,Hokkaido,1,Hokkaido,Hokkaido,earthquake,Asia
+26447,3569,Japan,Fukushima,1,Fukushima,Honshu,earthquake,Asia
+26448,3569,Japan,Hokkaido,1,Hokkaido,Hokkaido,earthquake,Asia
+26449,3569,Japan,Niigata,1,Niigata,Kai-Chubu,earthquake,Asia
+26450,3569,Japan,Okayama,1,Okayama,Okayama,earthquake,Asia
+26451,3569,Japan,Shimane,1,Shimane,Honshu,earthquake,Asia
+26452,3569,Japan,Tokyo,1,Tokyo,Honshu,earthquake,Asia
+26453,3569,Japan,Wakayama,1,Wakayama,Honshu,earthquake,Asia
+26454,3572,Japan,Ehime,1,Ehime,Shikoku Island,earthquake,Asia
+26455,3572,Japan,Kochi,1,Kochi,Kochi,earthquake,Asia
+26483,3591,Japan,Tokyo,1,Tokyo,Tokyo,earthquake,Asia
+26486,3593,Japan,Hokkaido,1,Hokkaido,Hokkaido,earthquake,Asia
+26487,3596,Japan,Hokkaido,1,Hokkaido,Hokkaido,earthquake,Asia
+26490,3602,Japan,Hokkaido,1,Hokkaido,Hokaido Island,earthquake,Asia
+26491,3603,Japan,Fukushima,1,Fukushima,Honshu,earthquake,Asia
+26492,3603,Japan,Niigata,1,Niigata,Honshu,earthquake,Asia
+26493,3603,Japan,Okayama,1,Okayama,Okayama,earthquake,Asia
+26494,3603,Japan,Shimane,1,Shimane,Honshu,earthquake,Asia
+26495,3603,Japan,Tokyo,1,Tokyo,Honshu,earthquake,Asia
+26496,3603,Japan,Wakayama,1,Wakayama,Honshu,earthquake,Asia
+26497,3605,Japan,Niigata,1,Niigata,Niigata,earthquake,Asia
+26524,3620,Japan,Tokyo,1,Tokyo,Niijima,earthquake,Asia
+26526,3624,Japan,Okayama,1,Okayama,Okayama,earthquake,Asia
+26527,3624,Japan,Shimane,1,Shimane,Simane,earthquake,Asia
+26529,3626,Japan,Ehime,1,Ehime,Ehime,earthquake,Asia
+26537,3636,Japan,Niigata,1,Niigata,Yoneyama,earthquake,Asia
+26538,3636,Japan,Tokyo,1,Tokyo,Naruse,earthquake,Asia
+26539,3636,Japan,Wakayama,1,Wakayama,Kashimadai,earthquake,Asia
+26549,3639,Japan,Hokkaido,1,Hokkaido,Hokkaidoo,earthquake,Asia
+26568,3649,Japan,Fukushima,1,Fukushima,Shionomata,earthquake,Asia
+26569,3649,Japan,Hokkaido,1,Hokkaido,Yamakoshi,earthquake,Asia
+26570,3649,Japan,Tokyo,1,Tokyo,Tokyo,earthquake,Asia
+26571,3652,Japan,Kagoshima,1,Kagoshima,Kyushu Island,earthquake,Asia
+26572,3652,Japan,Naoasaki,1,Naoasaki,Kyushu Island,earthquake,Asia
+26584,3661,Japan,Niigata,1,Niigata,Niigata,earthquake,Asia
+26596,3674,Japan,Fukushima,1,Fukushima,Fukushima,earthquake,Asia
+26597,3674,Japan,Hokkaido,1,Hokkaido,Hokkaidoo,earthquake,Asia
+26598,3674,Japan,Tokyo,1,Tokyo,Tokyo,earthquake,Asia
+26749,4072,Malaysia,Sabah,1,Sabah,Sabah region,earthquake,Asia
+26859,4552,New Zealand,Canterbury,1,Canterbury,South Island,earthquake,Oceania
+26860,4552,New Zealand,Marlborough,1,Marlborough,Marlborough,earthquake,Oceania
+26861,4552,New Zealand,Otago,1,Otago,South Island,earthquake,Oceania
+26862,4552,New Zealand,Southland,1,Southland,South Island,earthquake,Oceania
+26864,4554,New Zealand,Marlborough,1,Marlborough,Marlbourough,earthquake,Oceania
+26881,4798,Panama,Colon,1,Colon,Colon,earthquake,North America
+26890,4817,Papua New Guinea,Madang,1,Madang,Madang,earthquake,Oceania
+26891,4820,Papua New Guinea,West New Britain,1,West New Britain,West New Britain,earthquake,Oceania
+26892,4822,Papua New Guinea,Morobe,1,Morobe,Umboi Island,earthquake,Oceania
+26895,4830,Papua New Guinea,Bougainville,1,Bougainville,Bougainville,earthquake,Oceania
+26896,4830,Papua New Guinea,New Ireland,1,New Ireland,New Ireland,earthquake,Oceania
+26897,4831,Papua New Guinea,Morobe,1,Morobe,Morobe province,earthquake,Oceania
+26928,4951,Philippines,Albay,1,Albay,Bicol Region,earthquake,Asia
+26929,4951,Philippines,Masbate,1,Masbate,Bicol Region,earthquake,Asia
+26935,4967,Philippines,Albay,1,Albay,Bicol Region,earthquake,Asia
+26936,4967,Philippines,Masbate,1,Masbate,Bicol Region,earthquake,Asia
+26945,4985,Philippines,Sulu,1,Sulu,Sulu,earthquake,Asia
+26946,4989,Philippines,Cagayan,1,Cagayan,Cagayan,earthquake,Asia
+26982,5078,Philippines,Cebu,1,Cebu,Cebu,earthquake,Asia
+27023,5123,Philippines,Albay,1,Albay,Bicol Region,earthquake,Asia
+27024,5123,Philippines,Masbate,1,Masbate,Bicol Region,earthquake,Asia
+27029,5125,Philippines,Leyte,1,Leyte,Samar Island,earthquake,Asia
+27030,5125,Philippines,Northern Samar,1,Northern Samar,Samar Island,earthquake,Asia
+27031,5125,Philippines,Samar,1,Samar,Samar Island,earthquake,Asia
+27343,5351,Philippines,Cebu,1,Cebu,Cebu,earthquake,Asia
+27409,5493,Russia,Sakhalin,1,Sakhalin,Iturup,earthquake,Europe
+27430,5532,Russia,Sakhalin,1,Sakhalin,Sakhalin Island,earthquake,Europe
+27457,5641,Seychelles,Port Glaud,1,Port Glaud,Port Glaud,earthquake,Africa
+27467,5683,Solomon Islands,Choiseul,1,Choiseul,Choiesul,earthquake,Oceania
+27469,5686,Solomon Islands,Western,1,Western,Tetepare Island,earthquake,Oceania
+27476,5691,Solomon Islands,Temotu,1,Temotu,Temotu province,earthquake,Oceania
+27512,5889,Sri Lanka,Batticaloa,1,Batticaloa,Batticaloa,earthquake,Asia
+27513,5889,Sri Lanka,Jaffna,1,Jaffna,Jaffna,earthquake,Asia
+27514,5889,Sri Lanka,Kilinochchi,1,Kilinochchi,Kilinochchi,earthquake,Asia
+27535,6167,Tanzania,Dar Es Salaam,1,Dar Es Salaam,Dar Es Salaam,earthquake,Africa
+27589,6243,Thailand,Krabi,1,Krabi,Krabi,earthquake,Asia
+27590,6243,Thailand,Phangnga,1,Phangnga,Phangnga,earthquake,Asia
+27591,6243,Thailand,Phuket,1,Phuket,Phuket,earthquake,Asia
+27592,6243,Thailand,Ranong,1,Ranong,Ranong,earthquake,Asia
+27720,6656,United States,California,1,California,Southern California,earthquake,North America
+27804,6714,United States,California,1,California,South California,earthquake,North America
+28307,7051,United States,Maryland,1,Maryland,Bayview,earthquake,North America
+28457,7188,Vanuatu,Malampa,1,Malampa,Malakula Island,earthquake,Oceania
+28458,7189,Solomon Islands,Temotu,1,Temotu,Temotu,earthquake,Oceania
+28459,7192,Vanuatu,Malampa,1,Malampa,Paama,earthquake,Oceania
+28460,7192,Vanuatu,Shefa,1,Shefa,Epi Islands,earthquake,Oceania
+28505,27,Afghanistan,Fayz Abad,2,Badakhshan,Fayzabad region,earthquake,Asia
+28506,60,Afghanistan,Hazrati Imam,2,Kunduz,Imam Sahib,earthquake,Asia
+28537,1137,China,Chengdu,2,Sichuan,Chengdu,earthquake,Asia
+28538,1189,China,Garze Tibetan,2,Sichuan,Garze,earthquake,Asia
+28540,1275,China,Dali Bai,2,Yunnan,Dali,earthquake,Asia
+28541,1448,China,Qujing,2,Yunnan,Qujing,earthquake,Asia
+28542,1508,China,Ngawa Tibetan And Qiang,2,Sichuan,Ngawa,earthquake,Asia
+28543,1657,China,Qujing,2,Yunnan,Qujing,earthquake,Asia
+28545,1705,Colombia,Quibdo,2,Choco,Bellaluz,earthquake,South America
+28546,1712,Colombia,San Juan De Pasto,2,Narino,Pasto,earthquake,South America
+28548,1760,Colombia,Santiago De Cali,2,Valle Del Cauca,Cali,earthquake,South America
+28580,2720,India,Jaipur,2,Rajasthan,Khagana,earthquake,Asia
+28592,2975,Indonesia,Polewali Mandar,2,Sulawesi Barat,Tinambung,earthquake,Asia
+28593,2984,Indonesia,Makassar,2,Sulawesi Selatan,Sumbaya,earthquake,Asia
+28594,2989,Indonesia,Lembata,2,Nusa Tenggara Timur,Lomblen Island,earthquake,Asia
+28595,2990,Indonesia,Kepulauan Yapen,2,Papua,Yapen,earthquake,Asia
+28596,3003,Indonesia,Flores Timur,2,Nusa Tenggara Timur,Larantuka,earthquake,Asia
+28597,3009,Indonesia,Tapanuli Utara,2,Sumatera Utara,Pahae Jae,earthquake,Asia
+28598,3020,Indonesia,Tapanuli Utara,2,Sumatera Utara,Tarutung,earthquake,Asia
+28600,3046,Indonesia,Lampung Barat,2,Lampung,Balikbukit,earthquake,Asia
+28601,3051,Indonesia,Halmahera Selatan,2,Maluku Utara,Obi Island,earthquake,Asia
+28603,3061,Indonesia,Kerinci,2,Jambi,Sitinjau Laut,earthquake,Asia
+28605,3077,Indonesia,Bengkulu Utara,2,Bengkulu,Enggano Island,earthquake,Asia
+28609,3096,Indonesia,Kepulauan Yapen,2,Papua,Windesi,earthquake,Asia
+28612,3105,Indonesia,Halmahera Timur,2,Maluku Utara,Wasile,earthquake,Asia
+28621,3167,Indonesia,Kota Bandung,2,Jawa Barat,Keranci,earthquake,Asia
+28623,3174,Indonesia,Kepulauan Yapen,2,Papua,Yapen Island,earthquake,Asia
+28658,4892,Peru,Caylloma,2,Arequipa,Maca Arequipa region,earthquake,South America
+28667,5506,Russia,Makhachkala Gorsovet,2,Dagestan,Makhachkala,earthquake,Europe
+28674,5547,Russia,Yuzhnoural'sk,2,Chelyabinsk,Yuzhno-Sakhalinsk,earthquake,Europe
+28693,5731,South Africa,City Of Cape Town,2,Western Cape,Cape Town,earthquake,Africa
+28728,6339,Turkey,Pulumur,2,Tunceli,Pulumur,earthquake,Unknown
+28729,6342,Turkey,Olur,2,Erzurum,Olur-Senkaya,earthquake,Unknown
+28730,6343,Turkey,Senkaya,2,Erzurum,Erzurum-Senkaya,earthquake,Unknown
+28731,6362,Turkey,Feke,2,Adana,Geyhan,earthquake,Unknown
+28733,6365,Turkey,Golcuk,2,Kocaeli,Golcuk,earthquake,Unknown
+28734,6370,Turkey,Kaynasli,2,Duzce,Kaynasli,earthquake,Unknown
+28736,6382,Turkey,Pulumur,2,Tunceli,Pulumur,earthquake,Unknown
+28737,6384,Turkey,Merkez,2,Amasya,Gokdere,earthquake,Unknown
+28738,6384,Turkey,Ovacik,2,Tunceli,Gozeler,earthquake,Unknown
+28739,6389,Turkey,Sarayonu,2,Konya,Karabiyik,earthquake,Unknown
+28740,6389,Turkey,Uskudar,2,Istanbul,Kandilli,earthquake,Unknown
+28741,6398,Turkey,Karliova,2,Bingol,Karliova,earthquake,Unknown
+28747,6409,Turkey,Ortaca,2,Mugla,Okcular,earthquake,Unknown
+28748,6412,Turkey,Ercis,2,Van,Ercis,earthquake,Unknown
+28825,1691,Colombia,Buenaventura,2,Valle Del Cauca,Buenaventura,earthquake,South America
+28837,2372,Greece,Central Greece,2,Thessaly And Central Greece,Eurytania,earthquake,Europe
+28838,2373,Greece,Central Greece,2,Thessaly And Central Greece,Central Greece,earthquake,Europe
+28843,2812,India,North And Middle Andaman,2,Andaman And Nicobar,Andaman Island,earthquake,Asia
+28846,3094,Indonesia,Poso,2,Sulawesi Tengah,Poso region,earthquake,Asia
+28847,3097,Indonesia,Simeulue,2,Aceh,Simeulue Island,earthquake,Asia
+28849,3145,Indonesia,Sumbawa,2,Nusa Tenggara Barat,Sumbawa district,earthquake,Asia
+28850,3152,Indonesia,Simeulue,2,Aceh,Simeulue,earthquake,Asia
+28851,3190,Indonesia,Simeulue,2,Aceh,Simeulue,earthquake,Asia
+28854,3312,Iran,Bandar-e-Abbas,2,Hormozgan,Bandar-E-Abbas,earthquake,Asia
+28855,3330,Iran,Dashti,2,Bushehr,Dashti,earthquake,Asia
+28856,3355,Iran,Qeshm,2,Hormozgan,Geshm Island,earthquake,Asia
+28858,3365,Iran,Qeshm,2,Hormozgan,Geshm Island,earthquake,Asia
+28859,3366,Iran,Bandar-e-Abbas,2,Hormozgan,Bandar-e Abbas,earthquake,Asia
+28860,3377,Iran,Dashti,2,Bushehr,Dashti,earthquake,Asia
+28869,4409,Myanmar,Kawthoung,2,Tanintharyi,Kawthoung,earthquake,Asia
+28870,4409,Myanmar,Sittwe,2,Rakhine,Sittwe,earthquake,Asia
+28872,4550,New Zealand,Christchurch,2,Canterbury,Christchurch,earthquake,Oceania
+28873,4551,New Zealand,Christchurch,2,Canterbury,Christchurch,earthquake,Oceania
+28882,6513,United Kingdom,Kent,2,England,Folkestone,earthquake,Europe
+28894,7211,Venezuela,Silva,2,Falcon,Tucacas,earthquake,South America
+28901,1088,Chile,Concepcion,3,Bio-Bio,Concepcion,earthquake,South America
+28902,1088,Chile,Copiapo,3,Atacama,Copiapo,earthquake,South America
+28906,1123,Chile,Concepcion,3,Bio-Bio,Concepcion,earthquake,South America
+28908,2376,Greece,Thessaloniki,3,Macedonia And Thrace,Thessaloniki,earthquake,Europe
+28909,2391,Greece,Thessaloniki,3,Macedonia And Thrace,Thessaloniki,earthquake,Europe
+28912,2411,Greece,Athens,3,Attica,Lefkados,earthquake,Europe
+28914,2418,Greece,Athens,3,Attica,Lefkados,earthquake,Europe
+28915,3432,Italy,Vallo Di Nera,3,Umbria,Val Nerina,earthquake,Europe
+28916,3435,Italy,Mazara Del Vallo,3,Sicily,Mazara del Vallo,earthquake,Europe
+28917,3438,Italy,Pozzuoli,3,Campania,Pozzuoli,earthquake,Europe
+28920,3458,Italy,Gualdo Tadino,3,Umbria,Gualdo Tadino-Nocera Umbra,earthquake,Europe
+28923,3469,Italy,San Giuliano Di Puglia,3,Molise,San Guliano di Puglia,earthquake,Europe
+28925,3479,Italy,Castelnuovo,3,Trentino-Alto Adige,Borgo di Castelnuovo,earthquake,Europe
+28936,4375,Mozambique,Cidade Da Beira,3,Sofala,Beira,earthquake,Africa
+28937,4676,Pakistan,Gilgit,3,Northern Areas,Gilgit-Baltistan,earthquake,Asia
+28938,4723,Pakistan,Gilgit,3,Northern Areas,Gilgit-Baltistan,earthquake,Asia
+28939,4724,Pakistan,Gilgit,3,Northern Areas,Gilgit-Baltistan,earthquake,Asia
+28946,5950,South Sudan,Juba,3,Central Equatoria,Juba,earthquake,Africa
+28968,4147,Mexico,Distrito Federal,1,Distrito Federal,Mexico city,earthquake,North America
+28969,4148,Mexico,Distrito Federal,1,Distrito Federal,Mexico city,earthquake,North America
+28970,4153,Mexico,Distrito Federal,1,Distrito Federal,Mexico city,earthquake,North America
+28971,4158,Mexico,Distrito Federal,1,Distrito Federal,Mexico city,earthquake,North America
+28980,2979,Indonesia,Papua Barat,1,Papua Barat,Irian Jaya,earthquake,Asia
+28981,2981,Indonesia,Papua Barat,1,Papua Barat,West Irian,earthquake,Asia
+28982,2990,Indonesia,Papua Barat,1,Papua Barat,Irian Jaja,earthquake,Asia
+28983,2998,Indonesia,Papua Barat,1,Papua Barat,Irian Jaya,earthquake,Asia
+28985,3030,Indonesia,Papua Barat,1,Papua Barat,Irian Jaya,earthquake,Asia
+28986,3053,Indonesia,Papua Barat,1,Papua Barat,Irian Jaya,earthquake,Asia
+28987,3065,Indonesia,Papua Barat,1,Papua Barat,Irian Jaya,earthquake,Asia
+28988,3111,Indonesia,Papua Barat,1,Papua Barat,Irian Jaya,earthquake,Asia
+28989,3116,Indonesia,Papua Barat,1,Papua Barat,Papouasie Occidentale,earthquake,Asia
+29208,01-1132,Philippines,Metropolitan Manila,1,Metropolitan Manila,Manilla,earthquake,Asia
+29321,01-1230,South Africa,Dr Kenneth Kaunda,2,North West,Vaal Reefs goldmine,earthquake,Africa
+29347,01-127,Portugal,Velas (Sao Jorge),3,Azores,Sao Jorge Isl.,earthquake,Europe
+29352,01-128,Portugal,Velas (Sao Jorge),3,Azores, Sao Jorge Islands,earthquake,Europe
+29466,01-1345,Turkey,Pulumur,2,Tunceli,Pulumur,earthquake,Unknown
+29867,01-307,China,Yunnan,1,Yunnan,Yunnan province,earthquake,Asia
+29868,01-308,China,Sichuan,1,Sichuan, Sichuan,earthquake,Asia
+29869,01-308,China,Yunnan,1,Yunnan,Yunnan,earthquake,Asia
+30162,01-464,Ethiopia,Debub Wollo,2,Amhara,Wollo,earthquake,Africa
+30217,01-538,Guam,Tamuning,1,Tamuning,Tumon Bay area,earthquake,Oceania
+30373,01-692,India,Baramulla,2,Jammu And Kashmir,Baramula-Sopur area,earthquake,Asia
+30528,01-790,Iran,Qazvin,1,Qazvin,Qazvin,earthquake,Asia
+30531,01-795,Iran,Kohgiluyeh And Buyer Ahmad,1,Kohgiluyeh And Buyer Ahmad,Deh Dasht,earthquake,Asia
+30730,01-936,Martinique,Fort-de-France,1,Fort-de-France,Fort-De-France,earthquake,North America
+30748,01-954,Mexico,Oaxaca,1,Oaxaca, Oaxaca,earthquake,North America
+30881,02-111,China,Nyingchi,3,Xizang,Nyingchi ,earthquake,Asia
+30889,02-116,China,Xinjiang,3,Shanxi,Xinjiang region,earthquake,Asia
+31023,02-137,China,Jilin,1,Jilin,Ningjiang ,earthquake,Asia
+31180,02-184,Ecuador,Los Rios,1,Los Rios, Los R’os,earthquake,South America
+31181,02-184,Ecuador,Santo Domingo De Los Tsachilas,1,Santo Domingo De Los Tsachilas, Santo Domingo de los Tsachilas,earthquake,South America
+31182,02-184,Ecuador,Santa Elena,1,Santa Elena, Santa Elena provinces,earthquake,South America
+31183,02-185,Ecuador,Esmeraldas,1,Esmeraldas,Esmeraldas province,earthquake,South America
+31244,02-217,Greece,Kos,3,Aegean,Kos Island,earthquake,Europe
+31258,02-225,Guatemala,Quetzaltenango,2,Quezaltenango, Quetzaltenango,earthquake,North America
+31259,02-225,Guatemala,Suchitepequez,1,Suchitepequez, Suchitepéquez,earthquake,North America
+31260,02-225,Guatemala,Quiche,1,Quiche, Quiché,earthquake,North America
+31261,02-225,Guatemala,Huehuetenango,1,Huehuetenango,Huehuetenango,earthquake,North America
+31262,02-225,Guatemala,San Marcos,1,San Marcos, San Marcos,earthquake,North America
+31304,02-242,Haiti,Gros-Morne,2,L'Artibonite, Gros-Morne,earthquake,North America
+31425,02-301,Indonesia,Maluku Utara,1,Maluku Utara, Maluku Utara provinces,earthquake,Asia
+31426,02-301,Indonesia,Maluku,1,Maluku,Maluku,earthquake,Asia
+31431,02-306,Indonesia,Sumatera Utara,1,Sumatera Utara, Sumatra Isl.,earthquake,Asia
+31448,02-317,Indonesia,Jakarta Raya,1,Jakarta Raya,Jakarta,earthquake,Asia
+31449,02-317,Indonesia,Pekalongan,2,Jawa Tengah,Pekalongan,earthquake,Asia
+31450,02-317,Indonesia,Yogyakarta,1,Yogyakarta, and Yogyakarta,earthquake,Asia
+31467,02-323,Indonesia,Jakarta Raya,1,Jakarta Raya,Jakarta,earthquake,Asia
+31468,02-326,Indonesia,Lombok Timur,2,Nusa Tenggara Barat,Lombok Isl.,earthquake,Asia
+31469,02-327,Indonesia,Lombok Timur,2,Nusa Tenggara Barat,Lombok,earthquake,Asia
+31471,02-331,Iran,Saveh,2,Markazi, Saveh city,earthquake,Asia
+31472,02-331,Iran,Tehran,1,Tehran,Malard,earthquake,Asia
+31473,02-331,Iran,Alborz,1,Alborz, Alborz,earthquake,Asia
+31480,02-333,Iran,Tehran,1,Tehran, Bidak,earthquake,Asia
+31492,02-337,Iran,Kermanshah,1,Kermanshah,Kermanshah,earthquake,Asia
+31493,02-338,Iran,Kermanshah,1,Kermanshah,Near Javanroud ,earthquake,Asia
+31494,02-339,Iraq,Khanaqin,2,Diyala, Khanaqin and Halabja,earthquake,Asia
+31495,02-339,Iraq,Arbil,1,Arbil, Erbil,earthquake,Asia
+31510,02-347,Italy,Pescara,2,Abruzzo, Pescara del Tronto,earthquake,Europe
+31511,02-347,Italy,Ascoli Piceno,2,Marche,Rieti and Ascoli Piceno provinces,earthquake,Europe
+31512,02-347,Italy,Alessandria,2,Piemonte, Arquataa,earthquake,Europe
+31533,02-359,Japan,Kumamoto,1,Kumamoto,Kumamoto province ,earthquake,Asia
+31535,02-360,Japan,Oita,1,Oita, Oita,earthquake,Asia
+31536,02-360,Japan,Kumamoto,1,Kumamoto,Kumamoto,earthquake,Asia
+31537,02-360,Japan,Fukuoka,1,Fukuoka, Fukuoka,earthquake,Asia
+31538,02-360,Japan,Miyazaki,1,Miyazaki, Miyazaki  provinces,earthquake,Asia
+31539,02-360,Japan,Saga,1,Saga, Saga,earthquake,Asia
+31578,02-369,Japan,Hyogo,1,Hyogo,Hyogo,earthquake,Asia
+31579,02-369,Japan,Kyoto,1,Kyoto, Kyoto,earthquake,Asia
+31580,02-369,Japan,Nara,1,Nara, Nara,earthquake,Asia
+31581,02-369,Japan,Osaka,1,Osaka, Osaka Prefectures,earthquake,Asia
+31628,02-387,South Korea,Gyeongju,2,Gyeongsangbuk-Do,Kyonju,earthquake,Asia
+31636,02-390,Kyrgyzstan,Jalal-Abad,1,Jalal-Abad, Chuluk,earthquake,Asia
+31637,02-390,Kyrgyzstan,Kadamjai,2,Batken, Kadamjai District of the Batken Province,earthquake,Asia
+31655,02-40,Bangladesh,Rajshahi,1,Rajshahi, Rajshahi district ,earthquake,Asia
+31660,02-401,Macedonia,Sopiste,1,Sopiste,Skopje province,earthquake,Unknown
+31734,02-434,Mexico,Oaxaca,1,Oaxaca, Oaxaca,earthquake,North America
+31735,02-434,Mexico,Puebla,1,Puebla, Cholula,earthquake,North America
+31736,02-434,Mexico,Mexico,1,Mexico,Roma,earthquake,North America
+31737,02-434,Mexico,Guerrero,1,Guerrero, Guerrero,earthquake,North America
+31740,02-437,Mexico,Tabasco,1,Tabasco,Tabasco states,earthquake,North America
+31743,02-439,Mexico,Oaxaca,1,Oaxaca,Oaxaca,earthquake,North America
+31789,02-451,Myanmar,Magway,1,Magway,Magway,earthquake,Asia
+31790,02-451,Myanmar,Mandalay,1,Mandalay, Mandalay,earthquake,Asia
+31791,02-451,Myanmar,Rakhine,1,Rakhine, Rakhine,earthquake,Asia
+31792,02-451,Myanmar,Sagaing,1,Sagaing, Sagaing provinces,earthquake,Asia
+31823,02-464,New Zealand,Wellington,1,Wellington, Wellington province,earthquake,Oceania
+31930,02-489,Pakistan,Khyber,3,F.A.T.A., Khyber Agency district ,earthquake,Asia
+31931,02-489,Pakistan,N.W.F.P.,1,N.W.F.P.,North-West Frontier,earthquake,Asia
+31932,02-489,Pakistan,Northern Areas,1,Northern Areas, Gilgit-Baltistan provinces,earthquake,Asia
+31958,02-504,Papua New Guinea,Southern Highlands,1,Southern Highlands,Southern Highlandsand Hela provinces,earthquake,Oceania
+31959,02-505,Papua New Guinea,Southern Highlands,1,Southern Highlands,South Highlands,earthquake,Oceania
+31960,02-506,Papua New Guinea,Southern Highlands,1,Southern Highlands,South Highlands,earthquake,Oceania
+31961,02-506,Papua New Guinea,Hela,1,Hela,Hela ,earthquake,Oceania
+31974,02-515,Peru,Nazca,2,Ica,Nazca province-Ica department,earthquake,South America
+32052,02-520,Philippines,Surigao Del Norte,1,Surigao Del Norte,Surigao city,earthquake,Asia
+32142,02-533,Philippines,Caraga,2,Davao Oriental,Caraga,earthquake,Asia
+32143,02-533,Philippines,Surigao Del Norte,1,Surigao Del Norte,Surigao Del Norte district ,earthquake,Asia
+32147,02-535,Philippines,Laguna,1,Laguna,. Batangas and Laguna provinces,earthquake,Asia
+32311,02-586,Solomon Islands,Malaita,1,Malaita,Malaita,earthquake,Oceania
+32312,02-586,Solomon Islands,Makira Ulawa,1,Makira Ulawa, Makira-Ulawa,earthquake,Oceania
+32313,02-586,Solomon Islands,Temotu,1,Temotu, Temotu provinces,earthquake,Oceania
+32393,02-609,Taiwan,Tainan,1,Tainan,Tainan city ,earthquake,Asia
+32394,02-609,Taiwan,Taiwan,1,Taiwan, Taiwan Sheng province,earthquake,Asia
+32403,02-615,Taiwan,Hualien,2,Taiwan,Hualian,earthquake,Asia
+32531,02-642,Turkey,Bodrum,2,Mugla,Bodrum,earthquake,Unknown
+32573,02-657,United States,Oklahoma,1,Oklahoma,Cushing ,earthquake,North America
+33036,02-85,China,Xinjiang Uygur,1,Xinjiang Uygur,Xinjinag Uygur Zizhiqu province,earthquake,Asia
+33065,02-91,China,Yunnan,1,Yunnan,Yunnan - Dali Bai,earthquake,Asia
+33066,02-91,China,Shimen,3,Hunan,Shimen ,earthquake,Asia
+39091,06-133,India,Jammu And Kashmir,1,Jammu And Kashmir,Jammu and Kashmir province,earthquake,Asia
+39092,06-133,India,Punjab,1,Punjab, Punjab provinces,earthquake,Asia
+39093,06-133,India,Delhi,3,NCT Of Delhi, Delhi,earthquake,Asia
+39240,06-2,Afghanistan,Badakhshan,1,Badakhshan,Badakhshan,earthquake,Asia
+39241,06-2,Afghanistan,Parwan,1,Parwan, Parwan,earthquake,Asia
+39242,06-2,Afghanistan,Baghlan,1,Baghlan, Baghlan,earthquake,Asia
+39243,06-2,Afghanistan,Khost,1,Khost, Khost,earthquake,Asia
+39244,06-2,Afghanistan,Ghazni,1,Ghazni, Ghazni,earthquake,Asia
+39245,06-2,Afghanistan,Kabul,1,Kabul, Kabul provinces,earthquake,Asia
+39246,06-2,Afghanistan,Kapisa,1,Kapisa, Kapisa,earthquake,Asia
+39247,06-2,Afghanistan,Nangarhar,1,Nangarhar, Nangarhar,earthquake,Asia
+39248,06-2,Afghanistan,Kunar,1,Kunar, Kunar,earthquake,Asia
+39249,06-2,Afghanistan,Kunduz,1,Kunduz, Kunduz,earthquake,Asia
+39250,06-2,Afghanistan,Laghman,1,Laghman, Laghman,earthquake,Asia
+39251,06-2,Afghanistan,Takhar,1,Takhar, Takhar,earthquake,Asia
+39252,06-2,Afghanistan,Nuristan,1,Nuristan, Nuristan,earthquake,Asia
+39253,06-2,Afghanistan,Paktya,1,Paktya, Paktya,earthquake,Asia
+39254,06-2,Afghanistan,Panjsher,2,Panjshir, Panjsher,earthquake,Asia
+39267,06-208,Pakistan,Islamabad,2,F.C.T.,Islamabad District district ,earthquake,Asia
+39268,06-208,Pakistan,Azad Kashmir,1,Azad Kashmir,Jammu and Kashmir province,earthquake,Asia
+39269,06-208,Pakistan,N.W.F.P.,1,N.W.F.P., North-West Frontier province,earthquake,Asia
+39402,06-265,Timor-Leste,Dili,1,Dili,Dili province,earthquake,Unknown
+39573,06-49,Chile,Araucania,1,Araucania,Araucania,earthquake,South America
+39574,06-49,Chile,Atacama,1,Atacama, Atacama,earthquake,South America
+39575,06-49,Chile,Coquimbo,1,Coquimbo, Coquimbo,earthquake,South America
+39576,06-49,Chile,Maule,1,Maule, Maule,earthquake,South America
+39577,06-49,Chile,Valparaiso,1,Valparaiso, Valparaiso provinces,earthquake,South America
+39578,06-49,Chile,Region Metropolitana De Santiago,1,Region Metropolitana De Santiago, Metropolitana,earthquake,South America
+39579,06-49,Chile,Biobio,2,Bio-Bio, Biobio,earthquake,South America
+39580,06-49,Chile,Libertador General Bernardo O'Higgins,1,Libertador General Bernardo O'Higgins, Libertador Gral. Bernardo OíHiggins,earthquake,South America
+39687,06-86,Democratic Republic Of The Congo,Kwilu,1,Kwilu,South Kivu,earthquake,Africa

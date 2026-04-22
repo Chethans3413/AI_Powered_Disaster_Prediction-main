@@ -1,0 +1,16 @@
+disaster_type,date,location,latitude,longitude,magnitude,severity,damage_usd,casualties,duration_hours,affected_area_km2
+cyclone,2024-01-15,Mumbai,19.0760,72.8777,Category 3,High,50000000,25,48,500
+flood,2024-02-20,Kerala,10.8505,76.2711,Severe,High,30000000,12,72,300
+earthquake,2024-03-10,Delhi,28.7041,77.1025,6.5,High,80000000,45,0.5,200
+wildfire,2024-04-05,Uttarakhand,30.0668,79.0193,High,Very High,20000000,8,120,150
+cyclone,2024-05-12,Kolkata,22.5726,88.3639,Category 2,Medium,35000000,15,36,400
+flood,2024-06-18,Assam,26.2006,92.9376,Moderate,Medium,25000000,8,96,250
+earthquake,2024-07-22,Gujarat,23.0225,72.5714,5.8,Medium,45000000,20,0.3,150
+wildfire,2024-08-14,Himachal Pradesh,31.1048,77.1734,Medium,High,15000000,5,96,100
+cyclone,2024-09-08,Odisha,20.9517,85.0985,Category 4,Very High,75000000,40,60,600
+flood,2024-10-03,Bihar,25.0961,85.3131,Severe,High,35000000,18,84,350
+earthquake,2024-11-01,Uttarakhand,30.0668,79.0193,6.2,High,60000000,30,0.4,180
+wildfire,2024-11-15,Maharashtra,19.7515,75.7139,High,Very High,25000000,10,108,200
+cyclone,2024-12-05,Tamil Nadu,11.1271,78.6569,Category 1,Low,20000000,5,24,250
+flood,2024-12-20,West Bengal,22.9868,87.8550,Moderate,Medium,18000000,6,60,180
+earthquake,2024-12-28,Jammu and Kashmir,34.0837,74.7973,5.5,Medium,35000000,12,0.2,120

@@ -1,0 +1,30 @@
+{
+  "name": "DisasterMesh",
+  "displayName": "Disaster Alert Mesh",
+  "expo": {
+    "name": "DisasterAlert",
+    "slug": "disaster-alert-mesh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.disasteralert.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_ADVERTISE",
+        "INTERNET",
+        "VIBRATE"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "35a5f5fb-46e5-47a3-90d0-94c410750381"
+      }
+    }
+  }
+}

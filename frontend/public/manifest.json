@@ -1,0 +1,12 @@
+{
+  "name": "AI Disaster Prediction System",
+  "short_name": "DisasterAI",
+  "description": "Real-time AI-powered disaster prediction and emergency response",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1976d2",
+  "theme_color": "#1976d2",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "utilities", "weather"],
+  "icons": []
+}

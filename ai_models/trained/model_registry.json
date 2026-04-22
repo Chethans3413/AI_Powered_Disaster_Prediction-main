@@ -1,0 +1,18 @@
+{
+  "flood": {
+    "file_size_bytes": 602930,
+    "checked_at": "2026-04-22T07:02:44.014385"
+  },
+  "earthquake": {
+    "file_size_bytes": 808523,
+    "checked_at": "2026-04-22T07:02:44.014644"
+  },
+  "hurricane_dt": {
+    "file_size_bytes": 3299,
+    "checked_at": "2026-04-22T07:02:44.014795"
+  },
+  "fire_rf": {
+    "file_size_bytes": 287444,
+    "checked_at": "2026-04-22T07:02:44.014888"
+  }
+}

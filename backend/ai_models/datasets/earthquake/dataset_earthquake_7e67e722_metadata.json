@@ -1,0 +1,13 @@
+{
+  "dataset_id": "dataset_earthquake_7e67e722",
+  "filename": "dataset_earthquake_7e67e722_earthquake_from_nasa_disaster_dataset.csv",
+  "original_filename": "nasa_disaster_dataset.csv",
+  "disaster_type": "earthquake",
+  "description": "Auto-split from nasa_disaster_dataset.csv",
+  "size_bytes": 170295,
+  "records_count": 2403,
+  "uploaded_by": "admin",
+  "uploaded_at": "2025-11-13T11:24:10.587631",
+  "file_path": "C:\\Users\\thrin\\Desktop\\Major Project\\DISASTER 2.0\\backend\\ai_models\\datasets\\earthquake\\dataset_earthquake_7e67e722_earthquake_from_nasa_disaster_dataset.csv",
+  "source": "multi_disaster_split"
+}

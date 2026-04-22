@@ -1,0 +1,11 @@
+{
+  "dataset_id": "dataset_earthquake_8914191d",
+  "filename": "cleaned_clead_earth_quake_data.csv",
+  "disaster_type": "earthquake",
+  "description": "Auto-cleaned dataset",
+  "size_bytes": 68735,
+  "records_count": 0,
+  "uploaded_by": "admin",
+  "uploaded_at": "2025-11-12T13:28:49.433504",
+  "file_path": "C:\\Users\\thrin\\Desktop\\Major Project\\DISASTER 2.0\\backend\\ai_models\\datasets\\earthquake\\dataset_earthquake_8914191d_cleaned_clead_earth_quake_data.csv"
+}

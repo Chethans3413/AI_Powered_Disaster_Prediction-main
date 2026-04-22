@@ -1,0 +1,73 @@
+{
+  "app": {
+    "title": "AI Disaster Prediction System",
+    "subtitle": "Real-time Disaster Monitoring & Emergency Response"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "safetyDashboard": "Safety Dashboard",
+    "map": "Prediction Map",
+    "emergency": "Emergency Services",
+    "safety": "Safety",
+    "analytics": "Analytics",
+    "settings": "Settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize your disaster prediction system preferences",
+    "save": "Save Changes",
+    "reset": "Reset to Default",
+    "unsavedChanges": "You have unsaved changes. Don't forget to save your settings.",
+    "saveSuccess": "Settings saved successfully!",
+    "notifications": "Notifications",
+    "mapDisplay": "Map & Display",
+    "predictions": "Predictions",
+    "privacy": "Privacy",
+    "appearance": "Appearance"
+  },
+  "notifications": {
+    "alertSettings": "Alert Settings",
+    "enableNotifications": "Enable Notifications",
+    "enableNotificationsDesc": "Receive disaster alerts and updates",
+    "emailAlerts": "Email Alerts",
+    "emailAlertsDesc": "Receive alerts via email",
+    "pushNotifications": "Push Notifications",
+    "pushNotificationsDesc": "Browser push notifications",
+    "smsAlerts": "SMS Alerts",
+    "smsAlertsDesc": "Text message alerts for critical events"
+  },
+  "theme": {
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "System Default",
+    "language": "Language",
+    "themeLanguage": "Theme & Language"
+  },
+  "emergency": {
+    "title": "Emergency Services",
+    "shelters": "Emergency Shelters",
+    "contacts": "Emergency Contacts",
+    "safeRouting": "Safe Routing"
+  },
+  "prediction": {
+    "flood": "Flood",
+    "hurricane": "Hurricane",
+    "earthquake": "Earthquake",
+    "fire": "Fire",
+    "allDisasters": "All Disasters"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save"
+  }
+}

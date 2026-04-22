@@ -1,0 +1,11 @@
+disaster_type,date,latitude,longitude,temperature_c,wind_speed_kmh,humidity_percent,area_burned_hectares,location,country,casualties,affected_population,damage_usd
+fire,2024-01-20,34.0522,-118.2437,42,65,12,15000,Los Angeles,United States,28,85000,850000000
+fire,2024-02-14,-33.8688,151.2093,45,72,8,22000,Sydney,Australia,42,120000,1200000000
+fire,2024-03-18,38.7223,-9.1393,41,58,15,8500,Lisbon,Portugal,15,45000,320000000
+fire,2024-04-25,37.7749,-122.4194,39,68,10,12000,San Francisco,United States,22,68000,680000000
+fire,2024-05-30,-37.8136,144.9631,44,75,7,18500,Melbourne,Australia,38,95000,950000000
+fire,2024-06-12,43.6532,-79.3832,38,52,18,5200,Toronto,Canada,8,28000,180000000
+fire,2024-07-22,40.4168,-3.7038,46,82,5,14000,Madrid,Spain,32,78000,620000000
+fire,2024-08-16,37.9838,23.7275,48,88,4,19500,Athens,Greece,45,105000,880000000
+fire,2024-09-08,-34.6037,-58.3816,43,64,11,9800,Buenos Aires,Argentina,18,52000,420000000
+fire,2024-10-19,51.5074,-0.1278,36,48,22,3500,London,United Kingdom,5,18000,95000000
