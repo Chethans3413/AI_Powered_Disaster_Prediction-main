@@ -1,5 +1,7 @@
 # 🌪️ AI-Powered Disaster Prediction & Emergency Response System
 
+![Disaster Prediction Banner](docs/disaster_prediction_banner.png)
+
 An advanced, end-to-end platform for real-time natural disaster forecasting and emergency response. It leverages a multi-model ensemble (Random Forest, Decision Trees, CNNs) for predicting floods, hurricanes, earthquakes, and wildfires. Powered by an autonomous AI agent architecture, it continuously monitors data feeds, manages offline Bluetooth/Wi-Fi Direct mesh networks, and coordinates evacuation plans.
 
 ---
